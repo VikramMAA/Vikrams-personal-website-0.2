@@ -1,0 +1,19 @@
+The second most popular fix for two pages competing on one keyword is to noindex one of them.
+
+Google's documentation specifically advises against it: "We don't recommend using noindex to prevent selection of a canonical page within a single site, because it will completely block the page."
+
+The most popular fix is a canonical tag, and that one is worth reading properly too.
+
+Google lists the methods "in order of how strongly they can influence canonicalization". A redirect is "a strong signal that the target of the redirect should become canonical". A rel=canonical annotation is "a strong signal that the specified URL should become canonical". Sitemap inclusion is "a weak signal".
+
+Notice the word doing the work. Signal. Not instruction.
+
+Then the sentence almost nobody quotes: "none of them are required; your site will likely do just fine without specifying a canonical preference", because if you do not specify one, "Google will identify which version of the URL is objectively the best version to show to users in Search."
+
+And notice the scope. Every method on that page is described as a way to specify a canonical for duplicate or very similar pages. That is the documented purpose.
+
+Using one to express a ranking preference between two pages that are genuinely about different things is using the tool outside what it is for. The likely outcome is that Google disagrees with you, and the only thing that changed is your confidence that it is handled.
+
+Which of the two have you done this year?
+
+#SEO #TechnicalSEO #Marketing #Search
