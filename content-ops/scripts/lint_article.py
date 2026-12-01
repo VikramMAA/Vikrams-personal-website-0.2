@@ -108,9 +108,21 @@ def infer_market(path, slug_lookup="content-ops/published.json"):
     return None
 
 
+def strip_link_targets(text):
+    """Remove markdown link URLs so slugs are not spell-checked as prose.
+
+    A URL is an address, not writing. A US post linking an India post whose
+    slug contains "optimisation" is correct, and flagging it would push the
+    writer into breaking the link. Only the target is removed; the link TEXT
+    stays in the body and is still checked.
+    """
+    return re.sub(r"\]\(([^)]*)\)", "]()", text)
+
+
 def check_market(body, market):
     """Spelling and currency against the market's rules. Returns (errors, warnings)."""
     errors, warnings = [], []
+    body = strip_link_targets(body)
     lower = body.lower()
 
     for pattern in MARKET_WRONG_SPELLING.get(market, []):

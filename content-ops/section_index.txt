@@ -1417,3 +1417,10 @@ India | founder-personal-brand-vs-company-brand | Is a founder's personal brand 
     - The signals that it is time to start transferring
     - How the transfer actually works, briefly
     - Where I come out
+US | how-long-to-run-an-ab-test | How long should I run a test before I believe the result?
+    - Where that number comes from
+    - The sentence in that paper that explains everything
+    - The one number to work out about your own site
+    - So what do you do instead
+    - Why an underpowered test is worse than no test
+    - Before lunch

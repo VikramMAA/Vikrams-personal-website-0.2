@@ -65,27 +65,6 @@
       ]
     },
     {
-      "id": "b-212",
-      "slot": "morning",
-      "market": "US",
-      "primary_keyword": "how long to run an a/b test small business",
-      "secondary_keywords": [
-        "statistical significance small traffic",
-        "when to stop a landing page test",
-        "ab testing low traffic site"
-      ],
-      "working_title": "How long should I run a test before I believe the result?",
-      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for statistical significance, how long to run a test and test duration returned ZERO hits. Nothing on the site addresses it. landing-page-optimisation owns what to change on a page, vanity-metrics-vs-revenue-metrics owns which metrics to manage on, and why-does-my-monthly-marketing-report-never-tell-me-anything owns reporting, all worth linking. Practical and this one needs the arithmetic done honestly at source rather than asserted: work out, from a published sample-size calculation or a named statistics reference, roughly how many conversions per variant are needed to detect a realistic lift, and then state plainly what that means for a site with a few hundred visits a month. The honest finding, which is the reason to write it, is that most small business sites can never reach significance on a page test within a useful timeframe, so the correct advice is not to run the test better but to stop running tests and change things for reasons other than measurement. Then what to do instead: make changes that are obviously right rather than marginal, judge them on a longer window against the same month last year, and reserve real testing for the one or two pages with genuine volume. Give the one number the reader can compute from their own data, which is conversions per month per variant, and the rule that if it is in single figures the test is theatre. Close on the opinion that running an underpowered test is worse than running none, because it produces a confident answer that is noise and then gets built on.",
-      "audience": "A US small business owner being sold A/B testing on a low-traffic website",
-      "city": null,
-      "expertise_link": "/expertise/",
-      "tags": [
-        "Conversion",
-        "Measurement",
-        "Analytics"
-      ]
-    },
-    {
       "id": "b-213",
       "slot": "morning",
       "market": "US",
@@ -188,6 +167,174 @@
         "Analytics",
         "SEO",
         "Conversion"
+      ]
+    },
+    {
+      "id": "b-218",
+      "slot": "evening",
+      "market": "US",
+      "primary_keyword": "what does maybe later mean in sales",
+      "secondary_keywords": [
+        "stale deals in pipeline",
+        "prospect went quiet",
+        "pipeline hygiene small business"
+      ],
+      "working_title": "What does \"maybe later\" actually mean?",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for maybe later, stale deal, pipeline hygiene and rotting pipeline returned ZERO hits across the whole site, so this is clean ground. Adjacent and all to be read in full before drafting: follow-up-email-after-no-response owns the follow-up message itself, win-loss-analysis-for-small-business owns asking a lost buyer why, customer-win-back-campaign owns reviving a former customer, and should-i-fire-a-client owns ending a live relationship. None of them owns the deal that never says no. Opinion shape. The argument: a pipeline full of maybes is not a pipeline, it is a list of conversations the seller is unwilling to end, and the cost is not the forecast error, it is the attention. Every open maybe is a small recurring tax on judgement, because the seller keeps a mental tab on it and makes worse decisions about new enquiries while carrying twenty of them. Then the part worth arguing with: a no is a gift and nobody believes that sentence, so make it mechanical instead of emotional, by setting an expiry at the point the deal is created rather than deciding later when it feels awkward. Give the honest reading of what maybe later actually means in practice, which is usually that the buyer cannot get it approved and will not say so, or that the problem is real and is somebody else's priority. Both are useful if you ask one question. Close on the opinion that a seller who cannot produce a list of deals they have formally closed as lost this quarter is not forecasting, they are hoping.",
+      "audience": "A US owner or seller whose pipeline is mostly deals that never said no",
+      "city": null,
+      "expertise_link": "/expertise/marketing-sales-alignment/",
+      "tags": [
+        "Sales",
+        "Process",
+        "B2B"
+      ]
+    },
+    {
+      "id": "b-219",
+      "slot": "evening",
+      "market": "US",
+      "primary_keyword": "client pays late warning signs",
+      "secondary_keywords": [
+        "customer paying invoices late",
+        "late payment small business",
+        "how to spot a bad payer"
+      ],
+      "working_title": "The client who pays late told you during the sale",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for pays late, late payment and overdue invoice returned one hit, in selling-to-german-customers-from-estonia, which covers the EU late payment directive for an Estonian seller and is a different market and a different question. Nothing in the US set owns it. Read should-i-fire-a-client, which-customers-are-actually-profitable and how-to-handle-price-objections-without-discounting in full first, because the first two own account-level economics and the third owns the price conversation, and this post must stay on the SIGNAL during the sale rather than on collections mechanics or on firing. Opinion shape. The argument: late payment is almost never a cash problem at the client's end, it is a reflection of how they bought, and the signals were present before the contract was signed. Name them concretely and without moralising: the buyer who would not name a budget, the one who sent a purchase order process you discovered after agreeing a date, the one who negotiated terms rather than scope, the one whose finance contact you never met. Then the claim that makes it a marketing article rather than a credit-control one: the way you sell determines who pays, because a sale closed by accommodation trains the buyer that your terms are a starting position. Give what to do differently in the next proposal, which is to make payment terms part of the scope conversation rather than a clause at the end, and to meet whoever will actually approve the invoice before signing. Close honestly on the limit, that some clients are simply large and slow and that is a cost of doing business with them, and the decision is whether you priced for it.",
+      "audience": "A US service business owner chasing invoices they should not be chasing",
+      "city": null,
+      "expertise_link": "/expertise/",
+      "tags": [
+        "Sales",
+        "Pricing",
+        "Process"
+      ]
+    },
+    {
+      "id": "b-220",
+      "slot": "evening",
+      "market": "US",
+      "primary_keyword": "should i publish content competitors will copy",
+      "secondary_keywords": [
+        "giving away your method",
+        "competitors copying my content",
+        "how much to share publicly"
+      ],
+      "working_title": "Publish the thing you are worried a competitor will copy",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. competitor-copied-my-website-content is the India post and owns what to DO once copying has happened, including the separation of anger from damage, so this must not restate any remedy and should link it. google-doesnt-penalize-ai-content owns sameness in published content. what-should-a-content-brief-include owns briefing. Nothing owns the prior decision of whether to publish the method at all. Opinion shape, and the point of view should be strong because the honest answer is counterintuitive to most owners. The argument: the thing you are protecting is almost never the asset you think it is, because a method written down is still a method somebody has to execute, and the competitor who copies your article has not acquired your judgement, your delivery or your reputation. Meanwhile the buyer reading it has acquired a reason to trust you. Then the sharper claim, which is the forwardable one: in a market where everybody is vague, specificity is the only credible signal available, and the cost of specificity is that competitors read it too. That is the price of the signal, not a leak. Be fair about the real exceptions, which exist and should be named: a genuine trade secret with a cost structure attached, pricing that would let a competitor undercut you precisely, and anything a client gave you in confidence. Close on the test, which is whether a competent reader could do it themselves after reading, and the opinion that if they could and they still hire you, that is the strongest possible evidence that what you sell is not the information.",
+      "audience": "A US consultant or agency owner deciding how much of their method to publish",
+      "city": null,
+      "expertise_link": "/expertise/content-marketing/",
+      "tags": [
+        "Content Marketing",
+        "Positioning",
+        "Consulting"
+      ]
+    },
+    {
+      "id": "b-221",
+      "slot": "evening",
+      "market": "US",
+      "primary_keyword": "website pages nobody needs any more",
+      "secondary_keywords": [
+        "website content audit by objection",
+        "outdated objections on website",
+        "what to delete from your website"
+      ],
+      "working_title": "Half your website answers an objection nobody has any more",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for 'objection nobody' returned ZERO hits. The queued brief b-214 covers finding pages with no traffic, which is a TRAFFIC audit, and this is an OBJECTION audit, so the two must be kept distinct and whichever publishes second should link the first. content-decay-refresh-old-posts owns refreshing pages that used to perform. how-to-handle-price-objections-without-discounting owns handling a live objection. is-my-website-worth-rebuilding owns the rebuild decision. Read all four. Opinion shape. The argument: a website accretes answers to the objections a company was getting at the time each page was written, and nobody ever removes one, so a site is an archaeological record of fears the market has moved past. The reassurance about data security that mattered in 2019, the page explaining why remote work is fine, the section insisting you are a real company. Each was once load-bearing. Then the cost, which is the interesting part and is not clutter: every obsolete reassurance tells a current buyer that this is a thing your customers worry about, so you are manufacturing an objection by answering it. Give the method as a conversation rather than an audit tool, which is to ask the person who takes the calls which three things buyers actually ask now, and then read the site against that list. Close on the opinion that removal is the most underrated editing move in marketing, because everybody is measured on what they published and nobody is measured on what they deleted.",
+      "audience": "A US business owner whose website has accumulated pages over five or more years",
+      "city": null,
+      "expertise_link": "/expertise/content-marketing/",
+      "tags": [
+        "Content Marketing",
+        "Conversion",
+        "Positioning"
+      ]
+    },
+    {
+      "id": "b-222",
+      "slot": "evening",
+      "market": "India",
+      "primary_keyword": "referral lead is not a warm lead",
+      "secondary_keywords": [
+        "qualifying a referred lead",
+        "referral quality india",
+        "introduction from a client"
+      ],
+      "working_title": "A referral is not a warm lead",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. customer-referral-program-small-business is the US post and owns why nobody is referring you and how to build a programme, so this must not restate any of that and should link it. how-do-i-get-referrals-from-other-businesses is the US partner-referral post. what-makes-a-freelance-marketing-engagement-work and how-fast-do-i-need-to-follow-up-on-a-b2b-lead are adjacent on handling. Nothing owns referral QUALITY or the qualification of an introduced lead, which is the gap. Read all of those first. Opinion shape, India market, and the Indian specifics are real: introductions arrive on WhatsApp, often as a three-way group with no context, and declining one has a social cost that declining a web form does not. The argument: a referral tells you that somebody trusts you, which is not the same as telling you that this buyer has the problem, the budget or the authority, and treating the two as identical is why referred deals have a reputation for dragging. Then the part worth arguing with: the referrer's credibility makes qualification HARDER, because asking the normal questions feels like doubting the person who introduced you. So the qualification has to be scripted in advance and attributed to process rather than to suspicion. Give the three questions and the sentence that makes them socially safe. Then the honest second half, that a referral you decline well is worth more than one you take badly, because the referrer is watching and will decide from this whether to send another. Close on the opinion that most businesses optimise for getting referrals and almost none for handling them, which is the wrong half of the problem.",
+      "audience": "An Indian founder whose best leads arrive as WhatsApp introductions",
+      "city": "Bengaluru",
+      "expertise_link": "/expertise/lead-generation/",
+      "tags": [
+        "Lead Generation",
+        "Sales",
+        "B2B"
+      ]
+    },
+    {
+      "id": "b-223",
+      "slot": "evening",
+      "market": "Estonia",
+      "primary_keyword": "currency risk pricing for exporters",
+      "secondary_keywords": [
+        "invoice in euros or customer currency",
+        "exchange rate risk small exporter",
+        "pricing in pounds or dollars"
+      ],
+      "working_title": "Whose currency should you invoice in?",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for currency, exchange rate and FX returned only incidental hits in unrelated posts, none of which owns it. pricing-for-export-markets owns the LEVEL of the price and the lesson that a buyer saying yes without pausing is information, so this post must stay on the currency and the exposure rather than on how much to charge, and must link it. selling-to-uk-customers-from-estonia owns the UK entry question and the instruction to put a pound price on the page, which is the closest thing to a collision, so read it in full and treat it as the worked example rather than repeating its reasoning. vat-selling-to-other-eu-countries owns VAT. Practical-leaning opinion. The argument: invoicing in the customer's currency is a conversion decision and invoicing in euros is a risk decision, and most Estonian companies make it by accident and then discover they made it. Lay out what each choice actually does: pricing in the buyer's currency removes a friction at the point of decision and moves the exposure onto you, while pricing in euros keeps your margin predictable and asks the buyer to absorb a number that moves. Then the practical middle, honestly scoped: for small contracts the spread and the fees matter more than the rate movement, for long engagements the opposite is true, and for anything recurring the question is whether the price is fixed in the contract or re-set annually. Verify what is verifiable, such as what a named Estonian bank or payment provider actually charges on conversion, and decline to forecast rates, which nobody can do. Close on the opinion that the exposure is usually small enough to ignore and that the right reason to price in the buyer's currency is conversion rather than hedging.",
+      "audience": "An Estonian company selling into the UK, the US or the Nordics",
+      "city": null,
+      "expertise_link": "/expertise/",
+      "tags": [
+        "Pricing",
+        "Market Entry",
+        "Estonia"
+      ]
+    },
+    {
+      "id": "b-224",
+      "slot": "morning",
+      "market": "US",
+      "primary_keyword": "emails landing in promotions tab",
+      "secondary_keywords": [
+        "gmail promotions tab fix",
+        "how to reach the primary inbox",
+        "email tab placement"
+      ],
+      "working_title": "Why do my emails land in the Promotions tab?",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for Promotions tab, Gmail tabs and primary inbox returned one incidental hit in klaviyo-email-flows-that-make-money. cold-email-deliverability-setup owns authentication and the DNS side and is the main link, what-should-i-put-in-a-business-newsletter owns newsletter content including the Apple Mail Privacy point about open rates, and klaviyo-email-flows owns ecommerce flows. Read all three in full, and keep strictly off authentication and off open-rate measurement, both of which are claimed. Practical. This brief needs sources: establish at Google's own documentation what actually determines tab placement versus what the folklore claims, because almost everything written on this topic is guesswork about image counts and the word free. Find out what Google documents about bulk sender requirements and about the tabs themselves, and state plainly which of the popular remedies have any documented basis. Then the honest finding, which is likely to be that tab placement is personalised per recipient and largely driven by engagement rather than by content tricks, which means the real levers are list quality, sending to people who asked, and making it trivial to unsubscribe so disengaged recipients leave rather than ignore you. Give the checks a reader can run this morning, including sending to their own seeded accounts across providers and looking at whether placement differs by recipient rather than by campaign. Close on the point that Promotions is not a spam folder and that a promotional email sitting in the Promotions tab is correctly filed, so the question worth asking is whether the email should have been promotional at all.",
+      "audience": "A US business owner whose email campaigns land under a tab nobody opens",
+      "city": null,
+      "expertise_link": "/expertise/content-marketing/",
+      "tags": [
+        "Email Marketing",
+        "Measurement",
+        "Conversion"
+      ]
+    },
+    {
+      "id": "b-225",
+      "slot": "morning",
+      "market": "India",
+      "primary_keyword": "which pages do buyers read before enquiring",
+      "secondary_keywords": [
+        "pages before conversion ga4",
+        "path to enquiry",
+        "what buyers read before contacting"
+      ],
+      "working_title": "Which pages do buyers read before they contact you?",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for which pages, path to conversion and assisted conversion returned only incidental hits in SEO posts, none of which owns it. is-my-website-traffic-real-or-bots owns the question of whether the traffic is real and the Hostname and internal-traffic checks, ga4-vs-google-ads-conversions owns the counting discrepancy, and why-is-my-landing-page-not-converting owns the page itself. Read all three in full and stay off data-quality territory, which is claimed. Practical, India market. The reason to write it is that almost every small business judges pages by their own traffic and conversions, which systematically undervalues the pages that do the convincing but are never the last click, and those are usually the pages the owner considers decorative. Establish at Google's documentation what GA4 actually offers for this, since the old assisted-conversion reports people remember are from Universal Analytics, and say plainly what is and is not available without heavy setup. Then give the method that works at small scale even if the reporting is thin, which is to ask the people who enquire. One line on the form or in the first reply, asking what they looked at or what convinced them, produces better evidence at this volume than any path report. The India specifics should be concrete: enquiries arriving on WhatsApp mean the path ends off-site, so the prefilled message is the only place to capture the page, which connects to the existing tracking post. Close on the point that the about page and the pricing page are usually the two doing the work and almost never the two getting credit.",
+      "audience": "An Indian business owner deciding which pages to improve or delete",
+      "city": null,
+      "expertise_link": "/expertise/seo/",
+      "tags": [
+        "Analytics",
+        "Conversion",
+        "Measurement"
       ]
     }
   ],
@@ -1598,6 +1745,27 @@
         "Branding",
         "Positioning",
         "LinkedIn"
+      ]
+    },
+    {
+      "id": "b-212",
+      "slot": "morning",
+      "market": "US",
+      "primary_keyword": "how long to run an a/b test small business",
+      "secondary_keywords": [
+        "statistical significance small traffic",
+        "when to stop a landing page test",
+        "ab testing low traffic site"
+      ],
+      "working_title": "How long should I run a test before I believe the result?",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for statistical significance, how long to run a test and test duration returned ZERO hits. Nothing on the site addresses it. landing-page-optimisation owns what to change on a page, vanity-metrics-vs-revenue-metrics owns which metrics to manage on, and why-does-my-monthly-marketing-report-never-tell-me-anything owns reporting, all worth linking. Practical and this one needs the arithmetic done honestly at source rather than asserted: work out, from a published sample-size calculation or a named statistics reference, roughly how many conversions per variant are needed to detect a realistic lift, and then state plainly what that means for a site with a few hundred visits a month. The honest finding, which is the reason to write it, is that most small business sites can never reach significance on a page test within a useful timeframe, so the correct advice is not to run the test better but to stop running tests and change things for reasons other than measurement. Then what to do instead: make changes that are obviously right rather than marginal, judge them on a longer window against the same month last year, and reserve real testing for the one or two pages with genuine volume. Give the one number the reader can compute from their own data, which is conversions per month per variant, and the rule that if it is in single figures the test is theatre. Close on the opinion that running an underpowered test is worse than running none, because it produces a confident answer that is noise and then gets built on.",
+      "audience": "A US small business owner being sold A/B testing on a low-traffic website",
+      "city": null,
+      "expertise_link": "/expertise/",
+      "tags": [
+        "Conversion",
+        "Measurement",
+        "Analytics"
       ]
     }
   ]
