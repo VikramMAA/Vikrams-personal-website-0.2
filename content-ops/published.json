@@ -3547,6 +3547,23 @@
       "published_at": "2026-12-02",
       "opening_pattern": "gives the reader a physical instruction to run on the two documents in front of them, search both proposals for one word, then reads the line they find as evidence that the quotes are not for the same job",
       "word_count": 1212
+    },
+    {
+      "brief_id": "b-248",
+      "slug": "deep-tech-marketing-tartu",
+      "title": "Why do Tartu County's deep tech companies struggle to explain what they do?",
+      "primary_keyword": "digital marketing for tartu county companies",
+      "market": "Estonia",
+      "city": "Tartu County",
+      "tags": [
+        "Deep Tech",
+        "Positioning",
+        "Estonia"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-02",
+      "opening_pattern": "opens with a specimen of the writing being criticised, a composite jargon sentence in quotes, then reads it twice, once as a grant reviewer who would approve it and once as a buyer who learns nothing from it",
+      "word_count": 1372
     }
   ]
 }
