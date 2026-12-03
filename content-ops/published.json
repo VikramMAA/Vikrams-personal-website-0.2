@@ -3581,6 +3581,23 @@
       "published_at": "2026-12-03",
       "opening_pattern": "opens on a definitional correction the reader does not expect, asking whether their site has a mobile version and answering no on their behalf, which disqualifies the explanation they came looking for",
       "word_count": 1344
+    },
+    {
+      "brief_id": "b-215",
+      "slug": "customer-complained-publicly",
+      "title": "A customer complained about us publicly. What do I do?",
+      "primary_keyword": "customer complained publicly what to do",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Reputation",
+        "Social Media",
+        "Process"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-03",
+      "opening_pattern": "counts the readership of the complaint and sorts it into the complainant, their friends and nineteen undecided strangers, then tells the reader they are drafting their reply to the wrong one of them",
+      "word_count": 1298
     }
   ]
 }
