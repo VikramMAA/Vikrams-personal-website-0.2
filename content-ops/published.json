@@ -3564,6 +3564,23 @@
       "published_at": "2026-12-02",
       "opening_pattern": "opens with a specimen of the writing being criticised, a composite jargon sentence in quotes, then reads it twice, once as a grant reviewer who would approve it and once as a buyer who learns nothing from it",
       "word_count": 1372
+    },
+    {
+      "brief_id": "b-213",
+      "slug": "ranks-on-desktop-but-not-mobile",
+      "title": "Why does my page rank on desktop but not on mobile?",
+      "primary_keyword": "page ranks on desktop but not mobile",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Technical SEO",
+        "SEO",
+        "Measurement"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-03",
+      "opening_pattern": "opens on a definitional correction the reader does not expect, asking whether their site has a mobile version and answering no on their behalf, which disqualifies the explanation they came looking for",
+      "word_count": 1344
     }
   ]
 }
