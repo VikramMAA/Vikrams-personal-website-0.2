@@ -3649,6 +3649,23 @@
       "published_at": "2026-12-05",
       "opening_pattern": "opens by quoting one line of the platform's own documentation as a verdict that disqualifies most readers before the question is even answered, then corrects the colour in the title as a second beat",
       "word_count": 1402
+    },
+    {
+      "brief_id": "b-226",
+      "slug": "remote-consultant-vs-local-agency-chicago",
+      "title": "Should a Cook County business hire a Chicago agency or someone remote?",
+      "primary_keyword": "remote marketing consultant vs local agency chicago",
+      "market": "US",
+      "city": "Cook County",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "Chicago"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-05",
+      "opening_pattern": "opens on the reader having sat through four pitches that were all good, and names that uniformity as the problem rather than the reassurance they read it as",
+      "word_count": 1302
     }
   ]
 }
