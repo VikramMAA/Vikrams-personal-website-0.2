@@ -3683,6 +3683,24 @@
       "published_at": "2026-12-06",
       "opening_pattern": "states a paradox as a flat rule before any scene or number, that the day you can comfortably ask is the day you do not need one, then names the rescue behaviour it explains",
       "word_count": 1396
+    },
+    {
+      "brief_id": "b-216",
+      "slug": "ask-customers-why-they-left",
+      "title": "Ask customers why they left. Then send the answer to the right person",
+      "primary_keyword": "ask customers why they left",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Retention",
+        "Process",
+        "Strategy"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-06",
+      "opening_pattern": "opens on a routing error stated as a flat claim, that the person who finds out a customer left is never the person who caused it, then follows the cancellation note to the desk where it cannot indict anyone",
+      "word_count": 1313,
+      "_note": "Brief b-216 was retargeted during the run. Its planned content (courtesy answer, price as the polite reason, sequence-not-motive questions, non-account-owner interviewer) was already published across why-customers-stop-buying, win-loss-analysis-for-small-business and competitor-undercutting-my-prices. Retargeted to the routing of churn evidence and the promise-versus-delivery distinction, deferring call mechanics to those posts."
     }
   ]
 }
