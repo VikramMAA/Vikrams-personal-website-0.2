@@ -579,4 +579,43 @@ export const previews: PreviewPage[] = [
       'No call needed. Tell me what is wrong with it, or ask me to write section 2 so you can judge it first.',
     ],
   },
+  {
+    slug: 'thebungalow-reno',
+    handle: '@thebungalow_reno',
+    titleSuffix: 'The Third Renovation',
+    notice:
+      'Nothing on this page is for sale. No checkout, no payment link. It is a mock-up of one idea for a guide in your name. If it is not for you, nothing happens.',
+    introHeading: 'Kate, in one paragraph',
+    intro:
+      'This is your third bungalow renovation, and that is the whole pitch. Almost everyone documenting a renovation is doing their first one and learning in public. You have done it twice already and are doing it again, which means you know what you would not repeat. That is the most valuable thing in the category and the hardest for anyone else to fake.',
+    mockHeading: 'What it could look like',
+    product: {
+      name: 'The Third Renovation',
+      subtitle: 'A 42-page guide to doing it properly the first time.',
+      description:
+        'Everything learned across three bungalows, written for someone starting their first: the order of works, where the money actually goes, the decisions that look small and are not, and the things worth paying someone else to do.',
+      yoursLine: YOURS,
+      price: '£24',
+    },
+    chaptersHeading: 'What is inside',
+    chapters: [
+      'Before you start: survey, budget and the realistic timeline',
+      'The order of works, and why getting it wrong costs twice',
+      'What to do yourself and what to pay for',
+      'Where the money actually goes, in ranges',
+      'Bungalow-specific: roofs, loft conversions, single-storey layouts',
+      'Choosing finishes once, not three times',
+      'Living in it while it happens',
+      'What I would do differently, three renovations in',
+    ],
+    notes: ['Section 8 is the chapter. It is also the one only you can write.'],
+    proposalHeading: 'Kate, here is the actual proposal',
+    proposal: [
+      'We build it. My team handles the writing, the design, the sales page, payments and delivery.',
+      'You get 50% of every sale. For as long as it sells, paid to you directly by the payment platform.',
+      'You approve everything before anything goes out in your name.',
+      'No exclusivity. Nothing you are doing now changes.',
+      'No call needed. Tell me what is wrong with it.',
+    ],
+  },
 ];
