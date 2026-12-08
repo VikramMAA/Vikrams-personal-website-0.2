@@ -3735,6 +3735,24 @@
       "published_at": "2026-12-07",
       "opening_pattern": "quotes the artefact itself, a three-way WhatsApp introduction message verbatim, then counts who is left in the group and notes that nothing happened for four days",
       "word_count": 1334
+    },
+    {
+      "brief_id": "b-232",
+      "slug": "marketing-agency-cost-harris-county",
+      "title": "How much does a digital marketing agency cost in Harris County?",
+      "primary_keyword": "how much does a digital marketing agency cost in harris county",
+      "market": "US",
+      "city": "Harris County",
+      "tags": [
+        "Pricing",
+        "Agency",
+        "Houston"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-08",
+      "opening_pattern": "opens with a verified claims statistic that inverts the brief's own premise, a 43.5% fall in Texas roofing claims, then puts the reader on both losing sides of a bet they could not have won",
+      "word_count": 1257,
+      "_note": "Brief assumed hurricane season produces a demand spike. Verified at source that the 2026 Atlantic season was extremely inactive (one hurricane) and Texas roofing claim volume fell 43.5% YoY through August per Verisk via trade press, so the article argues the spike is unforecastable in both directions. Seasonal budget allocation deliberately left to queued brief b-236 (Cook County)."
     }
   ]
 }
