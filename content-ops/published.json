@@ -3789,6 +3789,24 @@
       "opening_pattern": "opens by quoting the platform's two published category definitions back at the reader, then points out that their own email matches the one they are complaining about, so it was filed correctly",
       "word_count": 1292,
       "_note": "Verified at Google's own support documentation: Google defines the categories but does not document how Promotions placement is determined, and is silent on every popular remedy (image count, image-to-text ratio, trigger words, templates, link count). Also noted an inconsistency between Google's own pages on the spam-rate threshold (0.30% in one requirements list, 0.1% target with 0.3% ceiling in the detail and FAQ)."
+    },
+    {
+      "brief_id": "b-223",
+      "slug": "currency-risk-pricing-exporters",
+      "title": "Whose currency should you invoice in?",
+      "primary_keyword": "currency risk pricing for exporters",
+      "market": "Estonia",
+      "city": null,
+      "tags": [
+        "Pricing",
+        "Market Entry",
+        "Estonia"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-09",
+      "opening_pattern": "denies that any decision was ever made, reconstructing the moment the exposure was acquired by someone putting a dollar price on a page for cosmetic reasons, and names that as the decision",
+      "word_count": 1316,
+      "_note": "Second evening-slot post dated 2026-12-09, because the 8 December evening catch-up also carried today's date. Two published posts (selling-to-uk-customers-from-estonia, selling-saas-to-us-customers-from-europe) already instruct readers to price in the buyer's currency, so the conversion argument is treated as settled house position and this post takes the exposure and contract-shape half. Conversion fee figures are secondary-source only; no official provider rate cards were retrievable, so the article gives the order of magnitude and tells readers to check their own provider's schedule."
     }
   ]
 }
