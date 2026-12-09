@@ -618,4 +618,250 @@ export const previews: PreviewPage[] = [
       'No call needed. Tell me what is wrong with it.',
     ],
   },
+  {
+    slug: 'jamielouiseyoung',
+    handle: '@jamielouiseyoung',
+    titleSuffix: 'The First Year of Homeschooling',
+    notice:
+      'Nothing on this page is for sale. There is no checkout and no payment link. It is a mock-up of one idea for a guide in your name, built so you can react to something real rather than an email. If it is not for you, nothing happens.',
+    introHeading: 'Jamie, in one paragraph',
+    intro:
+      'Deciding to homeschool is the single highest-stakes decision your audience makes, and almost everything written about it is either a curriculum company selling something or a blog post from 2014. You are doing it now, in public, with 54,800 people watching. Your links are all affiliate, which means your audience already buys what you point at. They just buy it from the companies, not from you.',
+    mockHeading: 'What it could look like',
+    product: {
+      name: 'The First Year of Homeschooling',
+      subtitle: 'A 46-page guide for the family that has decided, and now has to actually do it.',
+      description:
+        'Not a case for homeschooling. The people buying this have already made that call. This is the part nobody hands you: what the law actually requires where you live, how to pick curriculum without spending a fortune on the wrong thing, and what a normal Tuesday looks like.',
+      yoursLine: YOURS,
+      price: '$29',
+    },
+    chaptersHeading: 'What is inside',
+    chapters: [
+      'The legal part, state by state, in plain language',
+      'Choosing curriculum without buying four of them',
+      'What a normal day actually looks like, by age',
+      'Setting up the space you have, not the one on Pinterest',
+      'The socialisation question, answered properly',
+      'Record keeping, and what you will wish you had kept',
+      'The first-year wobble, and what to do in it',
+      'Costs, in honest ranges',
+    ],
+    notes: [
+      'Section 7 is the one that earns the price. Every homeschooling family hits a month where they think they have ruined their children, and nobody writes about it.',
+    ],
+    proposalHeading: 'Jamie, here is the actual proposal',
+    proposal: [
+      'We build it. My team handles the research, the writing, the design, the payments and delivery to every buyer. You review it and correct it.',
+      'You get 50% of every sale. For as long as it sells, paid to you directly by the payment platform rather than through our account.',
+      'You approve everything. On the legal chapter that review is a real one. Nothing goes out until you are satisfied it is accurate.',
+      'No exclusivity. Keep every affiliate link and brand relationship exactly as it is.',
+      'No call needed. Tell me what is wrong with it, or tell me to write section 1 so you can judge the quality first.',
+    ],
+  },
+  {
+    slug: 'drea-mareee',
+    handle: '@drea_mareee',
+    titleSuffix: 'The Year of Small Traditions',
+    notice:
+      'Nothing on this page is for sale. No checkout, no payment link. It is a mock-up of one idea for a guide in your name, built so you can look at something real. If it is not for you, nothing happens.',
+    introHeading: 'Drea, in one paragraph',
+    intro:
+      'You already give away a Christmas bucket list template, and it is the most interesting thing on your whole links page. Everything else there points at Amazon, LTK or ShopMy, which pays you a slice of someone else\'s margin. The template is the one thing that is actually yours, and you are giving it away. That is usually a sign there is a paid version of the same idea that people would happily buy.',
+    mockHeading: 'What it could look like',
+    product: {
+      name: 'The Year of Small Traditions',
+      subtitle: 'A 42-page planner for families who want the year to feel like something.',
+      description:
+        'Twelve months of small, cheap, repeatable traditions, with the printables to run them. Not a scrapbook and not a chore chart. The thing your Christmas bucket list is, extended across the whole year.',
+      yoursLine: YOURS,
+      price: '$29',
+    },
+    chaptersHeading: 'What is inside',
+    chapters: [
+      'Why traditions fail, and the one rule that fixes it',
+      'Winter: the Christmas list, properly built out',
+      'Spring: outdoors, gardens, the first warm weekend',
+      'Summer: the long empty weeks, solved',
+      'Autumn: back to school and the cosy turn',
+      'Birthdays and the ones that are not Christmas',
+      'Traditions that cost nothing',
+      'The printables: lists, cards and trackers for all twelve months',
+    ],
+    notes: [
+      'Section 2 is your existing free template, finished. Section 8 is the reason people keep it rather than read it once.',
+    ],
+    proposalHeading: 'Drea, here is the actual proposal',
+    proposal: [
+      'We build it. My team handles the writing, the design, the sales page, payments and delivery.',
+      'You get 50% of every sale. For as long as it sells, paid to you directly by the payment platform.',
+      'You approve everything before anything goes out in your name.',
+      'No exclusivity. Keep the storefronts and every brand relationship. If you would rather keep the Christmas list free as a taster, that works fine and is probably smart.',
+      'No call needed. Tell me what is wrong with it, or tell me to build the winter section so you can judge the quality first.',
+    ],
+  },
+  {
+    slug: 'ashnicholel',
+    handle: '@ashnicholel',
+    titleSuffix: 'The Zone 8b Year',
+    notice:
+      'Nothing on this page is for sale. No checkout, no payment link. It is a mock-up of one idea for a guide in your name. If it is not for you, nothing happens.',
+    introHeading: 'Ashton, in one paragraph',
+    intro:
+      'You put your zone in your bio, which almost nobody does, and it is the most commercially interesting thing about your account. Nearly all gardening content is written for a temperate climate and quietly fails in a Texas summer. People in zone 8b read advice that tells them to plant in June and then watch everything die. Your reels average nearly 37,000 views against 17,000 followers, which means the reach is coming from outside your following too.',
+    mockHeading: 'What it could look like',
+    product: {
+      name: 'The Zone 8b Year',
+      subtitle: 'A 44-page sowing and harvest calendar for hot southern gardens.',
+      description:
+        'Written for the climate you actually garden in, where the problem is not frost but a July that kills everything. What to plant when, what to stop trying, and how to get a second season out of autumn.',
+      yoursLine: YOURS,
+      price: '$29',
+    },
+    chaptersHeading: 'What is inside',
+    chapters: [
+      'Why northern gardening advice fails here',
+      'The real calendar: month by month for 8b',
+      'Spring, which is shorter than you think',
+      'Surviving July and August',
+      'The autumn second season, the best-kept secret',
+      'Soil and water in a hot climate',
+      'What to grow that actually likes it here',
+      'From the garden to the kitchen',
+    ],
+    notes: [
+      'Section 5 is the chapter that would sell this. Most gardeners in your climate give up in August and never learn that autumn is the good part. Section 8 ties in the cooking side of your account rather than leaving it out.',
+    ],
+    proposalHeading: 'Ashton, here is the actual proposal',
+    proposal: [
+      'We build it. My team handles the research, the writing, the design, the payments and delivery.',
+      'You get 50% of every sale. For as long as it sells, paid to you directly by the payment platform.',
+      'You approve everything before anything goes out in your name. On planting dates the accuracy matters, so that review is a real one.',
+      'No exclusivity. Keep the Amazon and Lowe\'s storefronts and every affiliate link.',
+      'No call needed. Tell me what is wrong with it, or tell me to write the August chapter so you can judge it first.',
+    ],
+  },
+  {
+    slug: 'rooted-in-feathers',
+    handle: '@rooted_in_feathers',
+    titleSuffix: 'The First Flock',
+    notice:
+      'Nothing on this page is for sale. No checkout, no payment link. It is a mock-up of one idea for a guide in your name. If it is not for you, nothing happens.',
+    introHeading: 'Maria, in one paragraph',
+    intro:
+      'Backyard chickens is one of the few niches where people reliably pay for guides, and the proof is that several accounts your size already sell coop plans and keeping ebooks. You are not one of them. Your links are affiliate, which means your audience buys what you recommend and the margin goes to the retailer. The demand in this niche is already proven; the only question is whose name is on the thing being bought.',
+    mockHeading: 'What it could look like',
+    product: {
+      name: 'The First Flock',
+      subtitle: 'A 44-page guide to the first year of keeping chickens.',
+      description:
+        'Written for the person who has decided to get hens and has no idea what they are doing. Not a coop blueprint, which plenty of people sell. The year around it: choosing birds, what actually goes wrong, and the winter nobody prepares for.',
+      yoursLine: YOURS,
+      price: '$29',
+    },
+    chaptersHeading: 'What is inside',
+    chapters: [
+      'Before the birds: space, local rules, and the honest time cost',
+      'Choosing breeds for what you actually want',
+      'Chicks to point of lay, week by week',
+      'The coop: what matters and what is decoration',
+      'Feed, water and the things people overspend on',
+      'When something is wrong: a diagnosis chapter',
+      'Winter, moulting, and the egg drought',
+      'Year two, and whether to expand',
+    ],
+    notes: [
+      'Section 6 is the one people would pay for on its own. Section 7 is the one that stops them quitting in November.',
+    ],
+    proposalHeading: 'Maria, here is the actual proposal',
+    proposal: [
+      'We build it. My team handles the research, the writing, the design, the payments and delivery.',
+      'You get 50% of every sale. For as long as it sells, paid to you directly by the payment platform.',
+      'You approve everything. On anything to do with bird health that review is a real one, not a formality.',
+      'No exclusivity. Keep every affiliate link exactly as it is.',
+      'No call needed. Tell me what is wrong with it, or tell me to write the diagnosis chapter so you can judge it first.',
+    ],
+  },
+  {
+    slug: 'theobworld',
+    handle: '@theobworld',
+    titleSuffix: 'A Year of Home Education',
+    notice:
+      'Nothing on this page is for sale. No checkout, no payment link. It is a mock-up of one idea for a guide in your names, built so you can react to something real. If it is not for you, nothing happens.',
+    introHeading: 'Ozayr and Beenish, in one paragraph',
+    intro:
+      'You have been publishing a monthly record of your home education for well over a year. December, November, October, the STEM and art sessions, Ramadan and Eid, the move abroad. That is already a curriculum, documented month by month in public. It is just in a format that disappears and cannot be bought. Your reach is also unusually steady, which matters more than a viral spike: your typical reel does roughly what your average reel does.',
+    mockHeading: 'What it could look like',
+    product: {
+      name: 'A Year of Home Education',
+      subtitle: 'A 48-page planner built from a real year, not a theoretical one.',
+      description:
+        'Twelve months of a family actually doing this, with the sessions, the rhythms and the things that did not work. Written for families who have started and want to see how someone else structures a year.',
+      yoursLine: YOURS,
+      price: '£24',
+    },
+    chaptersHeading: 'What is inside',
+    chapters: [
+      'How we structure a week, and why',
+      'Month by month: what we covered and when',
+      'STEM and art sessions you can actually run at home',
+      'Learning outside the house',
+      'Marking the year: Ramadan, Eid and the seasons',
+      'Home educating while moving country',
+      'What we tried that did not work',
+      'Planning templates for your own year',
+    ],
+    notes: [
+      'Section 6 is yours alone. Very few home educating families have done it across an international move, and the ones about to do it have nowhere to look. Section 7 is the one that makes the whole thing trustworthy.',
+    ],
+    proposalHeading: 'Ozayr and Beenish, here is the actual proposal',
+    proposal: [
+      'We build it. My team handles the writing, the design, the sales page, payments and delivery.',
+      'You get 50% of every sale. For as long as it sells, paid to you directly by the payment platform.',
+      'You approve everything before anything is published in your names.',
+      'No exclusivity. Nothing you are doing now changes.',
+      'No call needed. Tell me what is wrong with it, or tell me to build one month so you can see the quality first.',
+    ],
+  },
+  {
+    slug: 'brooklynttaggart',
+    handle: '@brooklynttaggart',
+    titleSuffix: 'The Honest Wedding Budget',
+    notice:
+      'Nothing on this page is for sale. No checkout, no payment link. It is a mock-up of one idea for a guide in your name. If it is not for you, nothing happens.',
+    introHeading: 'Brooklyn, in one paragraph',
+    intro:
+      'Most of what you post is everyday life, which is lovely to follow and hard to sell. The exception is the wedding. People planning one read everything they can find, spend more than they planned, and have a fixed date they are working towards. That combination is unusual, and you have just been through the whole thing with an audience of nearly seventy thousand watching.',
+    mockHeading: 'What it could look like',
+    product: {
+      name: 'The Honest Wedding Budget',
+      subtitle: 'A 40-page guide to what it actually cost, and what we would do differently.',
+      description:
+        'Not inspiration. Numbers. What every part of it came to, which bits were worth it, which were not, and where the money quietly goes when nobody tells you.',
+      yoursLine: YOURS,
+      price: '$29',
+    },
+    chaptersHeading: 'What is inside',
+    chapters: [
+      'What ours cost, line by line',
+      'The order to book things in',
+      'Where the money goes that nobody warns you about',
+      'Worth it, and not worth it',
+      'Doing it yourself: what worked and what we regret',
+      'The guest list conversation',
+      'The month before',
+      'Templates: budget tracker, timeline, supplier checklist',
+    ],
+    notes: [
+      'Section 1 is the whole product. Almost nobody publishes real numbers, which is exactly why people search for them.',
+    ],
+    proposalHeading: 'Brooklyn, here is the actual proposal',
+    proposal: [
+      'We build it. My team handles the writing, the design, the sales page, payments and delivery.',
+      'You get 50% of every sale. For as long as it sells, paid to you directly by the payment platform.',
+      'You approve everything. You decide how much of your own spending you are comfortable publishing. If line-by-line numbers feel too personal, ranges work almost as well.',
+      'No exclusivity. Keep the storefronts and every brand code.',
+      'No call needed. Tell me what is wrong with it.',
+    ],
+  },
 ];
