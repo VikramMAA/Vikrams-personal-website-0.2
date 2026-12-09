@@ -3771,6 +3771,24 @@
       "opening_pattern": "refuses the reader's own framing of the count, telling them they do not have four platforms but one destination and three feeders, and that nobody has told them which feeder fills it",
       "word_count": 1242,
       "_note": "Late catch-up for the 2026-12-08 evening slot, which fired about 13h before the session next woke. Dated the real publish day per playbook. The house position on funding one channel (startup-marketing-small-budget, marketing-budget-percentage-of-revenue, estonian-startup-growth-playbook) is a floors argument; this post makes the evidence argument for the within-social case and links the budget version rather than restating it."
+    },
+    {
+      "brief_id": "b-224",
+      "slug": "emails-landing-in-promotions-tab",
+      "title": "Why do my emails land in the Promotions tab?",
+      "primary_keyword": "emails landing in promotions tab",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Email Marketing",
+        "Measurement",
+        "Conversion"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-09",
+      "opening_pattern": "opens by quoting the platform's two published category definitions back at the reader, then points out that their own email matches the one they are complaining about, so it was filed correctly",
+      "word_count": 1292,
+      "_note": "Verified at Google's own support documentation: Google defines the categories but does not document how Promotions placement is determined, and is silent on every popular remedy (image count, image-to-text ratio, trigger words, templates, link count). Also noted an inconsistency between Google's own pages on the spam-rate threshold (0.30% in one requirements list, 0.1% target with 0.3% ceiling in the detail and FAQ)."
     }
   ]
 }
