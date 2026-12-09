@@ -3753,6 +3753,24 @@
       "opening_pattern": "opens with a verified claims statistic that inverts the brief's own premise, a 43.5% fall in Texas roofing claims, then puts the reader on both losing sides of a bet they could not have won",
       "word_count": 1257,
       "_note": "Brief assumed hurricane season produces a demand spike. Verified at source that the 2026 Atlantic season was extremely inactive (one hurricane) and Texas roofing claim volume fell 43.5% YoY through August per Verisk via trade press, so the article argues the spike is unforecastable in both directions. Seasonal budget allocation deliberately left to queued brief b-236 (Cook County)."
+    },
+    {
+      "brief_id": "b-242",
+      "slug": "which-social-platform-small-business-india",
+      "title": "Which social media platform should a small Indian business be on?",
+      "primary_keyword": "social media marketing for small business india",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Social Media",
+        "Strategy",
+        "Measurement"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-09",
+      "opening_pattern": "refuses the reader's own framing of the count, telling them they do not have four platforms but one destination and three feeders, and that nobody has told them which feeder fills it",
+      "word_count": 1242,
+      "_note": "Late catch-up for the 2026-12-08 evening slot, which fired about 13h before the session next woke. Dated the real publish day per playbook. The house position on funding one channel (startup-marketing-small-budget, marketing-budget-percentage-of-revenue, estonian-startup-growth-playbook) is a floors argument; this post makes the evidence argument for the within-social case and links the budget version rather than restating it."
     }
   ]
 }
