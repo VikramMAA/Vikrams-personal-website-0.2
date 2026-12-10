@@ -3807,6 +3807,24 @@
       "opening_pattern": "denies that any decision was ever made, reconstructing the moment the exposure was acquired by someone putting a dollar price on a page for cosmetic reasons, and names that as the decision",
       "word_count": 1316,
       "_note": "Second evening-slot post dated 2026-12-09, because the 8 December evening catch-up also carried today's date. Two published posts (selling-to-uk-customers-from-estonia, selling-saas-to-us-customers-from-europe) already instruct readers to price in the buyer's currency, so the conversion argument is treated as settled house position and this post takes the exposure and contract-shape half. Conversion fee figures are secondary-source only; no official provider rate cards were retrievable, so the article gives the order of magnitude and tells readers to check their own provider's schedule."
+    },
+    {
+      "brief_id": "b-233",
+      "slug": "marketing-agency-cost-orange-county",
+      "title": "What should a marketing agency cost in Orange County?",
+      "primary_keyword": "how much does a digital marketing agency cost in orange county",
+      "market": "US",
+      "city": "Orange County",
+      "tags": [
+        "Pricing",
+        "Agency",
+        "Healthcare"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-10",
+      "opening_pattern": "opens on a liability asymmetry stated in two short sentences, that the agency cannot be disciplined by the licensing board and the reader can, and uses it to reframe the proposal comparison",
+      "word_count": 1268,
+      "_note": "Primary source for California BPC 651 could not be retrieved (leginfo and Justia both returned HTTP 403), so the statutory requirements are described from secondary summaries with that stated in the text and the reader pointed to counsel. The pricing argument does not rely on the exact wording. Compliance substance deferred to hipaa-compliant-marketing and state-privacy-laws-marketing-compliance per the brief; contract-length argument left to queued brief b-235 (King County)."
     }
   ]
 }
