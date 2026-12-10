@@ -3825,6 +3825,24 @@
       "opening_pattern": "opens on a liability asymmetry stated in two short sentences, that the agency cannot be disciplined by the licensing board and the reader can, and uses it to reframe the proposal comparison",
       "word_count": 1268,
       "_note": "Primary source for California BPC 651 could not be retrieved (leginfo and Justia both returned HTTP 403), so the statutory requirements are described from secondary summaries with that stated in the text and the reader pointed to counsel. The pricing argument does not rely on the exact wording. Compliance substance deferred to hipaa-compliant-marketing and state-privacy-laws-marketing-compliance per the brief; contract-length argument left to queued brief b-235 (King County)."
+    },
+    {
+      "brief_id": "b-218",
+      "slug": "what-does-maybe-later-mean",
+      "title": "What does \"maybe later\" actually mean in sales?",
+      "primary_keyword": "what does maybe later mean in sales",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Sales",
+        "Process",
+        "B2B"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-10",
+      "opening_pattern": "counts what the reader is carrying in their head rather than in the CRM, naming three specific stalled deals as a background hum, then points out that none of them ever said no",
+      "word_count": 1329,
+      "_note": "No-decision figures come from a single 2022 study repeated across secondary blogs, so the article states the direction and names the provenance problem rather than quoting decimals. Avoided re-quoting the Gartner buying-group figure (owned by how-to-run-a-discovery-call) and the Clozd closed-lost figures (owned by win-loss-analysis-for-small-business); both linked instead."
     }
   ]
 }
