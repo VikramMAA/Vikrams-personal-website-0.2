@@ -3861,6 +3861,24 @@
       "opening_pattern": "points at a document the reader already owns and has never read, the zero-results search log, and reframes it as a list of customers who asked for something and left with a blank page",
       "word_count": 1336,
       "_note": "Verified at Google's documentation: view_search_results fires on the presence of a URL query parameter, default list q/s/search/query/keyword, extra parameters configurable under advanced settings, and the unique_search_term caveat. Two things Google does NOT state and the article marks as unverified: whether enhanced measurement is on by default, and whether the Search term dimension is visible without registering a custom dimension. The JavaScript/AJAX conclusion is flagged in the text as a reading of the documented trigger rather than a quotation."
+    },
+    {
+      "brief_id": "b-227",
+      "slug": "remote-consultant-vs-local-agency-phoenix",
+      "title": "Is a local Phoenix agency worth it for a Maricopa County business?",
+      "primary_keyword": "remote marketing consultant vs local agency phoenix",
+      "market": "US",
+      "city": "Maricopa County",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "Phoenix"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-11",
+      "opening_pattern": "inverts the seasonal instinct in a flat claim, that the money is made in July and lost in February, then explains the loss as correct July behaviour continuing by default",
+      "word_count": 1307,
+      "_note": "The percentage-of-ad-spend conflict is already owned in full by how-much-does-a-digital-marketing-agency-cost (plus best-digital-marketing-agencies-2026 and how-to-choose-a-digital-marketing-consultant), so this post credits and links it and adds only the seasonal variant: the fee peaks in the months when restraint pays most. Seasonal CPC multiples could not be stood up; all sources are agency-published and measure incomparable things, so the article names the confound in the one usable figure and tells readers to compare their own July against April. Contract-terms territory left to the published Harris County post."
     }
   ]
 }
