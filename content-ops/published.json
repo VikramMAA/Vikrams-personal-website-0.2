@@ -3843,6 +3843,24 @@
       "opening_pattern": "counts what the reader is carrying in their head rather than in the CRM, naming three specific stalled deals as a background hum, then points out that none of them ever said no",
       "word_count": 1329,
       "_note": "No-decision figures come from a single 2022 study repeated across secondary blogs, so the article states the direction and names the provenance problem rather than quoting decimals. Avoided re-quoting the Gartner buying-group figure (owned by how-to-run-a-discovery-call) and the Clozd closed-lost figures (owned by win-loss-analysis-for-small-business); both linked instead."
+    },
+    {
+      "brief_id": "b-217",
+      "slug": "what-customers-search-on-your-website",
+      "title": "What are people typing into your website's search box?",
+      "primary_keyword": "what customers search on my website",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Analytics",
+        "SEO",
+        "Conversion"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-11",
+      "opening_pattern": "points at a document the reader already owns and has never read, the zero-results search log, and reframes it as a list of customers who asked for something and left with a blank page",
+      "word_count": 1336,
+      "_note": "Verified at Google's documentation: view_search_results fires on the presence of a URL query parameter, default list q/s/search/query/keyword, extra parameters configurable under advanced settings, and the unique_search_term caveat. Two things Google does NOT state and the article marks as unverified: whether enhanced measurement is on by default, and whether the Search term dimension is visible without registering a custom dimension. The JavaScript/AJAX conclusion is flagged in the text as a reading of the documented trigger rather than a quotation."
     }
   ]
 }
