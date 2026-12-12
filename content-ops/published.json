@@ -3897,6 +3897,24 @@
       "opening_pattern": "quotes the real search strings people type, each built around a named building rather than a locality, and shows the reader's site is organised the opposite way round",
       "word_count": 1224,
       "_note": "Rent bands taken from PG aggregator data published this year and explicitly caveated in the text, since the sources disagree by thousands of rupees for the same area. No publishable Bengaluru PG deposit figure could be found and the article says so, turning that into the argument for stating your own number. Differentiated from local-seo-for-gyms-india on both points it owns: catchment there is a plotted geographic shape, here it is a ranked list of named institutions; spikes there are festival and January, here they are joining dates and notice periods."
+    },
+    {
+      "brief_id": "b-219",
+      "slug": "client-pays-late-warning-signs",
+      "title": "Why do some clients always pay late?",
+      "primary_keyword": "client pays late warning signs",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Sales",
+        "Pricing",
+        "Process"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-12",
+      "opening_pattern": "relocates the cause to a specific earlier month and a specific remembered sentence, saying nothing went wrong in November, it went wrong in August when the reader said that was fine",
+      "word_count": 1358,
+      "_note": "Payment figures (Xero ~29 days to pay with ~8-9 days past due; Intuit 2026 survey 59% with 30+ day overdue, up from 47%; median DSO ~42 days under $10m revenue vs ~27 above $100m) all reached me through secondary summaries rather than the primary reports, and the article says so. The average-lateness figure is used as the corrective that makes the brief's argument work: a client six weeks overdue is a selection, not a trend. Credited how-to-handle-price-objections-without-discounting, which already lists payment up front among things to trade for."
     }
   ]
 }
