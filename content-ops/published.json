@@ -3915,6 +3915,24 @@
       "opening_pattern": "relocates the cause to a specific earlier month and a specific remembered sentence, saying nothing went wrong in November, it went wrong in August when the reader said that was fine",
       "word_count": 1358,
       "_note": "Payment figures (Xero ~29 days to pay with ~8-9 days past due; Intuit 2026 survey 59% with 30+ day overdue, up from 47%; median DSO ~42 days under $10m revenue vs ~27 above $100m) all reached me through secondary summaries rather than the primary reports, and the article says so. The average-lateness figure is used as the corrective that makes the brief's argument work: a client six weeks overdue is a selection, not a trend. Credited how-to-handle-price-objections-without-discounting, which already lists payment up front among things to trade for."
+    },
+    {
+      "brief_id": "b-246",
+      "slug": "harju-county-which-language-to-publish-in",
+      "title": "Estonian or English: which language should a Tallinn company publish in?",
+      "primary_keyword": "digital marketing for harju county companies",
+      "market": "Estonia",
+      "city": "Harju County",
+      "tags": [
+        "Market Entry",
+        "SEO",
+        "Estonia"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-13",
+      "opening_pattern": "opens on a verified ratio, roughly 160,000 active enterprises against 1.3 million people, and tells the reader to sit with it because the language question is really that ratio",
+      "word_count": 1128,
+      "_note": "The brief required verifying Harju company registration figures at the Business Register. No official county breakdown for businesses exists in readable form: the register publishes none, Statistics Estonia's county table (ER041) covers non-profits only, and the commercial aggregators disagree by ~16,000 companies and ~7 percentage points with national totals matching nothing official. So the planned 202,347 / 69% figures were dropped and the article says why. Verified national figures used instead, from Statistics Estonia's economic units page updated 16 January 2026: 159,827 economically active enterprises, ~139,774 private limited companies, and the 2021-2025 economic-units series rising from ~190,600 to ~207,000."
     }
   ]
 }
