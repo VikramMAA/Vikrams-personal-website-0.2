@@ -1,35 +1,31 @@
 name: Daily article
 
-# Publishes one article to the live site twice a day.
+# Publishes one article to vikramhere.com twice a day.
 #
-# This runs on GitHub's scheduler rather than on Claude Routines. The repo is
-# checked out by definition, GITHUB_TOKEN can push, and there is no session
-# infrastructure in between that can quietly fail to fire.
+# Runs on GitHub's scheduler rather than on a Claude scheduled task. The repo is
+# checked out as step one and GITHUB_TOKEN can push, so there is no session
+# sitting in between that can fail to fire or quietly accumulate context. Three
+# engine sessions were retired for bloat before this took over; the last reached
+# 770,000 tokens in a fortnight and cost $222 in re-read history. A fresh runner
+# per article has no history to re-read.
 #
-# GitHub's cron is UTC and it queues rather than guarantees: a run can be late
-# by several minutes under load, and GitHub skips schedules on repos with no
-# activity for 60 days. Both are fine here, since the engine itself commits
-# twice a day.
+# GitHub's cron is UTC and queues rather than guarantees, so a run can be a few
+# minutes late under load. GitHub also disables cron on repos with no activity
+# for 60 days, which cannot happen while this commits twice a day.
 #
-#   02:32 UTC = 08:02 IST  (morning slot)
-#   13:28 UTC = 18:58 IST  (evening slot)
-
-# DORMANT FALLBACK. The live schedule runs on Claude Routines, which bill
-# against the Claude subscription instead of the API. This workflow is kept
-# because it needs no session infrastructure and cannot fail silently, but it
-# needs a CLAUDE_CODE_OAUTH_TOKEN secret (from `claude setup-token`) to run at
-# all.
+#   02:32 UTC = 08:02 IST  (morning slot, practical and tactical)
+#   13:28 UTC = 18:58 IST  (evening slot, opinion, analysis or story)
 #
-# The cron lines are commented out on purpose. Left enabled without the secret
-# they fail twice a day and email a red X; left enabled WITH the secret they
-# would publish a second article on top of the Routine's. Uncomment them only
-# if the Routines are turned off first.
-#
-#   schedule:
-#     - cron: '32 2 * * *'   # 08:02 IST, morning slot
-#     - cron: '28 13 * * *'  # 18:58 IST, evening slot
+# Requires a CLAUDE_CODE_OAUTH_TOKEN repository secret, from `claude setup-token`.
+# That authenticates against the Claude subscription, so runs draw on the plan
+# rather than billing as API usage. It lasts 12 months and nothing warns you
+# before it expires: the symptom is every run failing at the Claude step with an
+# auth error, and the fix is regenerating it.
 
 on:
+  schedule:
+    - cron: '32 2 * * *'
+    - cron: '28 13 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -39,7 +35,8 @@ on:
         type: choice
         options: [morning, evening]
 
-# Never let a slow morning run collide with the evening one.
+# Never let a slow morning run collide with the evening one, and never let a
+# long refill run get cancelled halfway through rewriting the queue.
 concurrency:
   group: daily-article
   cancel-in-progress: false
@@ -47,10 +44,14 @@ concurrency:
 jobs:
   write:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # A normal run takes a few minutes. A run that also has to refill the queue
+    # writes 20-odd briefs with coverage checks against every published post,
+    # which is closer to half an hour.
+    timeout-minutes: 60
     permissions:
       contents: write
       id-token: write
+      issues: write
 
     steps:
       - name: Check out the live branch
@@ -77,58 +78,133 @@ jobs:
           node-version: 22
           cache: npm
 
-      - run: npm ci
+      - name: Is the Claude token configured yet?
+        id: token
+        env:
+          TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          # Lets the schedule go live before the secret exists. Without this the
+          # workflow would fail twice a day and open an issue each time, which is
+          # worse than waiting quietly.
+          if [ -z "$TOKEN" ]; then
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::CLAUDE_CODE_OAUTH_TOKEN is not set. Skipping. Add it in Settings > Secrets and variables > Actions, then this runs on the next slot."
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Has this slot already published today?
+        id: dedupe
+        if: steps.token.outputs.ready == 'true'
+        run: |
+          # The Claude scheduled tasks may still be running this same job during
+          # the handover. Publishing twice into one slot is worse than skipping,
+          # and this makes the two systems safe to overlap in either direction.
+          TODAY=$(date -u +%Y-%m-%d)
+          SLOT="${{ steps.slot.outputs.slot }}"
+          if python3 -c "
+          import json,sys
+          posts=json.load(open('content-ops/published.json'))['posts']
+          hit=[p for p in posts if p.get('published_at')=='$TODAY' and p.get('slot')=='$SLOT']
+          sys.exit(0 if hit else 1)
+          "; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::The $SLOT slot for $TODAY is already in published.json. Nothing to do."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install dependencies
+        if: steps.token.outputs.ready == 'true' && steps.dedupe.outputs.skip == 'false'
+        run: npm ci
 
       - name: Identify commits as the engine
+        if: steps.token.outputs.ready == 'true' && steps.dedupe.outputs.skip == 'false'
         run: |
           git config user.name  "vikramhere-content-bot"
           git config user.email "vikram.1996523@gmail.com"
 
       - name: Write and publish the article
+        if: steps.token.outputs.ready == 'true' && steps.dedupe.outputs.skip == 'false'
         uses: anthropics/claude-code-action@v1
         with:
-          # Authenticates against Vikram's Claude subscription, not the API.
-          # Generated with `claude setup-token` locally; valid 12 months.
-          # Usage counts against the plan, no separate API invoice.
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           claude_args: >-
-            --max-turns 60
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*),Bash(npm:*),Bash(git:*),Bash(ls:*),Bash(cat:*),Bash(date:*)"
+            --max-turns 120
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*),Bash(npm:*),Bash(git:*),Bash(ls:*),Bash(cat:*),Bash(date:*),Bash(grep:*),Bash(find:*),Bash(head:*),Bash(tail:*),Bash(wc:*),Bash(sed:*)"
           prompt: |
             Write and publish the ${{ steps.slot.outputs.slot }} article for vikramhere.com.
 
             Nobody is reviewing this. Whatever you commit goes live on the next
             Netlify build, so it has to be right first time.
 
-            You are already on the `main` branch with the repo checked out and
-            dependencies installed. Follow `content-ops/PLAYBOOK.md` exactly,
-            start to finish, with slot `${{ steps.slot.outputs.slot }}`. Skip
-            the playbook's step 1, the checkout is done.
+            You are already on `main` with the repo checked out and dependencies
+            installed. Follow `content-ops/PLAYBOOK.md` exactly, start to finish,
+            with slot `${{ steps.slot.outputs.slot }}`. Skip the playbook's step 1,
+            the checkout is done.
 
             The short version:
 
             1. `python3 content-ops/scripts/next_brief.py --slot ${{ steps.slot.outputs.slot }}`
-            2. Read `content-ops/VOICE.md` in full. It is the spec, not
-               background reading.
-            3. Search the web for the primary keyword plus 2026, both to check
-               nothing has changed and to find something specific worth saying.
-            4. Write 900 to 1400 words into `src/content/blog/<slug>.md`.
-            5. `python3 content-ops/scripts/lint_article.py src/content/blog/<slug>.md`
+            2. **Check the brief's `market` field before anything else.** It is
+               US, India or Estonia, and it decides the currency, the spelling
+               and the examples. The per-market rules are in `VOICE.md` and they
+               are not interchangeable. A US article must not read like an
+               Indian one with the currency swapped.
+            3. Read `content-ops/VOICE.md`. It is the spec, not background reading.
+            4. Search the web for the primary keyword plus the current year, both
+               to check nothing has changed and to find something specific worth
+               saying.
+            5. Write 900 to 1400 words into `src/content/blog/<slug>.md`.
+            6. `python3 content-ops/scripts/lint_article.py src/content/blog/<slug>.md`
                must exit 0.
-            6. `npm run build` must pass.
-            7. Append the entry to `content-ops/published.json`.
-            8. `git add`, `git commit`, then `git push origin HEAD:main`. Use that
-               exact refspec, it works whether or not the checkout left you on
-               a named branch.
+            7. `npm run build` must pass.
+            8. Append the entry to `content-ops/published.json`.
+            9. `git add`, `git commit`, then `git push origin HEAD:main`. Use that
+               exact refspec, it works whether or not the checkout left you on a
+               named branch.
 
-            There is no approval step and no human to escalate to. If
-            `next_brief.py` exits with `no_usable_brief`, refill the queue
-            yourself in this same run per playbook step 2, write the angles
-            properly, and carry on to publish. Never finish without either a
-            pushed commit or a clear statement of what stopped you.
+            ## Never block
 
-            The two rules that get skipped most: never use an em dash anywhere
-            in the article, and it must read like Vikram typing rather than
-            like an agency blog. The linter catches stock phrases. It cannot
-            catch boring, so read your own draft before committing and rewrite
-            the middle if it says nothing a reader could not have guessed.
+            There is no approval step and no human to escalate to. Do not end
+            your turn with a question. If the queue is low or `next_brief.py`
+            exits with `no_usable_brief`, refill it yourself in this same run per
+            playbook step 2, write the angles properly, and carry on to publish.
+            If something is genuinely ambiguous, make the call the playbook
+            implies, publish, and note the decision in one line.
+
+            Finish with a pushed commit, or with a plain statement of what
+            stopped you. Never with a question.
+
+            ## The two rules that get skipped most
+
+            Never use an em dash anywhere in the article. And it must read like
+            Vikram typing rather than like an agency blog. The linter catches
+            stock phrases; it cannot catch boring, so read your own draft before
+            committing and rewrite the middle if it says nothing a reader could
+            not have guessed.
+
+      - name: Open an issue if the run failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Silence is the failure mode that has cost the most here: a schedule
+          # that stopped firing went unnoticed for five days, and missing runs
+          # for a month. A failed run should leave something behind that is hard
+          # to miss, not just a red tick in a tab nobody opens.
+          gh issue create \
+            --title "Daily article run failed (${{ steps.slot.outputs.slot }}, $(date -u +%Y-%m-%d))" \
+            --label "automation" \
+            --body "The ${{ steps.slot.outputs.slot }} article run failed and nothing was published.
+
+          Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+          Most likely causes, in the order worth checking:
+
+          1. \`CLAUDE_CODE_OAUTH_TOKEN\` has expired. It lasts 12 months and nothing warns beforehand. Regenerate with \`claude setup-token\` and update the secret.
+          2. The editorial queue ran dry for the market that came up, and the refill could not find unused clusters in that market's keyword plan.
+          3. \`npm run build\` failed, usually unquoted YAML or a bad date in the new post's frontmatter.
+          4. The linter blocked the draft and the run could not get it clean.
+
+          The next scheduled slot will try again on its own. Two consecutive failures mean something needs fixing by hand." || true

@@ -38,40 +38,54 @@ To change the voice, edit `VOICE.md`. To ban another phrase, add it to
 
 ## What actually runs this
 
-Two Claude Routines, firing into one long-lived session that has the repo
-checked out on `main`:
+`.github/workflows/daily-article.yml`, on GitHub's scheduler.
 
-| Routine | Fires | Slot |
-| --- | --- | --- |
-| Morning article 08:02 IST | `32 2 * * *` UTC | practical, tactical |
-| Evening article 18:58 IST | `28 13 * * *` UTC | opinion, analysis, story |
+| Fires | Slot |
+| --- | --- |
+| `32 2 * * *` UTC = 08:02 IST | morning, practical and tactical |
+| `28 13 * * *` UTC = 18:58 IST | evening, opinion, analysis or story |
 
-Both run on the Claude subscription, so there is no API bill and no token to
-rotate. The session they fire into is titled "vikramhere.com article engine".
+Each run is a fresh runner with nothing carried over. That is the whole point.
 
-### Why it is built this way
+**Required once:** a `CLAUDE_CODE_OAUTH_TOKEN` repository secret. Generate it by
+running `claude setup-token` in a terminal logged into Claude Code, then paste it
+into Settings, Secrets and variables, Actions, New repository secret. It
+authenticates against the Claude subscription rather than the API, so runs draw
+on the plan instead of billing separately. It lasts 12 months and nothing warns
+you before it expires; the symptom is every run failing at the Claude step with
+an auth error.
 
-The first attempt used Routines that spawned a fresh session per firing. That
-failed twice over and published nothing for five days. Worth knowing, because
-both traps are easy to fall back into:
+Until that secret exists the workflow runs, notices it is missing and skips
+cleanly. It does not fail and does not nag.
 
-1. **The cron was silently dropped.** The scheduling parameter is
-   `cron_expression`. Passing `cron` is accepted without an error and the
-   Routine simply never gets a fire time. A Routine with
-   `next_run_at: 0001-01-01T00:00:00Z` is not scheduled, whatever `enabled`
-   says. Check that field after creating one.
-2. **Fresh-session Routines get no repository.** There is no source parameter
-   on trigger creation, so the fired session woke up with no checkout, no
-   credentials and no way to get either. Binding to a persistent session that
-   was created *with* `source_url` is what fixes it.
+To test without waiting: Actions, Daily article, Run workflow, pick a slot.
 
-### Fallback
+### Why it is not run from a Claude session any more
 
-`.github/workflows/daily-article.yml` does the same job on GitHub's scheduler.
-Its cron lines are commented out on purpose, so it currently only runs from
-Actions → Daily article → Run workflow.
+Three engine sessions were retired for context bloat. Scheduled tasks fire into a
+persistent session, so every run re-reads the entire conversation before writing.
+The last one reached 770,801 tokens in a fortnight and cost $222 in re-read
+history against 2.7M tokens of actual output. Rotating the session by hand works
+but is a weekly chore.
 
-To switch to it: disable both Routines, add a `CLAUDE_CODE_OAUTH_TOKEN` secret
-(from `claude setup-token`, subscription-backed, 12 month life), then uncomment
-the two cron lines. Do not run both systems at once or you get two articles per
-slot.
+Two traps worth recording, because both cost real time:
+
+1. **The scheduling parameter is `cron_expression`.** Passing `cron` is accepted
+   without an error and the task simply never gets a fire time. A task showing
+   `next_run_at: 0001-01-01T00:00:00Z` is not scheduled, whatever `enabled` says.
+2. **Tasks that spawn a fresh session per run get no repository and no MCP
+   tools.** `add_repo` appears in the tool list but is not callable, so the run
+   has no checkout and no credentials and dies in seconds. Tested twice.
+
+### Guards
+
+Two cheap checks run before Claude is invoked:
+
+- **Token present.** Skips quietly if the secret is not set.
+- **Already published.** Skips if `published.json` already has an entry for
+  today's date and this slot, so this and a Claude scheduled task can overlap
+  during a handover without publishing twice into one slot.
+
+A failed run opens an issue labelled `automation`, because silence has been the
+expensive failure mode here: a schedule that stopped firing went unnoticed for
+five days, and a month of missing runs went unnoticed entirely.
