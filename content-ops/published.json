@@ -4005,6 +4005,24 @@
       "opening_pattern": "states that the engagement has exactly one possible result and that the reader paid for a negative outcome the calendar had already guaranteed, blaming arithmetic rather than the agency",
       "word_count": 1313,
       "_note": "Published sales cycle benchmarks are vendor-sourced and disagree on where the clock starts (84-day median from a sales-software vendor study; RAIN Group mid-market ~92 days vs ~68 in 2019; enterprise 90-180+ days; one source 7-9 months citing Ebsta/Pavilion), and one commentary notes no independent ungated dataset publishes cycle length by ACV band. Article states that and pushes the reader to their own CRM median, per the brief. how-long-does-seo-take owns the first half of the sum (time to first touches) and its contract checkpoints, so it is credited and the additive sales-cycle half is the new argument. Distinguished from marketing-agency-cost-miami-dade, which covers repeated setup rather than a single term being too short to read."
+    },
+    {
+      "brief_id": "b-268",
+      "slug": "marketing-automation-small-business-india",
+      "title": "Does a small business in India need marketing automation?",
+      "primary_keyword": "marketing automation for small business india",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Automation",
+        "Process",
+        "Small Business"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-15",
+      "opening_pattern": "opens on the artefact of a sales demo, an eleven-box automation flowchart with a monthly price at the end, concedes it looked like competence, then answers flatly in the third paragraph that two messages replace it",
+      "word_count": 1364,
+      "_note": "News hook verified at source: Meta's own newsroom post of May 2026 announcing Business AI for Indian SMBs, in the WhatsApp Business app under Tools. The page never says free and publishes no price, and gates eligibility on unlisted criteria with a phased rollout, so the article states both caveats rather than calling it free, which most secondary coverage does. India per-message rates were deliberately not quoted: sources conflict badly (Rs 0.8631 marketing / Rs 0.115 utility from Free Press Journal and Cashify, Rs 1.09 / Rs 0.145 from AISensy, Rs 0.86 / Rs 0.13 from MyOperator as July 2025) and Meta's own pricing page does not list India rates. Only the marketing-to-utility ratio is used, at roughly seven times, attributed in the prose to the providers publishing India rate cards. Per the brief, crm-for-small-business-india owns the quiet-lead cadence and the four columns so it is linked rather than restated, and whatsapp-list-you-do-not-own owns the platform exposure argument. Platform vendor fees were given as a floor of Rs 3,000 a month framed as observation, because the higher figures circulating are all from vendor-affiliated blogs."
     }
   ]
 }
