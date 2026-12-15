@@ -1424,3 +1424,179 @@ US | how-long-to-run-an-ab-test | How long should I run a test before I believe 
     - So what do you do instead
     - Why an underpowered test is worse than no test
     - Before lunch
+India | does-blogging-still-work | Does blogging still work in 2026?
+    - The case against, made honestly
+    - The posts that died deserved to
+    - The ten post test, which takes about twenty minutes
+    - Why your retainer produces four posts a month
+    - What publishing twice a day has taught me
+    - Where I come out
+US | marketing-agency-cost-los-angeles-county | How much does a digital marketing agency cost in Los Angeles County?
+    - A second language is a second campaign, not a line item
+    - The media budget does something you were not warned about
+    - Three things to count in an LA proposal
+    - What the entertainment and ecommerce thing does to your quote
+    - Before lunch
+Estonia | deep-tech-marketing-tartu | Why do Tartu County's deep tech companies struggle to explain what they do?
+    - The money is not the problem
+    - Nobody searches for a thing they cannot name
+    - The register you learned from the grant system
+    - The thirty second test
+    - What to put at the top of the page instead
+    - Where I come out
+US | ranks-on-desktop-but-not-mobile | Why does my page rank on desktop but not on mobile?
+    - Work out which of the three you are
+    - If the HTML is identical, your phone is a bad instrument
+    - If the HTML does differ, this is the parity list
+    - The check that settles it
+    - Before lunch
+US | customer-complained-publicly | A customer complained about us publicly. What do I do?
+    - The first hour goes on one question
+    - You are not writing to the person who is angry
+    - The tone finding that should change your draft
+    - If it is true and it matters, say it first
+    - Where I come out
+India | local-seo-for-chartered-accountants | How do chartered accountants in India get clients online?
+    - What the guidelines actually say
+    - The three that actually trip practices up
+    - Where I have to be honest: paid ads
+    - The calendar is the strategy
+    - Before lunch
+US | should-i-publish-my-method | Should I publish content my competitors will copy?
+    - Say out loud what you are protecting
+    - Vagueness is free, which is why it signals nothing
+    - The 2026 version of this worry points the wrong way
+    - The three exceptions, which are real
+    - The test, and what passing it proves
+India | whatsapp-green-tick-verification | How do I get the green tick on WhatsApp Business?
+    - The five criteria, as Meta lists them
+    - The thing nobody mentions, which is worth more than the badge
+    - The order of operations
+    - What trips up Indian applicants
+    - Before lunch
+US | remote-consultant-vs-local-agency-chicago | Should a Cook County business hire a Chicago agency or someone remote?
+    - Nobody can tell you how many agencies are here
+    - Proximity is a premium you can only charge when it is rare
+    - The diligence questions have answers now
+    - Ask for documents, not answers
+    - Where I come out
+Estonia | customer-reference-bench-b2b | How do I get customers who will take a reference call?
+    - Ask on the day it goes right
+    - Scope it small enough to be easy
+    - The bench is a spreadsheet, not a feeling
+    - How references get burned
+    - What to give back, and what not to
+    - Before lunch
+US | ask-customers-why-they-left | Ask customers why they left. Then send the answer to the right person
+    - The two failures, and why they look the same
+    - Why the evidence never reaches the people who made the promise
+    - The question that sorts them
+    - What to do with the answers
+    - The version nobody wants to hear
+    - Where I come out
+US | find-pages-nobody-visits | How do I find the pages on my site nobody visits?
+    - Build the list by subtraction
+    - Before you delete anything, two checks
+    - The three outcomes
+    - The case worth separating out
+    - Two timing rules
+    - Before lunch
+India | referral-is-not-a-warm-lead | Why is a referral not the same as a warm lead?
+    - The statistics are right, and that is what hides the problem
+    - You cannot ask the normal questions, and that is the real mechanism
+    - Three questions, and the line that makes them safe
+    - Declining well is the more valuable skill
+    - Where I come out
+US | marketing-agency-cost-harris-county | How much does a digital marketing agency cost in Harris County?
+    - A flat retainer is the wrong instrument for a lottery
+    - Three terms, written before the season
+    - The question that tests the proposal
+    - What this is not
+    - The structural footnote on Texas
+    - Before lunch
+India | which-social-platform-small-business-india | Which social media platform should a small Indian business be on?
+    - The numbers everybody quotes are not reliable
+    - Spreading does not hedge the risk, it blinds you
+    - The audit, from your phone, ninety minutes
+    - The counter-argument that is actually right
+    - Where I come out
+US | emails-landing-in-promotions-tab | Why do my emails land in the Promotions tab?
+    - What Google actually documents
+    - The remedies you have read are not in the documentation
+    - What is documented is about your list
+    - The check to run this morning
+    - Before lunch
+Estonia | currency-risk-pricing-exporters | Whose currency should you invoice in?
+    - What each choice actually does
+    - The fees matter more than the rate, until suddenly they do not
+    - The three shapes, and what to write down
+    - What nobody can do for you
+    - Where I come out
+US | marketing-agency-cost-orange-county | What should a marketing agency cost in Orange County?
+    - Why the cheap quote is cheap
+    - The line items that should be there
+    - The check to run this morning
+    - The counterweight, in your favor
+    - Before lunch
+US | what-does-maybe-later-mean | What does "maybe later" actually mean in sales?
+    - What the number says, and how much to trust it
+    - Two maybes, one question
+    - The attention tax
+    - Make it mechanical
+    - Where I come out
+India | what-customers-search-on-your-website | What are people typing into your website's search box?
+    - Whether you are recording anything at all
+    - Whether you can see the actual words
+    - What this list tells you that no tool can
+    - The three fixes, in order of value
+    - Before lunch
+US | remote-consultant-vs-local-agency-phoenix | Is a local Phoenix agency worth it for a Maricopa County business?
+    - The numbers are a mess and the direction is not
+    - The fee model has a seasonal version nobody mentions
+    - Three questions, and none of them is about July
+    - The franchise part, briefly
+    - Where I come out
+India | pg-hostel-local-seo-bengaluru | How do PG and hostel owners in Bengaluru get direct enquiries?
+    - Your catchment is a building, not a shape
+    - State the rent, because the portals already have
+    - The calendar is joining dates, not seasons
+    - What your page has that a portal listing cannot
+    - Before lunch
+US | client-pays-late-warning-signs | Why do some clients always pay late?
+    - The averages say this is not happening to you by accident
+    - Four signals, and you saw all of them
+    - The sale trains the payer
+    - What to change in the next proposal
+    - The honest limit
+Estonia | harju-county-which-language-to-publish-in | Estonian or English: which language should a Tallinn company publish in?
+    - The number nobody actually publishes
+    - Why Tallinn's position differs from Tartu's
+    - The decision test, on your own numbers
+    - What committing actually means
+    - Before lunch
+US | website-pages-nobody-needs | Half your website answers an objection nobody has any more
+    - Each one was right at the time
+    - The cost is suggestion, not clutter
+    - This is not the audit you ran last week
+    - The method is a conversation, not a tool
+    - Three things to do with what you find
+    - Where I come out
+US | marketing-agency-cost-miami-dade | How much does a digital marketing agency cost in Miami-Dade County?
+    - What the tenure data actually says
+    - The arithmetic to run on your own numbers
+    - What to keep so the next ramp is shorter
+    - One line on language, because it is a pricing question here
+    - Before lunch
+India | ios-attribution-india | Is Apple's tracking change really why my ads stopped working?
+    - The number, and what it is not
+    - What actually went dark
+    - The exception, and it is real
+    - The check that tells you which advertiser you are
+    - Where I come out
+US | marketing-agency-cost-king-county | What does a marketing agency cost in King County, and how long should the contract run?
+    - The term is a sum of two numbers
+    - What the published cycle numbers are worth
+    - Getting your own median before lunch
+    - The fair counter-argument
+    - The local part
+    - Before lunch
