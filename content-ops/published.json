@@ -4023,6 +4023,24 @@
       "opening_pattern": "opens on the artefact of a sales demo, an eleven-box automation flowchart with a monthly price at the end, concedes it looked like competence, then answers flatly in the third paragraph that two messages replace it",
       "word_count": 1364,
       "_note": "News hook verified at source: Meta's own newsroom post of May 2026 announcing Business AI for Indian SMBs, in the WhatsApp Business app under Tools. The page never says free and publishes no price, and gates eligibility on unlisted criteria with a phased rollout, so the article states both caveats rather than calling it free, which most secondary coverage does. India per-message rates were deliberately not quoted: sources conflict badly (Rs 0.8631 marketing / Rs 0.115 utility from Free Press Journal and Cashify, Rs 1.09 / Rs 0.145 from AISensy, Rs 0.86 / Rs 0.13 from MyOperator as July 2025) and Meta's own pricing page does not list India rates. Only the marketing-to-utility ratio is used, at roughly seven times, attributed in the prose to the providers publishing India rate cards. Per the brief, crm-for-small-business-india owns the quiet-lead cadence and the four columns so it is linked rather than restated, and whatsapp-list-you-do-not-own owns the platform exposure argument. Platform vendor fees were given as a floor of Rs 3,000 a month framed as observation, because the higher figures circulating are all from vendor-affiliated blogs."
+    },
+    {
+      "brief_id": "b-254",
+      "slug": "performance-max-brand-exclusions",
+      "title": "How do I stop Performance Max from eating my brand searches?",
+      "primary_keyword": "performance max brand exclusions",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Google Ads",
+        "Performance Max",
+        "Measurement"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-16",
+      "opening_pattern": "absolves the machine in a one-line opening, that Performance Max is not stealing brand traffic, then explains it obeyed an instruction to find the cheapest conversions and invoiced for customers who were arriving anyway",
+      "word_count": 1364,
+      "_note": "Every click path verified at Google's own help pages during the run (answer/14450499 for creating a brand list, answer/14505308 for applying exclusions, answer/13721847 for brand settings), because the brief required it and this interface has been renamed before. The brief's own premise was wrong and is corrected in the post: brand LISTS are account level, brand EXCLUSIONS are applied per campaign, and the unapplied list is the real failure mode. Google contradicts itself on scope and the article says so: answer/14505308 says Performance Max exclusions cover 'only Search, Shopping, and YouTube search inventory' while answer/13721847 says 'Search and Shopping inventory'. Neither page shows a last-updated date. The post tells readers to plan for the narrower reading. Did not repeat two stale notes on those pages: the 'wide availability expected later in 2024' rollout line, and the May 27 2025 AI Max upgrade still written in future tense, which answer/14505308 says does not affect Performance Max anyway. Variant and parent/child brand handling is quoted from Google rather than asserted. Measurement rests on the Performance Max search terms report now carrying impressions, clicks and cost; its March 2023 data floor and the absence of store visits and store sales are both stated. The $1,400 to $300 figures are labelled as an example, not as data."
     }
   ]
 }
