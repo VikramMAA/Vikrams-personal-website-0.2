@@ -4041,6 +4041,24 @@
       "opening_pattern": "absolves the machine in a one-line opening, that Performance Max is not stealing brand traffic, then explains it obeyed an instruction to find the cheapest conversions and invoiced for customers who were arriving anyway",
       "word_count": 1364,
       "_note": "Every click path verified at Google's own help pages during the run (answer/14450499 for creating a brand list, answer/14505308 for applying exclusions, answer/13721847 for brand settings), because the brief required it and this interface has been renamed before. The brief's own premise was wrong and is corrected in the post: brand LISTS are account level, brand EXCLUSIONS are applied per campaign, and the unapplied list is the real failure mode. Google contradicts itself on scope and the article says so: answer/14505308 says Performance Max exclusions cover 'only Search, Shopping, and YouTube search inventory' while answer/13721847 says 'Search and Shopping inventory'. Neither page shows a last-updated date. The post tells readers to plan for the narrower reading. Did not repeat two stale notes on those pages: the 'wide availability expected later in 2024' rollout line, and the May 27 2025 AI Max upgrade still written in future tense, which answer/14505308 says does not affect Performance Max anyway. Variant and parent/child brand handling is quoted from Google rather than asserted. Measurement rests on the Performance Max search terms report now carrying impressions, clicks and cost; its March 2023 data floor and the absence of store visits and store sales are both stated. The $1,400 to $300 figures are labelled as an example, not as data."
+    },
+    {
+      "brief_id": "b-206",
+      "slug": "largest-customer-product-roadmap",
+      "title": "Is your biggest customer writing your product roadmap?",
+      "primary_keyword": "largest customer controlling product roadmap",
+      "market": "Estonia",
+      "city": null,
+      "tags": [
+        "SaaS",
+        "Strategy",
+        "Estonia"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-16",
+      "opening_pattern": "opens on the language founders use for this customer, anchor client and design partner and reference account, and says each phrase takes a dependency and makes it sound like a strategy, before separating revenue concentration from evidence concentration",
+      "word_count": 1292,
+      "_note": "Only one external figure used, and it is attributed in prose: Allan Martinson, president of the Estonian Founders Society, on the sector being profitable with profits replacing investor funding, reported by Estonian World on 6 January 2026. Deliberately dropped the sector aggregates that circulate alongside it, because two sources disagree and neither dates them: Dealroom (23 Nov 2026, citing the Ministry of Economic Affairs) says turnover grew 18% 'last year' with no year named, while Estonian World quotes Martinson on a forecast to exceed EUR 5.1bn, 'nearly 20% higher', and EUR 1.8bn added value at 4.3% of GDP, also undated. Those are a stated growth figure and a forecast and must not be merged, so none of them is in the post. The profitability claim earns its place because it inverts the usual reading: profit funded operations make a dominant customer harder to drop, not easier. Design-partner material (the stage being meant to end, the 18-month comfort trap, niche requests adding complexity that helps one customer and hurts the product) is from secondary commentary and is framed as a pattern rather than cited as data. Per the brief, client-concentration-risk-small-business owns the revenue arithmetic and ASC 280 disclosure and is linked as the financial half rather than restated, and b-200's published post customer-interviews-when-customers-are-abroad carries the practical second-opinion research. EUR 15,000 is an illustrative quote, not a benchmark."
     }
   ]
 }
