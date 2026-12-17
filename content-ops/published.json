@@ -4059,6 +4059,24 @@
       "opening_pattern": "opens on the language founders use for this customer, anchor client and design partner and reference account, and says each phrase takes a dependency and makes it sound like a strategy, before separating revenue concentration from evidence concentration",
       "word_count": 1292,
       "_note": "Only one external figure used, and it is attributed in prose: Allan Martinson, president of the Estonian Founders Society, on the sector being profitable with profits replacing investor funding, reported by Estonian World on 6 January 2026. Deliberately dropped the sector aggregates that circulate alongside it, because two sources disagree and neither dates them: Dealroom (23 Nov 2026, citing the Ministry of Economic Affairs) says turnover grew 18% 'last year' with no year named, while Estonian World quotes Martinson on a forecast to exceed EUR 5.1bn, 'nearly 20% higher', and EUR 1.8bn added value at 4.3% of GDP, also undated. Those are a stated growth figure and a forecast and must not be merged, so none of them is in the post. The profitability claim earns its place because it inverts the usual reading: profit funded operations make a dominant customer harder to drop, not easier. Design-partner material (the stage being meant to end, the 18-month comfort trap, niche requests adding complexity that helps one customer and hurts the product) is from secondary commentary and is framed as a pattern rather than cited as data. Per the brief, client-concentration-risk-small-business owns the revenue arithmetic and ASC 280 disclosure and is linked as the financial half rather than restated, and b-200's published post customer-interviews-when-customers-are-abroad carries the practical second-opinion research. EUR 15,000 is an illustrative quote, not a benchmark."
+    },
+    {
+      "brief_id": "b-236",
+      "slug": "marketing-agency-cost-cook-county",
+      "title": "How much does a digital marketing agency cost in Cook County?",
+      "primary_keyword": "how much does a digital marketing agency cost in cook county",
+      "market": "US",
+      "city": "Cook County",
+      "tags": [
+        "Pricing",
+        "Agency",
+        "Budgeting"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-17",
+      "opening_pattern": "pairs two Cook County businesses with opposite calendars, a Berwyn roofer and an Oak Park restaurant group, handed the identical proposal with twelve equal payments, then states that one of them is wrong and it is not the price",
+      "word_count": 1257,
+      "_note": "Corrected the brief: it listed Naperville as a local example, but Naperville is in DuPage and Will counties, not Cook, so naming it in a Cook County post would be exactly the fake local detail VOICE.md warns about. Used Berwyn, Oak Park and the North Shore inside the county instead. Seasonality figures are WebFX's national home services search analysis, republished widely this year, and the post says plainly in its own prose that they are national and that nobody publishes monthly volume for Cook County, pushing the reader to their own Google Ads and Search Console geo data. ServiceTitan's Chicago cold-spell definition (below 22F for two consecutive days against a winter average near 37) is used as a weather trigger, not as search data. Did not restate the national ranges as substance per the brief: how-much-does-a-digital-marketing-agency-cost is linked for the rate, and the three conflicting 2026 benchmark figures are given only to show the spread and that agencies publish them. Stayed entirely off remote-consultant-vs-local-agency-chicago's proximity argument and diligence questions, linking it once. marketing-budget-percentage-of-revenue owns capacity-first and the percentage question, annual-marketing-plan-small-business owns the plan, and q4-marketing-plan-retail owns the concentrated-quarter case including 'decide January in October', so this post owns the twelve-month shape and the decision-month versus revenue-month distinction instead."
     }
   ]
 }
