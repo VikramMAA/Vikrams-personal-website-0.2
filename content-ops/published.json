@@ -4077,6 +4077,24 @@
       "opening_pattern": "pairs two Cook County businesses with opposite calendars, a Berwyn roofer and an Oak Park restaurant group, handed the identical proposal with twelve equal payments, then states that one of them is wrong and it is not the price",
       "word_count": 1257,
       "_note": "Corrected the brief: it listed Naperville as a local example, but Naperville is in DuPage and Will counties, not Cook, so naming it in a Cook County post would be exactly the fake local detail VOICE.md warns about. Used Berwyn, Oak Park and the North Shore inside the county instead. Seasonality figures are WebFX's national home services search analysis, republished widely this year, and the post says plainly in its own prose that they are national and that nobody publishes monthly volume for Cook County, pushing the reader to their own Google Ads and Search Console geo data. ServiceTitan's Chicago cold-spell definition (below 22F for two consecutive days against a winter average near 37) is used as a weather trigger, not as search data. Did not restate the national ranges as substance per the brief: how-much-does-a-digital-marketing-agency-cost is linked for the rate, and the three conflicting 2026 benchmark figures are given only to show the spread and that agencies publish them. Stayed entirely off remote-consultant-vs-local-agency-chicago's proximity argument and diligence questions, linking it once. marketing-budget-percentage-of-revenue owns capacity-first and the percentage question, annual-marketing-plan-small-business owns the plan, and q4-marketing-plan-retail owns the concentrated-quarter case including 'decide January in October', so this post owns the twelve-month shape and the decision-month versus revenue-month distinction instead."
+    },
+    {
+      "brief_id": "b-228",
+      "slug": "remote-consultant-vs-local-agency-manhattan",
+      "title": "Does a Manhattan business need a New York marketing agency?",
+      "primary_keyword": "remote marketing consultant vs local agency manhattan",
+      "market": "US",
+      "city": "New York County",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "New York"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-17",
+      "opening_pattern": "rejects the question's premise in two lines, that local agency versus remote consultant is the wrong pair here, and names the real competitor as the qualified person already on the payroll three desks away and booked until March",
+      "word_count": 1150,
+      "_note": "The brief's headline figure did not survive verification and was dropped per its own instruction. No source supports roughly 130,000 marketing and advertising employees in New York County, and the BLS page makes no 'largest concentration in the country' claim, so neither is in the post. Replaced with primary-source BLS OEWS data (release 26-800-BOS, 5 June 2026, May 2025 reference period, reissued 24 June 2026 for incorrect sample size and response rate data only): marketing managers 54,730 jobs at location quotient 2.27, advertising and promotions managers 3,630 at 2.77, mean marketing manager pay $207,770. The post states in its own prose that this covers the 22-county New York-Newark-Jersey City metro rather than New York County, and that no clean Manhattan-only count is published. The $207,770 figure doubles as the in-house yardstick for the anchoring argument. Boundary with b-226's published Chicago post and the LA post observed: LA owns the general remote-versus-local case and is linked. Price anchoring is deliberately kept to one short section because queued brief b-256 covers New York County pricing; b-256 was revised in this same commit to drop the sourcing argument, the gap-scoping method and these figures, and to own the money only, so the two do not duplicate."
     }
   ]
 }
