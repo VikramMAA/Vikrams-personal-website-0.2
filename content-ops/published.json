@@ -4113,6 +4113,24 @@
       "opening_pattern": "sets two lines from the reader's own page report against each other, a pricing page with 2,000 views and no conversions beside a contact page with 40 views and every enquiry, then names which one is doing the convincing",
       "word_count": 1223,
       "_note": "GA4 capability established at Google's own Path exploration documentation (answer/9317498) as the brief required, not from memory. Verified and used: backwards pathing selects a desired event or page and explores how users got to it; the ENDING POINT route via Start over; node types include page title and page path; it examines events 'immediately before' the ending point; top 5 nodes per step extendable to 20 with the rest bundled into Others; a start point OR an end point but not both; it uses the first instance of the chosen dimension value; only Event count and Total users are supported. Confirmed the page never mentions assisted conversions and only references Universal Analytics multi-channel funnels under Related resources without claiming an equivalent, so the post states plainly that the UA report has no direct replacement. Deliberately made NO claim about the GA4 Conversion paths report being channel-level: the help ID tried for it served the HIPAA page instead, so it went unverified and is absent from the article rather than asserted from secondary sources. Corrected the brief, which named why-is-my-landing-page-not-converting as the adjacent post; no such slug exists and the real one is landing-page-optimisation, though in the end the sharper boundary was find-pages-nobody-visits, which owns zero-traffic pages and the delete decision, so the post states explicitly that this is the opposite case, busy pages that are uncredited. track-whatsapp-leads-from-website owns the prefilled-link mechanics and is linked rather than restated."
+    },
+    {
+      "brief_id": "b-229",
+      "slug": "remote-consultant-vs-local-agency-dallas",
+      "title": "Is a local Dallas agency worth it, or should you hire remote?",
+      "primary_keyword": "remote marketing consultant vs local agency dallas",
+      "market": "US",
+      "city": "Dallas County",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "Dallas"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-18",
+      "opening_pattern": "quotes the buyer's own most sensible-sounding demand, show me ROI from a client like us, then disarms it in the next line as the easiest request in marketing to satisfy dishonestly and defines a case study as a selected survivor",
+      "word_count": 1274,
+      "_note": "Re-ran coverage on the grown corpus: Dallas still returns zero hits across all 233 posts, and survivorship, selection bias and cherry-picking return zero, so the structural critique of the case study is unowned. Boundary with remote-consultant-vs-local-agency-chicago handled explicitly in the prose rather than silently: that post owns 'ask for documents, not answers' for a saturated market, so this one is positioned as the step after it, on the grounds that documents about past clients are themselves selected, and the remedy here is forward-looking (a measurement definition agreed before the work starts) rather than backward-looking. Kept asset ownership to one line because how-to-choose-a-digital-marketing-agency owns 'ask who owns the ad account, then go and verify it', and did not re-run marketing-agency-red-flags' percentages-without-baselines point beyond one clause. Local anchor is the Texas Comptroller's figures, 314 corporate headquarters relocating into Texas 2015-2024 with 154 into Dallas-Fort Worth-Arlington and the rate since returning toward historical norms; the post says definitions vary between sources and to treat it as direction rather than a scoreboard, because CBRE's competing counts can include regional offices. The relocation fact is used for the baseline argument, that a recently arrived company has no local history to check any claim against. Linter caught 'judgement' as a British variant in a US post; also corrected 'rigour' and 'scepticism', which it does not check."
     }
   ]
 }
