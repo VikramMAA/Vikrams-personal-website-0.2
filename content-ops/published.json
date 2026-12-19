@@ -4149,6 +4149,24 @@
       "opening_pattern": "locates the provenance of the advice before answering it, saying test ten creatives was written by people who spend in a month what the reader spends in a year, then describes the twelve indistinguishable results it produces",
       "word_count": 1212,
       "_note": "The brief asked for the roughly fifty optimisation events per week figure to be verified at Meta's own documentation. It could NOT be. Meta's Business Help Center pages (112167992830700 and 355670007911605) return only a page title, about 50-85 characters, because the article bodies are JavaScript-rendered, and the developer learning-phase URL 404s. Secondary sources also conflict: most repeat ~50 events in 7 days while at least one reports a reduction to 10 for purchase and app-install objectives, unconfirmed. So the number is not asserted. The post says the figure is widely quoted, usually attributed to Meta's help article, that the attempt to confirm it failed, and that readers should stop planning around it. Substituted verified material from Meta's Graph API reference, which IS static and readable: the learning stage has three outcomes including a failure state where the ad set is not generating enough results to exit; significant edits cause ad sets to re-enter learning; a conversion threshold and a day threshold exist as API fields, which is why the threshold is not a universal constant; and ad sets using Dynamic Creative Optimisation return no learning stage information at all, which matters because DCO is what people reach for to test creatives. The arithmetic in the piece is deliberately robust to whichever threshold applies, since it works off the reader's own cost per result. how-long-to-run-an-ab-test owns statistical power and the underpowered-test argument and is linked rather than re-derived; meta-cpm-india-rising-cac owns the CPM argument and is linked in agreement per the brief."
+    },
+    {
+      "brief_id": "b-258",
+      "slug": "marketing-agency-cost-santa-clara-county",
+      "title": "What should a marketing engagement cost in Santa Clara County?",
+      "primary_keyword": "how much does a digital marketing agency cost in santa clara county",
+      "market": "US",
+      "city": "Santa Clara County",
+      "tags": [
+        "Pricing",
+        "Measurement",
+        "B2B"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-19",
+      "opening_pattern": "concedes the reader's position outright in a three-word opening, you are right about agencies, lists what they genuinely do not need, then turns on the concession by naming the one line their correct instinct keeps cutting",
+      "word_count": 1239,
+      "_note": "Santa Clara and San Jose still return zero hits across all 235 posts. Quoted no rate for the county, per the brief: the piece gives the shape of the spend and the proportion that should sit in measurement, framed explicitly as experience rather than a benchmark, and says plainly that anyone quoting a market rate for this county is quoting their own price list. The hybrid-motion point (pure self-serve works only in a narrow band of price points, product-led sales now dominant in high-growth B2B software) comes from PLG commentary that is almost entirely vendor-published (Mixpanel, ProductLed), so it is attributed in the prose as what people writing about product-led growth say this year and carries no figures. Deliberately dropped two numbers the search surfaced: a 58% PLG adoption figure with no source given, and Menlo Ventures' 27% AI application spend figure, which is a different subject. Boundaries: ga4-vs-google-ads-conversions owns platform disagreement and is linked for it, monthly-marketing-report owns reporting discipline and is linked as a closing caveat, book-a-demo-vs-self-serve owns the demo gate and is linked once, how-much-does-a-digital-marketing-agency-cost is the national parent on fee models. Linter blocked on 'behaviour'; also fixed 'scepticism', which it does not check, and which conflicted with 'skeptical' used elsewhere in the same piece."
     }
   ]
 }
