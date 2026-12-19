@@ -4131,6 +4131,24 @@
       "opening_pattern": "quotes the buyer's own most sensible-sounding demand, show me ROI from a client like us, then disarms it in the next line as the easiest request in marketing to satisfy dishonestly and defines a case study as a selected survivor",
       "word_count": 1274,
       "_note": "Re-ran coverage on the grown corpus: Dallas still returns zero hits across all 233 posts, and survivorship, selection bias and cherry-picking return zero, so the structural critique of the case study is unowned. Boundary with remote-consultant-vs-local-agency-chicago handled explicitly in the prose rather than silently: that post owns 'ask for documents, not answers' for a saturated market, so this one is positioned as the step after it, on the grounds that documents about past clients are themselves selected, and the remedy here is forward-looking (a measurement definition agreed before the work starts) rather than backward-looking. Kept asset ownership to one line because how-to-choose-a-digital-marketing-agency owns 'ask who owns the ad account, then go and verify it', and did not re-run marketing-agency-red-flags' percentages-without-baselines point beyond one clause. Local anchor is the Texas Comptroller's figures, 314 corporate headquarters relocating into Texas 2015-2024 with 154 into Dallas-Fort Worth-Arlington and the rate since returning toward historical norms; the post says definitions vary between sources and to treat it as direction rather than a scoreboard, because CBRE's competing counts can include regional offices. The relocation fact is used for the baseline argument, that a recently arrived company has no local history to check any claim against. Linter caught 'judgement' as a British variant in a US post; also corrected 'rigour' and 'scepticism', which it does not check."
+    },
+    {
+      "brief_id": "b-240",
+      "slug": "how-many-creatives-to-test-meta-ads",
+      "title": "How many creatives should I test on Meta ads?",
+      "primary_keyword": "how many creatives to test meta ads",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Meta Ads",
+        "Testing",
+        "Performance Marketing"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-19",
+      "opening_pattern": "locates the provenance of the advice before answering it, saying test ten creatives was written by people who spend in a month what the reader spends in a year, then describes the twelve indistinguishable results it produces",
+      "word_count": 1212,
+      "_note": "The brief asked for the roughly fifty optimisation events per week figure to be verified at Meta's own documentation. It could NOT be. Meta's Business Help Center pages (112167992830700 and 355670007911605) return only a page title, about 50-85 characters, because the article bodies are JavaScript-rendered, and the developer learning-phase URL 404s. Secondary sources also conflict: most repeat ~50 events in 7 days while at least one reports a reduction to 10 for purchase and app-install objectives, unconfirmed. So the number is not asserted. The post says the figure is widely quoted, usually attributed to Meta's help article, that the attempt to confirm it failed, and that readers should stop planning around it. Substituted verified material from Meta's Graph API reference, which IS static and readable: the learning stage has three outcomes including a failure state where the ad set is not generating enough results to exit; significant edits cause ad sets to re-enter learning; a conversion threshold and a day threshold exist as API fields, which is why the threshold is not a universal constant; and ad sets using Dynamic Creative Optimisation return no learning stage information at all, which matters because DCO is what people reach for to test creatives. The arithmetic in the piece is deliberately robust to whichever threshold applies, since it works off the reader's own cost per result. how-long-to-run-an-ab-test owns statistical power and the underpowered-test argument and is linked rather than re-derived; meta-cpm-india-rising-cac owns the CPM argument and is linked in agreement per the brief."
     }
   ]
 }
