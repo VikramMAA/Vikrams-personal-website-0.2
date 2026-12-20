@@ -4167,6 +4167,24 @@
       "opening_pattern": "concedes the reader's position outright in a three-word opening, you are right about agencies, lists what they genuinely do not need, then turns on the concession by naming the one line their correct instinct keeps cutting",
       "word_count": 1239,
       "_note": "Santa Clara and San Jose still return zero hits across all 235 posts. Quoted no rate for the county, per the brief: the piece gives the shape of the spend and the proportion that should sit in measurement, framed explicitly as experience rather than a benchmark, and says plainly that anyone quoting a market rate for this county is quoting their own price list. The hybrid-motion point (pure self-serve works only in a narrow band of price points, product-led sales now dominant in high-growth B2B software) comes from PLG commentary that is almost entirely vendor-published (Mixpanel, ProductLed), so it is attributed in the prose as what people writing about product-led growth say this year and carries no figures. Deliberately dropped two numbers the search surfaced: a 58% PLG adoption figure with no source given, and Menlo Ventures' 27% AI application spend figure, which is a different subject. Boundaries: ga4-vs-google-ads-conversions owns platform disagreement and is linked for it, monthly-marketing-report owns reporting discipline and is linked as a closing caveat, book-a-demo-vs-self-serve owns the demo gate and is linked once, how-much-does-a-digital-marketing-agency-cost is the national parent on fee models. Linter blocked on 'behaviour'; also fixed 'scepticism', which it does not check, and which conflicted with 'skeptical' used elsewhere in the same piece."
+    },
+    {
+      "brief_id": "b-247",
+      "slug": "parnu-county-seasonal-marketing",
+      "title": "How do you market a Pärnu County business with a ten week season?",
+      "primary_keyword": "digital marketing for pärnu county companies",
+      "market": "Estonia",
+      "city": "Pärnu County",
+      "tags": [
+        "Seasonality",
+        "Tourism",
+        "Estonia"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-20",
+      "opening_pattern": "opens with a question the operator cannot answer from memory, how many days before arrival the average guest books, then says every other decision this year is a guess without it and names July as the worst month to spend",
+      "word_count": 1245,
+      "_note": "Corrected the brief on VAT and made it a section, because the brief said to verify accommodation VAT at source and to remember the 24% standard rate. Accommodation is NOT 24%: the Tax and Customs Board puts accommodation services including with breakfast at 13% since 1 January 2025, the 24% standard rate has applied since 1 July 2025 and covers other services sold alongside the room apart from breakfast, and a transitional provision lets cash-basis users apply the old 9% to certain pre-2025 supplies until end 2026. English-language guides commonly quote 24% at accommodation operators, so the post names that error. Ignored a HOTREC table dated 1 January 2026 claiming the 24% rate starts 1 July 2026, which contradicts EMTA and EY and looks like an error. Duplication handled: the decision-month method is already published in marketing-agency-cost-cook-county from 17 December, and q4-marketing-plan-retail owns the concentrated quarter, so both are credited and linked and this post is pitched at the accommodation-specific difference, measuring the booking window in DAYS rather than months because a month is too coarse a unit for a booking curve. harju-county-which-language-to-publish-in already owns the Estonian-versus-English publishing decision and already contains a line about Pärnu's more local customer base, so the language section here is narrowed to inbound Finnish and Latvian guests in the booking journey, specifically the availability calendar, cancellation terms and directions page. OTA section written per the brief's instruction to be honest rather than preach direct booking. No commission percentage asserted: the EUR 120 room night is an illustration and the commission is described without a figure. Linter blocked a 159-character description; trimmed."
     }
   ]
 }
