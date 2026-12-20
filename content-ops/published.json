@@ -4185,6 +4185,24 @@
       "opening_pattern": "opens with a question the operator cannot answer from memory, how many days before arrival the average guest books, then says every other decision this year is a guess without it and names July as the worst month to spend",
       "word_count": 1245,
       "_note": "Corrected the brief on VAT and made it a section, because the brief said to verify accommodation VAT at source and to remember the 24% standard rate. Accommodation is NOT 24%: the Tax and Customs Board puts accommodation services including with breakfast at 13% since 1 January 2025, the 24% standard rate has applied since 1 July 2025 and covers other services sold alongside the room apart from breakfast, and a transitional provision lets cash-basis users apply the old 9% to certain pre-2025 supplies until end 2026. English-language guides commonly quote 24% at accommodation operators, so the post names that error. Ignored a HOTREC table dated 1 January 2026 claiming the 24% rate starts 1 July 2026, which contradicts EMTA and EY and looks like an error. Duplication handled: the decision-month method is already published in marketing-agency-cost-cook-county from 17 December, and q4-marketing-plan-retail owns the concentrated quarter, so both are credited and linked and this post is pitched at the accommodation-specific difference, measuring the booking window in DAYS rather than months because a month is too coarse a unit for a booking curve. harju-county-which-language-to-publish-in already owns the Estonian-versus-English publishing decision and already contains a line about Pärnu's more local customer base, so the language section here is narrowed to inbound Finnish and Latvian guests in the booking journey, specifically the availability calendar, cancellation terms and directions page. OTA section written per the brief's instruction to be honest rather than preach direct booking. No commission percentage asserted: the EUR 120 room night is an illustration and the commission is described without a figure. Linter blocked a 159-character description; trimmed."
+    },
+    {
+      "brief_id": "b-251",
+      "slug": "remote-consultant-vs-local-agency-orange-county",
+      "title": "Does an Orange County business need an Orange County agency?",
+      "primary_keyword": "remote marketing consultant vs local agency orange county",
+      "market": "US",
+      "city": "Orange County",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "Orange County"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-20",
+      "opening_pattern": "sets the federal statistical definition against lived identity, that the government files Orange County inside the Los Angeles-Long Beach-Anaheim metro area and almost nobody living there files themselves that way, then draws the commercial consequence",
+      "word_count": 1121,
+      "_note": "The brief's premise that Orange County residents self-identify by county could not be supported with search data, and no query-log or Trends comparison by county exists in any source I could reach, so the post asserts NO claim about search behaviour. Substituted documented identity evidence instead: the county separated from Los Angeles in 1889, federal statistics place it in the Los Angeles-Long Beach-Anaheim MSA, and local outlets campaign against the naming and against being folded into greater Los Angeles. The marketing consequence is then drawn from identity rather than from a statistic. Best find, and it sharpened the argument beyond the brief: northern Orange County (Anaheim, Fullerton, Garden Grove, Santa Ana) was developed first and sits culturally closer to Los Angeles County, so the county is not one market, which turns 'we know Orange County' into a label rather than knowledge and strengthens the city-by-city test. Did not open on a concession despite the brief suggesting concession-first structure, because the Santa Clara post published yesterday already opens that way; the concession is kept but moved into the body. Compliance ground avoided per the brief (hipaa-compliant-marketing, dental-practice-marketing, state-privacy-laws-marketing-compliance all own it). marketing-agency-cost-orange-county owns the pricing side and is linked at the close rather than restated. The referral-as-rent argument led naturally to customer-referral-program-small-business, linked as the durable alternative. $8,000 is an illustrative retainer, not a quoted rate."
     }
   ]
 }
