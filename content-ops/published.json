@@ -4203,6 +4203,24 @@
       "opening_pattern": "sets the federal statistical definition against lived identity, that the government files Orange County inside the Los Angeles-Long Beach-Anaheim metro area and almost nobody living there files themselves that way, then draws the commercial consequence",
       "word_count": 1121,
       "_note": "The brief's premise that Orange County residents self-identify by county could not be supported with search data, and no query-log or Trends comparison by county exists in any source I could reach, so the post asserts NO claim about search behaviour. Substituted documented identity evidence instead: the county separated from Los Angeles in 1889, federal statistics place it in the Los Angeles-Long Beach-Anaheim MSA, and local outlets campaign against the naming and against being folded into greater Los Angeles. The marketing consequence is then drawn from identity rather than from a statistic. Best find, and it sharpened the argument beyond the brief: northern Orange County (Anaheim, Fullerton, Garden Grove, Santa Ana) was developed first and sits culturally closer to Los Angeles County, so the county is not one market, which turns 'we know Orange County' into a label rather than knowledge and strengthens the city-by-city test. Did not open on a concession despite the brief suggesting concession-first structure, because the Santa Clara post published yesterday already opens that way; the concession is kept but moved into the body. Compliance ground avoided per the brief (hipaa-compliant-marketing, dental-practice-marketing, state-privacy-laws-marketing-compliance all own it). marketing-agency-cost-orange-county owns the pricing side and is linked at the close rather than restated. The referral-as-rent argument led naturally to customer-referral-program-small-business, linked as the durable alternative. $8,000 is an illustrative retainer, not a quoted rate."
+    },
+    {
+      "brief_id": "b-259",
+      "slug": "google-local-services-ads-cost-per-lead",
+      "title": "What do Google Local Services Ads actually cost per lead?",
+      "primary_keyword": "google local services ads cost",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Local Services Ads",
+        "Lead Generation",
+        "Home Services"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-21",
+      "opening_pattern": "opens on a single verified platform rule most operators do not know, that a missed call becomes a charged lead once the caller waits past twenty seconds, then points out the phone being unanswered on a roof is generating charges",
+      "word_count": 1246,
+      "_note": "The brief's central premise was WRONG and the correction became the article's news hook. It assumed the dispute lever exists and nobody pulls it, so the piece would teach the dispute workflow. Verified at Google's own Local Services help (answer/7195435): charged leads are reassessed automatically and credits applied to the account balance without the advertiser asking, in Google's words 'Charged leads get reassessed by our models over time, and may be issued credits automatically if determined to be low quality' and 'If a lead is determined to be of poor quality, duplicate, or invalid, a credit is automatically applied to your account balance'. That page never uses the word dispute. The Google Ads page that documented the manual dispute flow (google-ads/answer/7435486) now returns 404, and answer/11444536 still says you can 'immediately dispute a lead' without rendering any steps, so the help centre wording is inconsistent. The post reports exactly that state rather than teaching a flow that may no longer exist, and reframes the job from claiming credits to auditing Google's automatic ones via the Charge Status column (Charged, Not charged, In review, Credited). Also verified and used: the charged-lead definitions including the 20-second missed-call rule and booking requests being US and Canada only; the exclusions quoted verbatim, health care verticals, tax specialists, EMEA, plus no automatic credits in EEA countries and no call recordings or lead credits anywhere in Europe; and the 15-day follow-up interaction rule. No cost per lead by trade or metro invented: the fifth-to-a-third gap is stated as experience, with the post saying so explicitly. Boundary drawn in the prose with home-services-booking-rate, which owns leads not turning into jobs, since conflating billed-versus-serveable with lead-to-job is the obvious failure mode here. Linter blocked on 'centre' and warned on 'fortnight'; both fixed."
     }
   ]
 }
