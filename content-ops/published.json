@@ -4221,6 +4221,24 @@
       "opening_pattern": "opens on a single verified platform rule most operators do not know, that a missed call becomes a charged lead once the caller waits past twenty seconds, then points out the phone being unanswered on a roof is generating charges",
       "word_count": 1246,
       "_note": "The brief's central premise was WRONG and the correction became the article's news hook. It assumed the dispute lever exists and nobody pulls it, so the piece would teach the dispute workflow. Verified at Google's own Local Services help (answer/7195435): charged leads are reassessed automatically and credits applied to the account balance without the advertiser asking, in Google's words 'Charged leads get reassessed by our models over time, and may be issued credits automatically if determined to be low quality' and 'If a lead is determined to be of poor quality, duplicate, or invalid, a credit is automatically applied to your account balance'. That page never uses the word dispute. The Google Ads page that documented the manual dispute flow (google-ads/answer/7435486) now returns 404, and answer/11444536 still says you can 'immediately dispute a lead' without rendering any steps, so the help centre wording is inconsistent. The post reports exactly that state rather than teaching a flow that may no longer exist, and reframes the job from claiming credits to auditing Google's automatic ones via the Charge Status column (Charged, Not charged, In review, Credited). Also verified and used: the charged-lead definitions including the 20-second missed-call rule and booking requests being US and Canada only; the exclusions quoted verbatim, health care verticals, tax specialists, EMEA, plus no automatic credits in EEA countries and no call recordings or lead credits anywhere in Europe; and the 15-day follow-up interaction rule. No cost per lead by trade or metro invented: the fifth-to-a-third gap is stated as experience, with the post saying so explicitly. Boundary drawn in the prose with home-services-booking-rate, which owns leads not turning into jobs, since conflating billed-versus-serveable with lead-to-job is the obvious failure mode here. Linter blocked on 'centre' and warned on 'fortnight'; both fixed."
+    },
+    {
+      "brief_id": "b-245",
+      "slug": "indian-businesses-international-clients",
+      "title": "How do Indian businesses actually win international clients?",
+      "primary_keyword": "how indian businesses get international clients",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Export",
+        "B2B",
+        "Sales"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-21",
+      "opening_pattern": "locates the loss in time rather than in technique, saying you did not lose it in the pitch but in week six when procurement sent a form and the thread went quiet",
+      "word_count": 1221,
+      "_note": "Best verified find, and it corrects a figure repeated everywhere: the RBI Master Direction on Export of Goods and Services (RBI/FED/2015-16/11, FED Master Direction No. 16/2015-16) sets realisation and repatriation of export proceeds at NINE months from the date of export for all exporters, until further notice, at para A.2(i). The fifteen months widely quoted for services is a COVID-era relaxation that A.2(ii) applies to exports made up to or on 31 July 2020. The post states the nine months with its source and flags the fifteen-month figure as stale. FIRC is referenced verbatim in the same Master Direction at A.3(v)(a)(i). What could NOT be verified: the IGST Act section 2(6) conditions, the zero-rating section and Rule 96A, because cbic-gst.gov.in returned 404 on both the HTML and PDF of the IGST Act. So the post quotes no section numbers and enumerates no statutory conditions. It describes the GST shape only at a level that is uncontroversial (zero-rated rather than exempt, payment in convertible foreign exchange or rupees where RBI permits, the Letter of Undertaking route), says in the prose that the CBIC portal 404'd during research, and sends the reader explicitly to their own chartered accountant for specifics, which is what the brief asked for. Boundaries per the brief: seo-for-exporters-india owns discovery and is linked in one line, currency-risk-pricing-exporters owns invoicing currency and is linked, vendor-security-questionnaire owns the security review, how-to-price-services-in-india owns pricing. Checked the unlogged How-AI-Agents-are-Helping-Indian-Business-Earn-in-USD post as instructed; its sections are about AI lead generation funnels and do not overlap. The few lakh rupees setup cost is framed as an estimate of legal, insurance and CA work, not a quoted figure."
     }
   ]
 }
