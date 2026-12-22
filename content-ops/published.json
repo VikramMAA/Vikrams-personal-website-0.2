@@ -4257,6 +4257,24 @@
       "opening_pattern": "quotes the sentence every local proposal contains, that this is one of the fastest-growing markets in the country, then says the Census Bureau stopped agreeing some years ago and gives the current rank",
       "word_count": 1077,
       "_note": "The brief's central fact did not survive verification and the correction became the article. It asserted Maricopa is the fastest-growing large county in the country; the brief also instructed that the ranking be verified at source and dropped if it would not stand up. Census Bureau Vintage 2025 county estimates (CB26-56, released 26 March 2026, covering July 2024 to July 2025) put Maricopa THIRD by numeric growth with 35,411, reaching 4,689,558, behind Harris County TX at 48,695 and Collin County TX at 42,966, and Maricopa does not appear on the top-ten percentage-growth table at all. Census published a separate statement in its Vintage 2023 release that Maricopa had been the largest-gaining county in 2022 and dropped to fourth the next year, so the claim is a decade-old one. The genuinely new finding, which reframes the piece: Pinal County next door is seventh by percentage growth at 4.6% and tenth by numeric at 23,654, so the fast growth has moved to the neighbouring county inside the same metro, which makes ad geography rather than brand spend the valuable line in a local quote. Stated the honest limit in the prose too: the Bureau's percentage table only covers counties of 20,000 or more and gives no rate ranking of million-plus counties, so 'fastest-growing large county' cannot be strictly confirmed or refuted. Capture-versus-creation had to be ceded: b2b-demand-generation-vs-capture owns that argument including the fair case for capture, and brand-awareness-vs-lead-generation owns the small-business version, so both are linked and the post keeps only the geography consequence. Seasonality stays with remote-consultant-vs-local-agency-phoenix per the brief. Linter blocked on 'recognised'; also changed 'postcode' to 'zip code', which it does not check but which reads as the wrong register in a US post."
+    },
+    {
+      "brief_id": "b-266",
+      "slug": "cac-calculation-india",
+      "title": "How do I calculate customer acquisition cost properly?",
+      "primary_keyword": "cac calculation",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Measurement",
+        "Unit Economics",
+        "Strategy"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-22",
+      "opening_pattern": "opens by relabelling the reader's own number in one flat line, that the CAC in the deck is a cost of media rather than a cost of acquisition, and notes nobody in the room will say so because everyone calculates it the same way",
+      "word_count": 1146,
+      "_note": "Found an unclaimed and timely fact the brief did not have: the 6% equalisation levy on online advertising paid to foreign platforms, the so-called Google tax introduced in 2016, was abolished with effect from 1 April 2025 via a Finance Bill 2025 amendment. A grep confirms no post on the site mentions the equalisation levy. Two consequences stated that I have not seen discussed anywhere: a CAC model built before that date and still carrying the 6% line overstates current cost, and any year-on-year CAC comparison spanning 1 April 2025 compares two different cost stacks, so part of the apparent improvement was legislation rather than performance. Kept GST short and by reference per the brief: gst-input-credit-on-google-and-meta-ads owns the mechanism and already states 18% on the site, and its heading 'What this does to every budget number you've been given' sits close to this thesis, so GST is one line here rather than a section. Did not independently re-verify the 18% rate, since the search did not surface a primary CBIC source and the site is already on record; the figure is attributed by linking rather than re-derived. Arithmetic checked in Python before publishing: Rs 5,60,000 total, giving Rs 5,000 media-only, Rs 7,000 fully loaded paid and Rs 4,000 blended, a 75% spread. Boundaries: vanity-metrics-vs-revenue-metrics owns payback period and the qualified-lead argument and is linked for the retention gap, meta-cpm-india-rising-cac owns why CAC is rising. The fair counter-argument for media-only CAC as an operating metric is made properly per the brief rather than as a hedge."
     }
   ]
 }
