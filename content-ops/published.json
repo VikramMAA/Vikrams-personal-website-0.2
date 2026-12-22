@@ -4239,6 +4239,24 @@
       "opening_pattern": "locates the loss in time rather than in technique, saying you did not lose it in the pitch but in week six when procurement sent a form and the thread went quiet",
       "word_count": 1221,
       "_note": "Best verified find, and it corrects a figure repeated everywhere: the RBI Master Direction on Export of Goods and Services (RBI/FED/2015-16/11, FED Master Direction No. 16/2015-16) sets realisation and repatriation of export proceeds at NINE months from the date of export for all exporters, until further notice, at para A.2(i). The fifteen months widely quoted for services is a COVID-era relaxation that A.2(ii) applies to exports made up to or on 31 July 2020. The post states the nine months with its source and flags the fifteen-month figure as stale. FIRC is referenced verbatim in the same Master Direction at A.3(v)(a)(i). What could NOT be verified: the IGST Act section 2(6) conditions, the zero-rating section and Rule 96A, because cbic-gst.gov.in returned 404 on both the HTML and PDF of the IGST Act. So the post quotes no section numbers and enumerates no statutory conditions. It describes the GST shape only at a level that is uncontroversial (zero-rated rather than exempt, payment in convertible foreign exchange or rupees where RBI permits, the Letter of Undertaking route), says in the prose that the CBIC portal 404'd during research, and sends the reader explicitly to their own chartered accountant for specifics, which is what the brief asked for. Boundaries per the brief: seo-for-exporters-india owns discovery and is linked in one line, currency-risk-pricing-exporters owns invoicing currency and is linked, vendor-security-questionnaire owns the security review, how-to-price-services-in-india owns pricing. Checked the unlogged How-AI-Agents-are-Helping-Indian-Business-Earn-in-USD post as instructed; its sections are about AI lead generation funnels and do not overlap. The few lakh rupees setup cost is framed as an estimate of legal, insurance and CA work, not a quoted figure."
+    },
+    {
+      "brief_id": "b-255",
+      "slug": "marketing-agency-cost-maricopa-county",
+      "title": "How much does a digital marketing agency cost in Maricopa County?",
+      "primary_keyword": "how much does a digital marketing agency cost in maricopa county",
+      "market": "US",
+      "city": "Maricopa County",
+      "tags": [
+        "Pricing",
+        "Agency",
+        "Phoenix"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-22",
+      "opening_pattern": "quotes the sentence every local proposal contains, that this is one of the fastest-growing markets in the country, then says the Census Bureau stopped agreeing some years ago and gives the current rank",
+      "word_count": 1077,
+      "_note": "The brief's central fact did not survive verification and the correction became the article. It asserted Maricopa is the fastest-growing large county in the country; the brief also instructed that the ranking be verified at source and dropped if it would not stand up. Census Bureau Vintage 2025 county estimates (CB26-56, released 26 March 2026, covering July 2024 to July 2025) put Maricopa THIRD by numeric growth with 35,411, reaching 4,689,558, behind Harris County TX at 48,695 and Collin County TX at 42,966, and Maricopa does not appear on the top-ten percentage-growth table at all. Census published a separate statement in its Vintage 2023 release that Maricopa had been the largest-gaining county in 2022 and dropped to fourth the next year, so the claim is a decade-old one. The genuinely new finding, which reframes the piece: Pinal County next door is seventh by percentage growth at 4.6% and tenth by numeric at 23,654, so the fast growth has moved to the neighbouring county inside the same metro, which makes ad geography rather than brand spend the valuable line in a local quote. Stated the honest limit in the prose too: the Bureau's percentage table only covers counties of 20,000 or more and gives no rate ranking of million-plus counties, so 'fastest-growing large county' cannot be strictly confirmed or refuted. Capture-versus-creation had to be ceded: b2b-demand-generation-vs-capture owns that argument including the fair case for capture, and brand-awareness-vs-lead-generation owns the small-business version, so both are linked and the post keeps only the geography consequence. Seasonality stays with remote-consultant-vs-local-agency-phoenix per the brief. Linter blocked on 'recognised'; also changed 'postcode' to 'zip code', which it does not check but which reads as the wrong register in a US post."
     }
   ]
 }
