@@ -4275,6 +4275,24 @@
       "opening_pattern": "opens by relabelling the reader's own number in one flat line, that the CAC in the deck is a cost of media rather than a cost of acquisition, and notes nobody in the room will say so because everyone calculates it the same way",
       "word_count": 1146,
       "_note": "Found an unclaimed and timely fact the brief did not have: the 6% equalisation levy on online advertising paid to foreign platforms, the so-called Google tax introduced in 2016, was abolished with effect from 1 April 2025 via a Finance Bill 2025 amendment. A grep confirms no post on the site mentions the equalisation levy. Two consequences stated that I have not seen discussed anywhere: a CAC model built before that date and still carrying the 6% line overstates current cost, and any year-on-year CAC comparison spanning 1 April 2025 compares two different cost stacks, so part of the apparent improvement was legislation rather than performance. Kept GST short and by reference per the brief: gst-input-credit-on-google-and-meta-ads owns the mechanism and already states 18% on the site, and its heading 'What this does to every budget number you've been given' sits close to this thesis, so GST is one line here rather than a section. Did not independently re-verify the 18% rate, since the search did not surface a primary CBIC source and the site is already on record; the figure is attributed by linking rather than re-derived. Arithmetic checked in Python before publishing: Rs 5,60,000 total, giving Rs 5,000 media-only, Rs 7,000 fully loaded paid and Rs 4,000 blended, a 75% spread. Boundaries: vanity-metrics-vs-revenue-metrics owns payback period and the qualified-lead argument and is linked for the retention gap, meta-cpm-india-rising-cac owns why CAC is rising. The fair counter-argument for media-only CAC as an operating metric is made properly per the brief rather than as a hedge."
+    },
+    {
+      "brief_id": "b-261",
+      "slug": "seo-audit-inherited-website",
+      "title": "The SEO audit checklist for a site you did not build",
+      "primary_keyword": "seo audit checklist",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "SEO",
+        "Technical SEO",
+        "Process"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-23",
+      "opening_pattern": "names the three ways a site gets handed over, then inverts the reader's instinct, saying the urge to find what is wrong is the expensive first move because an apparently neglected page may be earning a third of the traffic",
+      "word_count": 1140,
+      "_note": "The argument rests on data expiry, so that was the thing to verify: Search Console keeps roughly 16 months of performance data and anything older is deleted from Google's databases and unrecoverable by any route, which is what makes the baseline export the only irreversible step on the list. Also used and attributed: the web interface caps an export at 1,000 rows, which for an inherited site of any size is a sample rather than a record; Google's documentation puts the Search Console API at 50,000 rows a day per type; and the BigQuery bulk export has no row cap and retains tables indefinitely by default subject to configured expiration, but can only be set up by a property owner, which ties back to the access question. Found no 2026 change to any of those limits. Boundary with how-to-do-an-seo-audit-yourself is stated in the second paragraph rather than implied, since that post owns the general audit and duplicating it is the failure the playbook records against b-177: this post is explicitly what comes first, and sends the reader there for the on-page pass. inherited-google-ads-account-audit is the structural precedent on the ad side and is linked as such, and website-redesign-seo-checklist is linked for the migration check rather than restated. A grep for inherited site and took over returns only two incidental hits across 242 posts, so the ground was open."
     }
   ]
 }

@@ -1572,6 +1572,58 @@
       "_band": "growth",
       "_county": null,
       "_local_specifics": null
+    },
+    {
+      "id": "b-274",
+      "slot": "morning",
+      "market": "India",
+      "primary_keyword": "local seo for salons",
+      "secondary_keywords": [
+        "salon marketing india",
+        "hair salon google ranking",
+        "beauty salon local seo"
+      ],
+      "working_title": "How do salons in India get found and rebooked?",
+      "audience": "A salon or studio owner in an Indian metro whose chair sits empty on weekdays",
+      "city": null,
+      "expertise_link": "/expertise/seo/",
+      "tags": [
+        "Local SEO",
+        "Salons",
+        "Retention"
+      ],
+      "_cluster_id": "c-359",
+      "_score": 54,
+      "_band": "core",
+      "_county": null,
+      "_local_specifics": null,
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for salon returns ONE incidental hit, inside how-to-respond-to-negative-google-reviews, so the vertical is open. The hard boundary is the series template: local-seo-for-gyms-india is the model for a vertical local post here and owns the structure outright, namely working out your catchment before spending, the competitor set being four places and an app, the profile answering the timing question, how few locality pages you need, the trial being the event rather than the enquiry, and the two annual spikes. Do NOT write that post with salon pasted over gym; the playbook's anti-template rule applies with full force and a draft that would survive the swap has failed. local-seo-for-restaurants-india and local-seo-for-real-estate-agents-india are the other two in the series and should be checked for the same reason. how-to-get-more-reviews-indian-business owns review acquisition and local-seo-for-clinics-india owns the Indian review-solicitation problem for medical practices, which does not apply here, so a salon genuinely can ask. Practical shape, morning, India market, rupees. What makes a salon structurally different from a gym, and this is the spine of the post: the demand attaches to a person rather than to the premises. Customers follow a stylist, which means your local search visibility and your retention are two different problems with two different owners, and the stylist who leaves takes the rebooking with them. Second difference: the economics live in rebooking frequency rather than in acquisition, because a client on a six-week cycle is worth many times a walk-in, and almost nobody measures the gap between visits. The concrete middle is the rebooking interval, computed from the reader's own appointment book: take last quarter's repeat clients, find the median days between visits, and compare it to the interval the service actually needs. The gap between those two numbers is the revenue sitting in the book already. Give the one change that closes it, which is booking the next appointment while the client is still in the chair rather than messaging them later. India specifics: the enquiry arrives on WhatsApp and the booking often never touches the website, so the profile and the WhatsApp link carry the whole journey; weekday afternoons are the capacity that goes unsold; and festive and wedding season demand is the spike that matters rather than new year. Rupees for any figure. Close on the one thing to count before lunch, which is the median gap between visits."
+    },
+    {
+      "id": "b-275",
+      "slot": "evening",
+      "market": "India",
+      "primary_keyword": "local seo for lawyers india",
+      "secondary_keywords": [
+        "law firm marketing india",
+        "advocate advertising rules india",
+        "legal services marketing india"
+      ],
+      "working_title": "Can Indian lawyers market themselves at all?",
+      "audience": "An Indian advocate or small law firm that has been told to do marketing and suspects it is not allowed to",
+      "city": null,
+      "expertise_link": "/expertise/seo/",
+      "tags": [
+        "Local SEO",
+        "Legal",
+        "Compliance"
+      ],
+      "_cluster_id": "c-315",
+      "_score": 54,
+      "_band": "core",
+      "_county": null,
+      "_local_specifics": null,
+      "angle": "COVERAGE CHECKED against the section index and post bodies. law-firm-marketing is the closest post and it is US: it owns why law firm marketing fails to produce cases, the intake argument, the weekend specifically, and a section on the bar rules framed as CONSTRAINING the marketing rather than prohibiting it. That framing is the boundary. In India the position is categorically different rather than merely stricter, and that difference is the entire article. local-seo-for-clinics-india is the structural precedent on this site: a regulated Indian profession where the standard local SEO advice is simply unlawful, and it owns the review-solicitation prohibition for doctors. Do not re-run the review argument; cite that post as the parallel case and make the lawyers' version on its own terms. local-seo-for-chartered-accountants is the other regulated-profession post in this market and should be read first, because CA advertising restrictions are the nearest analogue and whatever it already owns is off limits here. Opinion and analysis shape, evening, India market. The argument: an advocate in India is told by every agency to do content marketing, run ads and collect reviews, and a substantial part of that advice would breach the professional conduct rules that govern advocates. So the honest answer to can I market is mostly no, not in the way you are being sold, and the useful answer is about what remains, which is more than people assume and is nearly all of it on the discovery side rather than the persuasion side. VERIFY THE RULES AT SOURCE AND DO NOT PARAPHRASE FROM AGENCY BLOGS. The restriction on advocate advertising sits in the Bar Council of India's rules on professional conduct made under the Advocates Act, and there has been litigation and amendment around online listings and firm websites, so the current position must be established from the Bar Council's own published rules or from reported judgments before a single sentence is written. If the current position cannot be stood up at source, say what is settled, say what is contested, and send the reader to their own counsel rather than printing a confident summary. This is a post where being wrong has consequences for the reader's licence, so the honesty bar is higher than usual and the piece should say so. The concrete middle is the division between what is factual presentation and what is solicitation, applied to the things a firm actually controls: the Google Business Profile entry, the firm website, a directory listing, a published judgment note, a bar association profile. Give the test to apply to any proposed tactic rather than a list that will date. Close on the opinion that the firms doing well here compete on being findable and on how fast they answer, because the persuasion layer that every other industry fights on is closed to them, and that this is an advantage for anybody willing to be boringly responsive."
     }
   ],
   "retired": [
