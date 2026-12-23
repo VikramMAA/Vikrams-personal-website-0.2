@@ -4293,6 +4293,24 @@
       "opening_pattern": "names the three ways a site gets handed over, then inverts the reader's instinct, saying the urge to find what is wrong is the expensive first move because an apparently neglected page may be earning a third of the traffic",
       "word_count": 1140,
       "_note": "The argument rests on data expiry, so that was the thing to verify: Search Console keeps roughly 16 months of performance data and anything older is deleted from Google's databases and unrecoverable by any route, which is what makes the baseline export the only irreversible step on the list. Also used and attributed: the web interface caps an export at 1,000 rows, which for an inherited site of any size is a sample rather than a record; Google's documentation puts the Search Console API at 50,000 rows a day per type; and the BigQuery bulk export has no row cap and retains tables indefinitely by default subject to configured expiration, but can only be set up by a property owner, which ties back to the access question. Found no 2026 change to any of those limits. Boundary with how-to-do-an-seo-audit-yourself is stated in the second paragraph rather than implied, since that post owns the general audit and duplicating it is the failure the playbook records against b-177: this post is explicitly what comes first, and sends the reader there for the on-page pass. inherited-google-ads-account-audit is the structural precedent on the ad side and is linked as such, and website-redesign-seo-checklist is linked for the migration check rather than restated. A grep for inherited site and took over returns only two incidental hits across 242 posts, so the ground was open."
+    },
+    {
+      "brief_id": "b-249",
+      "slug": "ida-viru-county-which-market",
+      "title": "Which language should an Ida-Viru County company market in?",
+      "primary_keyword": "digital marketing for ida-viru county companies",
+      "market": "Estonia",
+      "city": "Ida-Viru County",
+      "tags": [
+        "Market Entry",
+        "Language",
+        "Estonia"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-23",
+      "opening_pattern": "finds the decision mis-filed in the budget, saying the translation line item is in the wrong part of the plan because it is really the choice of which market the company is in",
+      "word_count": 1139,
+      "_note": "Ida-Viru, Narva, Just Transition and oil shale all return zero hits across the corpus, so the county was entirely unclaimed. Figure verified before use as the brief required: the European Commission approved EUR 354 million for Ida-Virumaa under the Just Transition Fund, confirmed in 2022 via the Territorial Just Transition Plan, with the whole of Estonia's allocation under that fund going to this one county. The post names the EUR 340 million and EUR 125 million figures that circulate in older reporting and says they come from earlier stages, because a reader will meet all three. Also used: the Commission's own showcase rare-earth magnet facility in Narva and a retraining measure of around EUR 31 million, and the wider regional plan of roughly EUR 1.2 billion counting money beyond the fund. Those two examples make the central argument concrete, that the funding buys plant, equipment, facilities and skills and nothing in it pays anyone to find a customer, which the post states without cynicism about the programme as the brief instructed. Boundaries made explicit in the prose rather than implied: harju-county-which-language-to-publish-in owns Estonian versus English for a settled market and its own decision test, and regional-language-content-marketing-india owns reaching a wider domestic audience, so this post argues it is prior to both, a choice of customers rather than of reach, and deliberately uses a stop list rather than a decision test to avoid echoing the Harju post's structure. international-seo-for-estonian-companies owns implementation and hreflang is not explained. Language handled throughout as a market fact and not a political one, and no Russian or Estonian used beyond place names."
     }
   ]
 }
