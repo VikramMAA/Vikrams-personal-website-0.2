@@ -36,6 +36,34 @@ To change the voice, edit `VOICE.md`. To ban another phrase, add it to
 `seo/` holds the keyword research this is built on. Start with
 `seo/output/strategy-brief.md`.
 
+### Supply is exhausted as of 23 December 2026
+
+Checked cluster by cluster on that date. `refill_queue.py` will still report
+clusters as available, and almost none of them are usable:
+
+- **US: zero unused clusters.** `seo/us/keyword-plan.json` is fully consumed.
+  Tier 2 counties cannot be added, because `seo/us/strategy-brief.md` blocks
+  them until three tier 1 counties show impressions in Search Console, and
+  Search Console is still not verified for this market. New US supply has to
+  come from the national layer.
+- **Estonia: two left, both duplicates.** `estonian vat oss ecommerce` is
+  covered by `vat-selling-to-other-eu-countries`, and `linkedin b2b estonia`
+  by `how-to-sell-to-nordic-customers-from-estonia`.
+- **India: ~218 reported, almost all unusable.** 23 are
+  `coverage_recommendation: dedicated_page` service-page targets arriving in
+  bangalore/bengaluru spelling pairs, not articles. Most of the rest are
+  already published under a slug that does not match the keyword, which is the
+  failure mode PLAYBOOK.md records against b-165 and friends.
+
+`refill_queue.py` does not filter on `coverage_recommendation` and cannot know
+what is already covered under another slug, so its count is an upper bound, not
+a runway figure. Check candidates against `section_index.txt` and the post
+bodies before trusting it.
+
+The fix is a research pass, not another refill. The `keyword-research` skill is
+available in cloud sessions and should be pointed at the US national layer
+first, since US carries half the rotation weight in `config.json`.
+
 ## What actually runs this
 
 `.github/workflows/daily-article.yml`, on GitHub's scheduler.
