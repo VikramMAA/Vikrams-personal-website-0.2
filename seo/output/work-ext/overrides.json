@@ -1,0 +1,192 @@
+{
+  "c-001": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 3,
+    "reason": "Head term for the new positioning. SERP checked December 2026: Clutch, GoodFirms, Upwork and Toptal hold Bengaluru and India variants outright. One canonical page covering both spellings, kept for entity consistency and AI citation rather than as a traffic bet. The India plan's own rule applies: bengaluru and bangalore are one page, not two.",
+    "effort": 6
+  },
+  "c-002": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "The India-specific version of the whole question, and the strongest cluster in this pass. In an Indian SME the adviser relationship belongs to the CA, who sees the numbers monthly and is asked about growth first. A page that says plainly what a CA can and cannot answer about demand is useful to the owner and respectful of the CA, and nothing like it ranks.",
+    "effort": 4
+  },
+  "c-003": {
+    "value": 8,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-004": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: policy bodies and market-entry vendors. The decision layer is open and the marketing half of it is squarely within what Vikram delivers."
+  },
+  "c-005": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-006": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: agency content with a structural conflict of interest, same shape as the US agency-accountability theme. Highest fit and best winnability in this pass."
+  },
+  "c-007": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: policy bodies and market-entry vendors. The decision layer is open and the marketing half of it is squarely within what Vikram delivers."
+  },
+  "c-008": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-009": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: agency content with a structural conflict of interest, same shape as the US agency-accountability theme. Highest fit and best winnability in this pass."
+  },
+  "c-010": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: policy bodies and market-entry vendors. The decision layer is open and the marketing half of it is squarely within what Vikram delivers."
+  },
+  "c-011": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories own the head terms, and the adviser relationship in an Indian SME usually belongs to the CA. Scored low deliberately; see the brief."
+  },
+  "c-012": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-013": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories own the head terms, and the adviser relationship in an Indian SME usually belongs to the CA. Scored low deliberately; see the brief."
+  },
+  "c-014": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories own the head terms, and the adviser relationship in an Indian SME usually belongs to the CA. Scored low deliberately; see the brief."
+  },
+  "c-015": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories own the head terms, and the adviser relationship in an Indian SME usually belongs to the CA. Scored low deliberately; see the brief."
+  },
+  "c-016": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories own the head terms, and the adviser relationship in an Indian SME usually belongs to the CA. Scored low deliberately; see the brief."
+  },
+  "c-017": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: policy bodies and market-entry vendors. The decision layer is open and the marketing half of it is squarely within what Vikram delivers."
+  },
+  "c-018": {
+    "value": 8,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "The problem state behind the positioning term, in the revenue band where Indian businesses actually stall. The MSME-scaling SERP is policy writing and lender content; nobody writes it for the owner. Fit capped at 6: the honest version of this page has to say where the marketing answer stops.",
+    "effort": 5
+  },
+  "c-019": {
+    "value": 8,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-020": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-021": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-022": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: agency content with a structural conflict of interest, same shape as the US agency-accountability theme. Highest fit and best winnability in this pass."
+  },
+  "c-023": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "The question every Indian buyer and every foreign buyer asks, from opposite directions, and the one no Indian agency can answer in public. Vikram prices above the market floor in India and below it abroad, which makes him the only kind of person who can explain both sides of the same gap.",
+    "effort": 3
+  },
+  "c-024": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: policy bodies and market-entry vendors. The decision layer is open and the marketing half of it is squarely within what Vikram delivers."
+  },
+  "c-025": {
+    "value": 8,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-026": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: agency content with a structural conflict of interest, same shape as the US agency-accountability theme. Highest fit and best winnability in this pass."
+  },
+  "c-027": {
+    "value": 8,
+    "fit": 6,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: policy journalism and lender content marketing, with no operator-level writing at all. Genuinely open, but fit is capped at 6 \u2014 a marketer asked about receivables and cost to serve is working outside what he delivers."
+  },
+  "c-028": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: agency content with a structural conflict of interest, same shape as the US agency-accountability theme. Highest fit and best winnability in this pass."
+  },
+  "c-029": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories own the head terms, and the adviser relationship in an Indian SME usually belongs to the CA. Scored low deliberately; see the brief."
+  },
+  "c-030": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: policy bodies and market-entry vendors. The decision layer is open and the marketing half of it is squarely within what Vikram delivers."
+  },
+  "c-031": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: policy bodies and market-entry vendors. The decision layer is open and the marketing half of it is squarely within what Vikram delivers."
+  }
+}

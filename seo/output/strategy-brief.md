@@ -177,3 +177,107 @@ The scaffolded page titles and outlines in the plan are **placeholders**. Every
 page marked `needs_review` has an auto-generated title that a builder would take
 literally, and it reads like it was assembled by a script because it was.
 Rewrite them before building anything.
+
+---
+
+# Extension pass — December 2026
+
+_31 clusters appended to the original 359. Nothing rewritten. The 83 parked
+clusters, the 267 page entries and the local coverage grid are untouched; the
+published set is still mapped against the original `c-NNN` ids. New clusters
+carry `in-g-NNN`._
+
+## Why India got a small pass and not a large one
+
+India had 216 unused non-parked clusters going into this, which is healthy
+supply. `content-ops/README.md` is right that the count is an upper bound
+rather than a runway figure — 23 of them are `dedicated_page` service targets
+rather than articles, and a number are covered under a slug that does not match
+the keyword — but the India corpus is not the one that ran dry. The US did, and
+that is where the volume went.
+
+So this pass adds one thing: the positioning term that appears nowhere in the
+3,218-term corpus, nowhere in any of the three plans, and in none of the 245
+published posts. **business growth consultant.** Plus the Indian problem
+language that sits underneath it, which is the part with the buyer in it.
+
+## What the SERP says about business growth consultant in India
+
+Checked directly in December 2026, three terms.
+
+`business growth consultant bangalore` returns Clutch across several paginated
+category pages, then GoodFirms, Upwork, Toptal and jobbers.io. GoodFirms states
+it reviewed 73 management consulting firms in Bangalore as of November 2026,
+which describes the competition exactly: a reviewed directory, not a peer. The
+individual consultants who do appear appear *inside* directory profiles, not on
+their own sites. `business growth consultant india` is the same set.
+
+This is the identical pattern the original plan recorded for `b2b lead
+generation india` — "the SERP is the Semrush agency directory and top 10
+agencies listicles, a consultant's site does not displace a directory on a term
+like this" — and the right response is the one that brief already prescribed:
+go at the long tail underneath it instead.
+
+**There is also a complication specific to India, and it is the more important
+finding.** The business-adviser slot in an Indian SME is already occupied, and
+not by a consultant. It is the chartered accountant. The CA sees the financials
+every month, has the longest relationship in the business, and is the first
+person asked when revenue stops moving. A growth consultant is not competing
+with other consultants for that question. He is competing with the CA's
+existing standing, and arriving with less information.
+
+That produces the strongest cluster in this pass:
+`business growth consultant vs chartered accountant advice`, scored at
+winnability 7 against the head term's 3. A page that says plainly what a CA can
+and cannot answer about demand is useful to the owner, respectful of the CA, and
+unoccupied.
+
+## The problem language underneath, and where its honesty limit is
+
+`revenue stuck at 5 crore` and its siblings were checked too. The MSME-scaling
+SERP is NITI Aayog reports, Invest India, Business Today, Entrepreneur India,
+Deccan Herald, The Week, SAP, and lender content from Shriram Finance. Every
+result is either policy analysis of the "missing middle" or a lender explaining
+that scale improves creditworthiness. Not one page is written for a single owner
+deciding what to do next quarter. That is as open a SERP as any in these three
+plans.
+
+It is also the place where this plan has to be careful. Fit for the
+`india_growth_problems` theme is capped at **6**, lower than anything else added
+this month, and that is deliberate. Receivables at 90 days, cost to serve by
+customer, and working capital locked in growth are real reasons Indian
+businesses stall, and they are not marketing problems. A marketer who answers
+them as if they were is doing the thing this whole research set exists to
+prevent. Those pages have to say where the marketing answer stops, and the
+scoring says so rather than leaving it to the writer.
+
+MSME credit and scheme terms are parked outright for the same reason: the page
+would have to be written by someone else.
+
+## The one genuinely Indian pricing question
+
+`why is digital marketing so cheap in india` scores highest in the pass at
+winnability 8 and fit 10. It is the question Indian buyers ask looking down at
+the five-thousand-rupee packages and foreign buyers ask looking at an Indian
+quote that is a third of a European one, and it is the question no Indian agency
+can answer in public. Vikram prices above the floor domestically and below it
+abroad, which makes him the only kind of person who can describe both sides of
+the same gap honestly. The Europe plan carries the mirror of this page from the
+buyer's side.
+
+## Is the three-month goal realistic for India?
+
+This is the one market where part of it genuinely is. "Best digital marketing
+expert in Bangalore" is not a ranking Google awards, but the home-market
+transactional terms — `digital marketing consultant bengaluru` and its siblings —
+have a SERP of other solo consultants and "top 10 freelancer" listicles, no
+national brand and no directory owning it, and the original plan scored the
+quick win there at 73. Three months is a realistic timeframe for a well-built
+page with real case studies to get into that conversation, and it is the only
+place on this site where that sentence is true.
+
+"Business growth consultant in Bangalore" is not realistic in three months and
+probably not in twelve: Clutch and GoodFirms hold it, and displacing a reviewed
+directory is not a content problem. Treat it as an entity-building exercise —
+one canonical page, consistent naming, citations — and spend the effort on the
+problem states and the CA question, where the buyer is and where nothing ranks.

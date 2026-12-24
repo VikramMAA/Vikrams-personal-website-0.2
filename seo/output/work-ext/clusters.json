@@ -1,0 +1,1117 @@
+{
+  "meta": {
+    "keywords_in": 86,
+    "clusters_out": 31,
+    "merge_threshold": 0.85,
+    "hand_merges_applied": 54
+  },
+  "clusters": [
+    {
+      "id": "c-001",
+      "name": "Business Growth Consultant India",
+      "primary_keyword": "business growth consultant india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "business growth consultant india",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "what does a business growth consultant do in india",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "business growth consultant",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "business growth consultant bangalore",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "business growth consultant bengaluru",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "growth consultant",
+          "geo": null,
+          "modifiers": [],
+          "intent": "transactional",
+          "demand_tier": "head"
+        }
+      ],
+      "supporting_questions": [
+        "what does a business growth consultant do in india"
+      ]
+    },
+    {
+      "id": "c-002",
+      "name": "Business Growth Consultant Vs Chartered Accountant Advice",
+      "primary_keyword": "business growth consultant vs chartered accountant advice",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "business growth consultant vs chartered accountant advice",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "is my ca the right person to ask about growth",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-003",
+      "name": "Gst Compliance Cost As A Growth Drag",
+      "primary_keyword": "gst compliance cost as a growth drag",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "gst compliance cost as a growth drag",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-004",
+      "name": "Going From B2B To B2C India",
+      "primary_keyword": "going from b2b to b2c india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "going from b2b to b2c india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "adding a services line to a product business india",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-005",
+      "name": "Growing Revenue But Working Capital Is Stuck",
+      "primary_keyword": "growing revenue but working capital is stuck",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "growing revenue but working capital is stuck",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "receivables eating our growth",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "customers pay in 90 days how to grow",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-006",
+      "name": "How To Check An Indian Agency Portfolio",
+      "primary_keyword": "how to check an indian agency portfolio",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "how to check an indian agency portfolio",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "indian agency case study verification",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "how to check an indian agency portfolio"
+      ]
+    },
+    {
+      "id": "c-007",
+      "name": "Which Indian City To Expand To Next",
+      "primary_keyword": "which indian city to expand to next",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "which indian city to expand to next",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "expanding from bangalore to other indian cities",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "tier 2 city expansion marketing india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": [
+        "which indian city to expand to next"
+      ]
+    },
+    {
+      "id": "c-008",
+      "name": "Client Concentration Risk Indian Sme",
+      "primary_keyword": "client concentration risk indian sme",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "client concentration risk indian sme",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "one client is 60 percent of revenue",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-009",
+      "name": "Indian Consultant Pricing For Foreign Clients",
+      "primary_keyword": "indian consultant pricing for foreign clients",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "indian consultant pricing for foreign clients",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "pricing in dollars as an indian supplier",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "what an indian consultant can charge internationally",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "same work different price india and abroad",
+          "geo": null,
+          "modifiers": [
+            "price",
+            "urgency"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-010",
+      "name": "Selling To European Clients From India",
+      "primary_keyword": "selling to european clients from india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "selling to european clients from india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "gulf market entry for indian companies",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "india to southeast asia expansion marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-011",
+      "name": "Business Growth Consultant Vs Business Coach India",
+      "primary_keyword": "business growth consultant vs business coach india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "business growth consultant vs business coach india",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "indian business coaching industry is it credible",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-012",
+      "name": "Margin Pressure From Larger Competitors India",
+      "primary_keyword": "margin pressure from larger competitors india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "margin pressure from larger competitors india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "unorganised competitors undercutting us",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "competing with a funded d2c brand",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-013",
+      "name": "Msme Growth Consultant Government Empanelled",
+      "primary_keyword": "msme growth consultant government empanelled",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "msme growth consultant government empanelled",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "government schemes versus private consultants msme",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-014",
+      "name": "Business Growth Consultant Fees India",
+      "primary_keyword": "business growth consultant fees india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "business growth consultant fees india",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "how much do business consultants charge in india",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "retainer or success fee for a growth consultant india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "consultant asking for equity instead of fees india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-015",
+      "name": "Red Flags Indian Business Consultant",
+      "primary_keyword": "red flags indian business consultant",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "red flags indian business consultant",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "how to choose a business consultant in india",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "business consultant guarantees revenue growth",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-016",
+      "name": "How To Measure A Business Consultant India",
+      "primary_keyword": "how to measure a business consultant india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "how to measure a business consultant india",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "how to measure a business consultant india"
+      ]
+    },
+    {
+      "id": "c-017",
+      "name": "Distributor Network Versus Direct To Consumer India",
+      "primary_keyword": "distributor network versus direct to consumer india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "distributor network versus direct to consumer india",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "channel conflict d2c and dealers india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-018",
+      "name": "Revenue Stuck At 5 Crore",
+      "primary_keyword": "revenue stuck at 5 crore",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "revenue stuck at 5 crore",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "revenue plateau",
+          "geo": null,
+          "modifiers": [],
+          "intent": "transactional",
+          "demand_tier": "head"
+        },
+        {
+          "term": "business plateaued after 10 years india",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-019",
+      "name": "Owner Is The Only One Who Can Close Deals",
+      "primary_keyword": "owner is the only one who can close deals",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "owner is the only one who can close deals",
+          "geo": null,
+          "modifiers": [
+            "proximity",
+            "question"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "cannot delegate sales india sme",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "promoter dependency in an indian sme",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "our best salesperson left and revenue fell",
+          "geo": null,
+          "modifiers": [
+            "quality"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-020",
+      "name": "Dependence On One Marketplace India",
+      "primary_keyword": "dependence on one marketplace india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "dependence on one marketplace india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "amazon and flipkart dependence risk",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "platform commission eating margin india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-021",
+      "name": "Why Our Topline Grew And Profit Did Not India",
+      "primary_keyword": "why our topline grew and profit did not india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "why our topline grew and profit did not india",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "micro"
+        },
+        {
+          "term": "cost to serve by customer india sme",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "we took on a big client and lost money",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "why our topline grew and profit did not india"
+      ]
+    },
+    {
+      "id": "c-022",
+      "name": "How To Find A Real Digital Marketing Expert In India",
+      "primary_keyword": "how to find a real digital marketing expert in india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "how to find a real digital marketing expert in india",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "digital marketing expert bangalore how to verify",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "fake marketing gurus india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "marketing course sellers versus practitioners india",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": [
+        "how to find a real digital marketing expert in india"
+      ]
+    },
+    {
+      "id": "c-023",
+      "name": "Why Is Digital Marketing So Cheap In India",
+      "primary_keyword": "why is digital marketing so cheap in india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "why is digital marketing so cheap in india",
+          "geo": null,
+          "modifiers": [
+            "price",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "cheap digital marketing packages india what you get",
+          "geo": null,
+          "modifiers": [
+            "price",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "5000 rupees a month seo what is actually delivered",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": [
+        "why is digital marketing so cheap in india"
+      ]
+    },
+    {
+      "id": "c-024",
+      "name": "Indian Sme Starting To Export",
+      "primary_keyword": "indian sme starting to export",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "indian sme starting to export",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "first international customer from india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "export promotion council marketing support",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-025",
+      "name": "Family Business Next Generation Growth",
+      "primary_keyword": "family business next generation growth",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "family business next generation growth",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "second generation taking over a family business marketing",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-026",
+      "name": "Indian Freelancer Versus Indian Agency",
+      "primary_keyword": "indian freelancer versus indian agency",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "indian freelancer versus indian agency",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "solo consultant versus agency india",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-027",
+      "name": "We Grew On Relationships And Now We Need Marketing",
+      "primary_keyword": "we grew on relationships and now we need marketing",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "we grew on relationships and now we need marketing",
+          "geo": null,
+          "modifiers": [
+            "urgency"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "referral business drying up india",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-028",
+      "name": "Seo Guarantee Scams India",
+      "primary_keyword": "seo guarantee scams india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "seo guarantee scams india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "indian agency promises first page guarantee",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-029",
+      "name": "When Should An Indian Sme Hire Outside Help",
+      "primary_keyword": "when should an indian sme hire outside help",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "when should an indian sme hire outside help",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "is a growth consultant worth it for a 5 crore company",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "growth consultant for a 10 crore business",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "when should an indian sme hire outside help"
+      ]
+    },
+    {
+      "id": "c-030",
+      "name": "Overcoming The Cheap India Perception",
+      "primary_keyword": "overcoming the cheap india perception",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "overcoming the cheap india perception",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "indian company credibility with foreign buyers",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "quality signalling for indian exporters",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "indian brand positioning for global buyers",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-031",
+      "name": "Regional Language Marketing When To Start",
+      "primary_keyword": "regional language marketing when to start",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "regional language marketing when to start",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "hindi market entry for a south indian brand",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "south india brand entering north india",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": [
+        "regional language marketing when to start"
+      ]
+    }
+  ]
+}

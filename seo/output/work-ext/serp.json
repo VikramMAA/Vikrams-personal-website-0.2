@@ -1,0 +1,24 @@
+{
+  "_comment": "Terms read directly in December 2026 for the India extension pass. The original 20 SERP checks from August 2026 are in seo/work/serp.json and are untouched.",
+  "business growth consultant bangalore": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["directory", "marketplace"],
+    "small_sites_rank": false, "forums_rank": false,
+    "directories_dominate": true, "all_big_brands": false,
+    "note": "Clutch holds multiple paginated category pages, plus GoodFirms, Upwork, Toptal and jobbers.io. The individual consultants who appear do so inside directory profiles rather than on their own sites. GoodFirms states it reviewed 73 management consulting firms in Bangalore as of November 2026, which is the shape of the competition: a reviewed directory, not a peer."
+  },
+  "business growth consultant india": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["directory", "marketplace", "blog"],
+    "small_sites_rank": false, "forums_rank": false,
+    "directories_dominate": true, "all_big_brands": false,
+    "note": "Same directory set as the global head term. No Indian consultant's own site in the visible results."
+  },
+  "revenue stuck at 5 crore": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["policy", "news", "lender_content"],
+    "small_sites_rank": true, "forums_rank": false,
+    "directories_dominate": false, "all_big_brands": true,
+    "note": "NITI Aayog reports, Invest India, Business Today, Entrepreneur India, Deccan Herald, The Week, SAP and Shriram Finance. Every result is either policy analysis of the missing middle or a lender explaining why scale improves creditworthiness. Not one page is written for a single owner deciding what to do next quarter."
+  }
+}
