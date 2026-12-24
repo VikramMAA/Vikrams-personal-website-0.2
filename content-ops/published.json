@@ -4311,6 +4311,24 @@
       "opening_pattern": "finds the decision mis-filed in the budget, saying the translation line item is in the wrong part of the plan because it is really the choice of which market the company is in",
       "word_count": 1139,
       "_note": "Ida-Viru, Narva, Just Transition and oil shale all return zero hits across the corpus, so the county was entirely unclaimed. Figure verified before use as the brief required: the European Commission approved EUR 354 million for Ida-Virumaa under the Just Transition Fund, confirmed in 2022 via the Territorial Just Transition Plan, with the whole of Estonia's allocation under that fund going to this one county. The post names the EUR 340 million and EUR 125 million figures that circulate in older reporting and says they come from earlier stages, because a reader will meet all three. Also used: the Commission's own showcase rare-earth magnet facility in Narva and a retraining measure of around EUR 31 million, and the wider regional plan of roughly EUR 1.2 billion counting money beyond the fund. Those two examples make the central argument concrete, that the funding buys plant, equipment, facilities and skills and nothing in it pays anyone to find a customer, which the post states without cynicism about the programme as the brief instructed. Boundaries made explicit in the prose rather than implied: harju-county-which-language-to-publish-in owns Estonian versus English for a settled market and its own decision test, and regional-language-content-marketing-india owns reaching a wider domestic audience, so this post argues it is prior to both, a choice of customers rather than of reach, and deliberately uses a stop list rather than a decision test to avoid echoing the Harju post's structure. international-seo-for-estonian-companies owns implementation and hreflang is not explained. Language handled throughout as a market fact and not a political one, and no Russian or Estonian used beyond place names."
+    },
+    {
+      "brief_id": "b-257",
+      "slug": "marketing-agency-cost-dallas-county",
+      "title": "How much does a digital marketing agency cost in Dallas County?",
+      "primary_keyword": "how much does a digital marketing agency cost in dallas county",
+      "market": "US",
+      "city": "Dallas County",
+      "tags": [
+        "Pricing",
+        "Agency",
+        "Multi-Location"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-24",
+      "opening_pattern": "states in one line that the tenth location does not need a tenth strategy, lists what it does and does not need, then explains that the per-location number is the only comparable figure so the worse deal wins",
+      "word_count": 1117,
+      "_note": "Re-ran the Dallas grep because the corpus has grown since the brief was written: it now returns remote-consultant-vs-local-agency-dallas, published 18 December, which owns the case-study survivorship argument and the Texas Comptroller relocation data. That post is linked as the sibling and its argument is not touched, and the relocation framing is deliberately absent here. Research corroborated the brief's thesis from the sell side, which strengthened the piece: base fee plus a per-location fee is already a standard industry structure, per-location rates are set below a comparable standalone retainer because shared production is the economic point, and volume tiers exist as networks grow, including one agency pricing in points with a base allocation plus a few points per location in the twenty-to-fifty band. So the post argues the structure exists and the buyer simply is not quoted in it. Quoted no dollar figure per location, per the brief, and said in the prose why: the published numbers come from agencies selling the service and the most detailed guides are British and in pounds, so a figure assembled from them would look authoritative and mean nothing. Added one transferable caution found in the research, that fees and ad spend get blended in presentation so two quotes may not describe the same thing. Mechanics ceded as the brief required: multi-location-local-seo owns the method and location-pages-service-area-business owns the service-area question, both linked with an explicit line that this post is only about the money, since the playbook records b-174 duplicating the former."
     }
   ]
 }
