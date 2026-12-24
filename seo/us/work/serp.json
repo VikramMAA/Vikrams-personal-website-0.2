@@ -1,0 +1,59 @@
+{
+  "_comment": "Only terms whose live SERP was read directly, December 2026. Everything else is scored from the theme level read recorded in corpus/profile.json and is marked inferred by the scorer.",
+  "business growth consultant": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["directory", "marketplace", "blog"],
+    "small_sites_rank": false, "forums_rank": false,
+    "directories_dominate": true, "all_big_brands": false,
+    "note": "DesignRush, Toptal, MentorCruise, Clarity.fm, Contra, freelancermap, outsourceaccelerator. The non-directory results are all definitional 'what is a business growth consultant' posts. No consultant's own site on page one."
+  },
+  "business growth consultant cost": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["marketplace", "directory", "blog"],
+    "small_sites_rank": true, "forums_rank": false,
+    "directories_dominate": true, "all_big_brands": false,
+    "note": "Thumbtack, Upwork, Clutch, Bark and Fiverr hold the pricing slots; breakthrough3x, gofractional and growthmentor rank alongside them. Every figure is a different range: 45-150/hr, 28-98/hr, 25-49/hr, 2500-3500/mo. None states what the engagement included."
+  },
+  "business growth consultant vs business coach": {
+    "map_pack": false, "ai_overview": false, "paa": true,
+    "top_page_types": ["job_data", "blog"],
+    "small_sites_rank": true, "forums_rank": false,
+    "directories_dominate": false, "all_big_brands": false,
+    "note": "Zippia career-comparison pages take most of page one, which means Google reads consultant-versus-consultant queries as job-seeker intent. Lean-labs and realbusiness.co.uk are the only buyer-facing results, and they contradict each other on whether the two roles differ at all."
+  },
+  "google ads spending but no leads": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["blog"],
+    "small_sites_rank": true, "forums_rank": false,
+    "directories_dominate": false, "all_big_brands": false,
+    "note": "Entirely small and mid agency blogs: clicksgeek holds multiple slots, plus webolutions, ivitskiy, groas, nopio, optmyzr, adzooma. No directory, no big brand, no official documentation. Every page lists the same causes; none gives an order to check them in."
+  },
+  "fractional cmo vs marketing agency": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["marketplace", "blog"],
+    "small_sites_rank": true, "forums_rank": false,
+    "directories_dominate": true, "all_big_brands": false,
+    "note": "MarketerHire holds five of the top twenty with a dedicated content operation. Chiefoutsiders, ducttapemarketing and several small sites rank under it. Every comparison is written by a party selling one of the options."
+  },
+  "hvac marketing cost per lead": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["blog", "software_vendor"],
+    "small_sites_rank": true, "forums_rank": false,
+    "directories_dominate": false, "all_big_brands": true,
+    "note": "WebFX, Jobber, Housecall Pro and ContractorMag hold the top. Benchmarks disagree sharply: 153 average, 30-90, 8-25 for emergency repair, 51 for Local Services Ads. Nobody converts them to cost per booked job, which is the number a contractor needs."
+  },
+  "how to get cited by chatgpt as a local business": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["blog", "syndicated_pr"],
+    "small_sites_rank": true, "forums_rank": false,
+    "directories_dominate": false, "all_big_brands": true,
+    "note": "Ahrefs, AOL and Stacker syndication, thehoth, storychief, convert.com and a long tail of agency posts all published this year. Materially more crowded than when the August 2026 plan called this SERP wide open. The advice is near-identical everywhere and amounts to digital PR."
+  },
+  "state privacy law opt out link requirements": {
+    "map_pack": false, "ai_overview": true, "paa": true,
+    "top_page_types": ["law_firm", "compliance_vendor", "official_docs"],
+    "small_sites_rank": false, "forums_rank": false,
+    "directories_dominate": false, "all_big_brands": true,
+    "note": "Law firms and compliance vendors hold the statute explanations. A marketing site does not outrank them on the law, only on what to actually change in the tag manager, which none of them covers."
+  }
+}

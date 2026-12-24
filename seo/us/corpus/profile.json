@@ -1,0 +1,157 @@
+{
+  "_comment": "Per theme winnability and fit for the US national layer, set from the SERPs read for each theme in December 2026. serp_gap is what the pages currently ranking fail to do; it is carried into the editorial brief as local_specifics so the writer has real material instead of a keyword.",
+  "themes": {
+    "budget_allocation": {
+      "winnability": 7, "fit": 10,
+      "serp_gap": "Every ranking page gives a percentage-of-revenue rule and refuses to say what a given number actually buys. Name the line items a 5k month covers and what it cannot cover.",
+      "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+    },
+    "agency_scope_contract": {
+      "winnability": 8, "fit": 10,
+      "serp_gap": "Written almost entirely by agencies, who will not describe the clauses that protect the client against them. Nobody ranking has sat on both sides of an offboarding.",
+      "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+    },
+    "diagnostic_paid": {
+      "winnability": 8, "fit": 10,
+      "serp_gap": "Checked directly for the google-ads-no-leads SERP: small agency blogs, no directories, no big brands. The pages list the same six generic causes without an order of operations or a way to tell which one you have.",
+      "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+    },
+    "diagnostic_organic": {
+      "winnability": 8, "fit": 10,
+      "serp_gap": "Ranking pages describe the symptom back to the reader and then recommend an audit. No decision tree, no way to separate an update from a migration from a tracking change.",
+      "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+    },
+    "diagnostic_leadflow": {
+      "winnability": 8, "fit": 10,
+      "serp_gap": "Owned by CRM and call-tracking vendors whose answer is always their product. The operational answer, which is usually follow-up speed and routing, goes unsaid.",
+      "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+    },
+    "hiring_model": {
+      "winnability": 6, "fit": 10,
+      "serp_gap": "Checked directly for the fractional CMO comparison: MarketerHire and other marketplaces own the top, and every comparison is written by a party that sells one of the options. An honest account of what you lose with each model does not exist on page one.",
+      "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+    },
+    "vertical_homeservices": {
+      "winnability": 6, "fit": 7,
+      "serp_gap": "Checked directly for HVAC cost per lead: field-service software vendors and large agency blogs publish benchmark tables that disagree with each other and never say cost per booked job.",
+      "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+    },
+    "vertical_healthcare": {
+      "winnability": 6, "fit": 7,
+      "serp_gap": "Split between compliance vendors who will not discuss marketing and agencies who will not discuss compliance. The operational overlap is the gap.",
+      "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+    },
+    "vertical_legal_finance": {
+      "winnability": 6, "fit": 7,
+      "serp_gap": "Legal marketing agencies and bar-association guidance, with nothing in between that gives a cost per signed case by practice area.",
+      "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+    },
+    "vertical_ecommerce_dtc": {
+      "winnability": 6, "fit": 9,
+      "serp_gap": "Platform and app vendors writing for their own funnel. Benchmarks are presented without a cohort or a date.",
+      "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+    },
+    "vertical_b2b_saas": {
+      "winnability": 5, "fit": 8,
+      "serp_gap": "The most crowded content category in marketing. Funded SaaS blogs with full-time content teams hold almost everything.",
+      "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+    },
+    "vertical_industrial_b2b": {
+      "winnability": 7, "fit": 8,
+      "serp_gap": "Thinly served. Industrial marketing content is mostly website-design vendors. Nobody writes about marketing to a buying population of two hundred.",
+      "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+    },
+    "vertical_local_services": {
+      "winnability": 6, "fit": 7,
+      "serp_gap": "Booking-software vendors and listicles of twenty ideas. No unit economics.",
+      "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+    },
+    "us_platform_regulation": {
+      "winnability": 6, "fit": 8,
+      "serp_gap": "Law firms explain the statute and never the implementation; platform docs explain the setting and never the risk. The operational middle is empty, and this is the material international marketing content skips entirely.",
+      "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+    },
+    "ai_search_visibility": {
+      "winnability": 6, "fit": 10,
+      "serp_gap": "Checked directly in December 2026: this SERP has filled up since the August research called it wide open. Ahrefs, syndicated PR and dozens of agency posts now repeat the same advice. What is still missing is measurement, and honesty about citations that bring no traffic.",
+      "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+    },
+    "measurement_attribution": {
+      "winnability": 7, "fit": 10,
+      "serp_gap": "Analytics vendors explaining their own model. Nobody says which number to believe when two platforms disagree, which is the only question being asked.",
+      "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+    },
+    "market_conditions": {
+      "winnability": 7, "fit": 9,
+      "serp_gap": "Trend pieces and prediction posts. Almost nothing that tells an owner what to change this quarter.",
+      "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+    },
+    "pricing_positioning": {
+      "winnability": 7, "fit": 9,
+      "serp_gap": "Consultant-to-consultant advice recycled from the same three books. Nothing written for an owner who has to send the price increase email on Monday.",
+      "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+    },
+    "growth_consulting": {
+      "winnability": 4, "fit": 7,
+      "serp_gap": "Checked directly: the head term returns DesignRush, Toptal, MentorCruise, Clarity and Contra, with the rest of page one taken by definitional 'what is a business growth consultant' posts. It is a directory and definition SERP, not a hire-me SERP. The buyer language that converts is the problem state, not the job title.",
+      "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+    },
+    "sales_pipeline": {
+      "winnability": 7, "fit": 9,
+      "serp_gap": "Sales-enablement software vendors and coaching funnels. Written for sales teams of twenty, not for an owner who is also the closer.",
+      "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+    },
+    "channel_economics": {
+      "winnability": 6, "fit": 10,
+      "serp_gap": "Channel comparison posts written by whoever sells that channel. No page states where a channel stops working.",
+      "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+    },
+    "retention_reputation": {
+      "winnability": 7, "fit": 8,
+      "serp_gap": "Reputation-management vendors selling a subscription, plus review-platform help docs. The legal and policy boundary around reviews is stated nowhere operationally.",
+      "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+    },
+    "website_conversion": {
+      "winnability": 7, "fit": 10,
+      "serp_gap": "CRO agencies citing the same decade-old case studies, all assuming the traffic volume to test. Nothing for a site with two hundred visitors a month.",
+      "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+    },
+    "content_operations": {
+      "winnability": 6, "fit": 10,
+      "serp_gap": "Content marketing platforms selling workflow software, and AI-writing vendors defending AI writing. Nobody with an operating publishing cadence reports what it costs.",
+      "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+    },
+    "local_depth": {
+      "winnability": 7, "fit": 10,
+      "serp_gap": "Local SEO tool vendors and Google's own help docs. The policy edges, which is where suspensions come from, are covered by forum threads rather than by anything structured.",
+      "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+    },
+    "thicken": {
+      "winnability": 5, "fit": 9,
+      "serp_gap": "Directory and marketplace pages, which cannot be displaced, plus the directories' own explanations of how their rankings work. The one thing none of them will publish is how the placement is bought.",
+      "reason": "Theme level SERP read: marketplaces and paid-placement directories hold these terms. Kept for the long tail and for the one angle the directories cannot write."
+    }
+  },
+  "cluster_overrides": {
+    "what does a business growth consultant do": {
+      "value": 7, "fit": 7, "winnability": 3, "effort": 6,
+      "reason": "Head term for the new positioning. SERP checked December 2026: DesignRush, Toptal, MentorCruise, Clarity.fm and Contra hold it, with definitional posts filling the rest. A personal site does not displace a directory here. Worth one page as the canonical definition for entity and AI-citation purposes, not as a traffic bet."
+    },
+    "business growth consultant cost": {
+      "value": 8, "fit": 7, "winnability": 6, "effort": 4,
+      "reason": "SERP checked December 2026: Thumbtack, Upwork, Clutch and Bark hold the top, but breakthrough3x, gofractional and growthmentor rank with them, so a specific page can get in. Every ranking figure is a different range from a different sample and none says what the engagement contained."
+    },
+    "business growth consultant vs business coach": {
+      "value": 7, "fit": 7, "winnability": 4, "effort": 5,
+      "reason": "SERP checked December 2026: the consultant-versus-consultant comparisons return Zippia job-data pages, because Google reads these as career queries rather than buyer queries. Worth one page covering all four comparisons, not four pages."
+    },
+    "revenue plateau what to do": {
+      "value": 8, "fit": 7, "winnability": 7, "effort": 5,
+      "reason": "The problem state behind the whole growth-consultant set, and the only part of it with buyer intent rather than job-seeker or directory intent. This is where the cluster set should start."
+    },
+    "how to spot a fake marketing expert": {
+      "value": 7, "fit": 10, "winnability": 7, "effort": 4,
+      "reason": "Carries the second positioning term, digital marketing expert, on a page that earns the phrase instead of claiming it. The term alone is unwinnable as a head term and is not worth a page of its own."
+    }
+  }
+}

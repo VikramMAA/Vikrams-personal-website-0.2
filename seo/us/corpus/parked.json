@@ -1,0 +1,14 @@
+[
+  {"keyword": "business growth consultant <city>",
+   "reason": "Geo head terms for the new positioning. SERP checked December 2026 on Bengaluru and the UK: Clutch, GoodFirms, Upwork, Toptal and Bark hold every slot. A personal site does not displace a directory on a geo head term, in any market. Deliberately not harvested."},
+  {"keyword": "best business growth consultant",
+   "reason": "Listicle term. Page one is directories whose placement is sold. The only winnable angle is a post explaining how those lists are compiled, which is in the plan as its own cluster."},
+  {"keyword": "growth consultant salary",
+   "reason": "Job-seeker intent. The consultant-versus-consultant SERP is already dominated by Zippia career pages, so this whole branch leads away from buyers, not toward them."},
+  {"keyword": "digital marketing agency <metro> and tier 2 county head terms",
+   "reason": "Unchanged from the August 2026 call. Top five is national directories and funded local agencies with a local address and local links. The ten tier 1 counties remain the whole geo layer until Search Console shows impressions for three of them."},
+  {"keyword": "near me variants of every service",
+   "reason": "Map pack terms. Require a verified Business Profile at a US address, which does not exist and should not be created. Deliberately not harvested; the matrix would have produced several hundred of them."},
+  {"keyword": "b2b saas head terms (demand generation, product led growth, abm)",
+   "reason": "Funded SaaS blogs with full-time content teams hold these outright. Kept in the plan only as long-tail clusters at winnability 5, which is the lowest of any US theme here."}
+]

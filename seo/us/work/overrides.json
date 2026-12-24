@@ -1,0 +1,3228 @@
+{
+  "c-001": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "SERP checked December 2026: Thumbtack, Upwork, Clutch and Bark hold the top, but breakthrough3x, gofractional and growthmentor rank with them, so a specific page can get in. Every ranking figure is a different range from a different sample and none says what the engagement contained.",
+    "effort": 4
+  },
+  "c-002": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-003": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 7,
+    "reason": "The problem state behind the whole growth-consultant set, and the only part of it with buyer intent rather than job-seeker or directory intent. This is where the cluster set should start.",
+    "effort": 5
+  },
+  "c-004": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-005": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-006": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-007": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-008": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-009": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-010": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-011": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-012": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-013": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-014": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-015": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-016": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-017": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-018": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-019": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-020": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-021": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-022": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-023": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-024": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-025": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-026": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-027": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-028": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-029": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-030": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-031": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-032": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-033": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-034": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-035": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-036": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-037": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-038": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-039": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-040": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-041": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-042": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-043": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-044": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-045": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-046": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-047": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-048": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-049": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-050": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-051": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-052": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-053": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-054": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-055": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-056": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-057": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-058": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-059": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-060": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-061": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-062": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-063": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-064": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-065": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-066": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-067": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-068": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-069": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-070": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-071": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-072": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-073": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-074": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-075": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-076": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-077": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-078": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-079": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-080": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-081": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-082": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-083": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-084": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-085": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-086": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-087": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-088": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-089": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-090": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-091": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-092": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-093": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-094": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-095": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-096": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-097": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-098": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-099": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-100": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-101": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-102": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-103": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-104": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-105": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-106": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-107": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-108": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-109": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-110": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-111": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-112": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-113": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-114": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-115": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-116": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-117": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-118": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-119": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-120": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-121": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-122": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-123": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-124": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-125": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-126": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-127": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-128": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-129": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-130": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-131": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-132": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-133": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-134": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-135": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-136": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-137": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-138": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-139": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-140": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-141": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-142": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-143": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-144": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-145": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-146": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-147": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-148": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-149": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-150": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-151": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-152": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-153": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-154": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-155": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-156": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-157": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-158": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-159": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-160": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-161": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-162": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-163": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-164": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-165": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-166": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-167": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-168": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-169": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level SERP read: marketplaces and paid-placement directories hold these terms. Kept for the long tail and for the one angle the directories cannot write."
+  },
+  "c-170": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-171": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-172": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-173": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-174": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-175": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-176": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-177": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-178": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-179": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-180": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-181": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level SERP read: marketplaces and paid-placement directories hold these terms. Kept for the long tail and for the one angle the directories cannot write."
+  },
+  "c-182": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-183": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-184": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-185": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-186": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-187": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-188": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-189": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-190": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-191": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-192": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-193": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-194": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-195": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-196": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-197": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-198": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-199": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-200": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-201": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-202": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-203": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-204": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-205": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-206": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-207": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-208": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-209": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-210": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-211": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-212": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-213": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-214": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-215": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-216": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-217": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-218": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-219": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-220": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-221": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-222": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-223": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-224": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-225": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-226": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-227": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-228": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-229": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-230": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-231": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-232": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-233": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-234": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-235": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-236": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-237": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-238": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-239": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-240": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-241": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-242": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-243": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-244": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-245": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-246": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-247": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-248": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-249": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-250": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-251": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-252": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-253": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-254": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-255": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-256": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-257": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-258": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-259": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-260": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-261": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-262": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-263": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-264": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-265": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-266": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-267": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-268": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-269": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-270": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-271": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-272": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-273": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-274": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-275": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-276": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-277": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-278": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-279": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-280": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-281": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-282": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-283": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-284": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-285": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-286": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-287": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-288": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-289": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-290": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-291": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-292": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-293": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-294": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-295": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-296": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-297": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-298": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "SERP checked December 2026: the consultant-versus-consultant comparisons return Zippia job-data pages, because Google reads these as career queries rather than buyer queries. Worth one page covering all four comparisons, not four pages.",
+    "effort": 5
+  },
+  "c-299": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-300": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-301": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-302": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-303": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-304": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-305": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-306": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-307": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-308": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-309": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-310": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-311": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-312": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-313": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-314": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-315": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-316": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-317": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-318": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-319": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level SERP read: marketplaces and paid-placement directories hold these terms. Kept for the long tail and for the one angle the directories cannot write."
+  },
+  "c-320": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-321": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-322": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level SERP read: marketplaces and paid-placement directories hold these terms. Kept for the long tail and for the one angle the directories cannot write."
+  },
+  "c-323": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-324": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-325": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-326": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level SERP read: marketplaces and paid-placement directories hold these terms. Kept for the long tail and for the one angle the directories cannot write."
+  },
+  "c-327": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-328": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-330": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-331": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-332": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-333": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-334": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-335": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-336": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-337": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-338": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-339": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-340": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-341": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-342": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-343": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-344": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-345": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-346": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-347": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-348": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-349": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-350": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-351": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-352": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-353": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-354": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-355": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-356": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-357": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-358": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-359": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-360": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-361": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-362": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-363": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-364": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-365": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-366": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-367": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-368": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-369": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-370": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-371": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-372": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-373": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-374": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-375": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-376": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-377": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-378": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-379": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-380": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-381": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-382": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-383": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-384": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-385": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-386": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-387": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-388": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-389": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-390": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-391": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-392": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-393": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-394": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-395": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-396": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-397": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-398": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-399": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-400": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-401": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-402": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-403": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-404": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-405": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-406": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-407": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-408": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-409": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-410": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-411": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-412": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-413": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-414": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-415": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-416": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-417": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-418": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-419": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-420": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-421": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-422": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-423": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-424": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: materially more crowded than in August 2026. Downgraded from the original plan's assumption."
+  },
+  "c-425": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-426": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-427": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-428": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Carries the second positioning term, digital marketing expert, on a page that earns the phrase instead of claiming it. The term alone is unwinnable as a head term and is not worth a page of its own.",
+    "effort": 4
+  },
+  "c-429": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-430": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-431": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-432": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-433": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-434": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 6,
+    "reason": "Theme level SERP read: Shopify ecosystem vendors and agency blogs. Winnable on specifics, not on head terms."
+  },
+  "c-435": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-436": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-437": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-438": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-439": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-440": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-441": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-442": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-443": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-444": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-445": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-446": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-447": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-448": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-449": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-450": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-451": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-452": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-453": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-454": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-455": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-456": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-457": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-458": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-459": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-460": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-461": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-462": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-463": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-464": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-465": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-466": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-467": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-468": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-469": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-470": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-471": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-472": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-473": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-474": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-475": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-476": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-477": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read, anchored on a direct check of the head term: small sites rank, listicles of generic causes dominate. Diagnosis beats a checklist."
+  },
+  "c-478": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level SERP read: marketplaces and paid-placement directories hold these terms. Kept for the long tail and for the one angle the directories cannot write."
+  },
+  "c-479": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-480": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-481": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-482": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-483": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-484": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on three direct checks: directories own the head term and job-data sites own the comparisons. Winnability set low deliberately; see the brief."
+  },
+  "c-485": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-486": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-487": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: software vendor content marketing. Beatable by anyone with no product to sell."
+  },
+  "c-488": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level SERP read: marketplaces and paid-placement directories hold these terms. Kept for the long tail and for the one angle the directories cannot write."
+  },
+  "c-489": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-490": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-491": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-492": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-493": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, news-led and quickly stale. Winnable while the condition is current, which is also the risk."
+  },
+  "c-494": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-495": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-496": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-497": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-498": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-499": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-500": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-501": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-502": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-503": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: marketplaces with large content operations hold the top, small sites still rank below them."
+  },
+  "c-504": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read, anchored on a direct check: software vendors and funded agencies rank, small sites appear below them. Fit is capped because there are no US home-services case studies to point at."
+  },
+  "c-505": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  },
+  "c-506": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: legal marketing vendors and directories. Fit capped: regulated verticals need local counsel sign-off."
+  },
+  "c-507": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: booking software vendors and idea listicles. Fit capped: no US case studies in these categories."
+  },
+  "c-508": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-509": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-510": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-511": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 6,
+    "reason": "Theme level SERP read: compliance vendors and healthcare marketing agencies. Fit capped: no US clinic case studies."
+  },
+  "c-512": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-513": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-514": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-515": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-516": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-517": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: channel-vendor advocacy. Winnable by naming the saturation point."
+  },
+  "c-518": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-519": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: reputation vendors and platform documentation. Winnable on the policy specifics."
+  },
+  "c-520": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: local SEO tooling and official docs, with forums holding the policy-edge queries. Forums ranking is the winnability signal."
+  },
+  "c-521": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-522": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-523": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-524": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-525": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-526": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 5,
+    "reason": "Theme level SERP read: funded SaaS and demand-gen blogs. The weakest winnability of any US theme here, kept only for the long tail."
+  },
+  "c-527": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: official documentation and law firm pages hold the top, which caps winnability, but the operational angle is unoccupied."
+  },
+  "c-528": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: business coaching blogs and recycled frameworks. Winnable with specifics and scripts."
+  },
+  "c-529": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: sales software vendors and coaching content. Winnable at the two-person-team end, which nobody writes for."
+  },
+  "c-530": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level SERP read: content platform vendors. Crowded but shallow; the operating-data angle is open."
+  },
+  "c-531": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-532": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: agency blogs with an obvious conflict of interest and thin legal-template pages. The strongest winnable ground on the site."
+  },
+  "c-533": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level SERP read: SEO tool blogs and small agency posts. Winnable with a real diagnostic sequence."
+  },
+  "c-534": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-535": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level SERP read: thin, mostly web-design vendors. Genuinely underserved and the best winnability among the verticals."
+  },
+  "c-536": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: analytics vendor documentation and agency explainers. Winnable by arbitrating between platforms rather than describing one."
+  },
+  "c-537": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CRO agency blogs assuming enterprise traffic. The low-traffic end is open."
+  },
+  "c-538": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: agency blogs and software vendors, no directories, no big-brand lock. Winnable by naming numbers the ranking pages hedge on."
+  }
+}

@@ -1,0 +1,16 @@
+# US national seeds. Deliberately short: the county layer owns the geo terms and
+# is capped at ten, so these are the positioning and category roots only.
+business growth consultant
+growth consultant
+digital marketing expert
+fractional cmo
+marketing consultant
+marketing audit
+marketing budget
+cost per lead
+customer acquisition cost
+revenue plateau
+lead generation
+local services ads
+ai search optimisation
+marketing attribution
