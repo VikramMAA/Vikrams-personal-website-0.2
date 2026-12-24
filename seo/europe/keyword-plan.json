@@ -95,12 +95,12 @@
       {
         "name": "Europe build, December 2026",
         "date": "2026-12-24",
-        "clusters_added": 165,
+        "clusters_added": 163,
         "keywords_added": 380,
         "serp_checks": 3
       }
     ],
-    "clusters_out": 165
+    "clusters_out": 163
   },
   "clusters": [
     {
@@ -9892,82 +9892,6 @@
       "local_specifics": "Covered in the plan only to mark the boundary. Germany, Portugal, Belgium, Switzerland and Spain need local-language execution for the SMB layer, and English-only reaches their startup and scaleup layer at best."
     },
     {
-      "id": "eu-c-155",
-      "name": "Cross Border Ecommerce Europe",
-      "primary_keyword": "cross border ecommerce europe",
-      "geo": null,
-      "geo_tier": null,
-      "geo_level": null,
-      "intent": "commercial",
-      "keywords": [
-        {
-          "term": "cross border ecommerce europe",
-          "geo": null,
-          "modifiers": [],
-          "intent": "commercial",
-          "demand_tier": "mid",
-          "serp": null,
-          "gsc": null,
-          "value": 6,
-          "fit": 8,
-          "winnability": 5,
-          "effort": 6,
-          "score": 22,
-          "band": "growth",
-          "evidence": "inferred"
-        }
-      ],
-      "supporting_questions": [],
-      "score": 22,
-      "value": 6,
-      "fit": 8,
-      "winnability": 5,
-      "effort": 6,
-      "evidence": "inferred",
-      "band": "growth",
-      "theme": null,
-      "research_pass": "Europe build, December 2026",
-      "expertise_link": "/expertise/"
-    },
-    {
-      "id": "eu-c-156",
-      "name": "Gdpr Marketing Compliance",
-      "primary_keyword": "gdpr marketing compliance",
-      "geo": null,
-      "geo_tier": null,
-      "geo_level": null,
-      "intent": "commercial",
-      "keywords": [
-        {
-          "term": "gdpr marketing compliance",
-          "geo": null,
-          "modifiers": [],
-          "intent": "commercial",
-          "demand_tier": "mid",
-          "serp": null,
-          "gsc": null,
-          "value": 6,
-          "fit": 8,
-          "winnability": 5,
-          "effort": 6,
-          "score": 22,
-          "band": "growth",
-          "evidence": "inferred"
-        }
-      ],
-      "supporting_questions": [],
-      "score": 22,
-      "value": 6,
-      "fit": 8,
-      "winnability": 5,
-      "effort": 6,
-      "evidence": "inferred",
-      "band": "growth",
-      "theme": null,
-      "research_pass": "Europe build, December 2026",
-      "expertise_link": "/expertise/"
-    },
-    {
       "id": "eu-c-157",
       "name": "Belgium Bilingual Marketing Dutch French",
       "primary_keyword": "belgium bilingual marketing dutch french",
@@ -10527,6 +10451,14 @@
     {
       "keyword": "gdpr compliance head terms (what is gdpr, gdpr checklist, gdpr fines)",
       "reason": "SERP checked: EDPS, gdpr.eu, Taylor Wessing, Vanta and Gartner. A marketing site does not outrank institutional and legal sources on the statute. The plan goes at the implementation layer underneath them instead, where nothing ranks."
+    },
+    {
+      "keyword": "cross border ecommerce europe",
+      "reason": "Seed term that survived clustering as a single-keyword head cluster. Parked for the reason already recorded against the GDPR and cross-border head terms: institutional and legal sources hold them and the plan goes at the implementation layer underneath instead."
+    },
+    {
+      "keyword": "gdpr marketing compliance",
+      "reason": "Seed term that survived clustering as a single-keyword head cluster. Parked for the reason already recorded against the GDPR and cross-border head terms: institutional and legal sources hold them and the plan goes at the implementation layer underneath instead."
     }
   ],
   "local": {}

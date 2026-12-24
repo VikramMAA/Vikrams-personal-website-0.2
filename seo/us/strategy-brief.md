@@ -250,6 +250,22 @@ earns it instead.
 - No tier 2 counties, and no new geo of any kind.
 - `config.json`, the market weights and `content-ops/` were not touched.
 
+## Two pre-existing overlaps, left alone
+
+A cross-plan check found five primary keywords appearing in two plans at once.
+Three were introduced by this pass's seed list and have been repointed to the
+specific question in each cluster, which is the better page target anyway:
+`lead generation`, `marketing audit` and `ai search optimisation` now head
+nothing, and the India plan keeps them.
+
+Two are from the August 2026 US plan and are **not** changed here, because
+unpicking them would unmap published posts: `us-n-030 google ads not
+converting` overlaps India's `c-128`, and `us-n-035 how to rank in chatgpt`
+overlaps India's `c-224`. Both are genuine cannibalisation risks and both are
+cheap to fix — repoint the US cluster to a US-specific phrasing — but that is a
+decision about two existing clusters with published history behind them, not a
+research decision, and it is recorded here rather than made quietly.
+
 ## Is the three-month goal realistic for this market?
 
 Partly, and the honest split matters. Ranking as "the best digital marketing
