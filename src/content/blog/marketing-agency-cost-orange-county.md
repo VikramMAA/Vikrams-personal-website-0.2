@@ -1,80 +1,99 @@
 ---
 title: "What should a marketing agency cost in Orange County?"
 seoTitle: "Marketing Agency Cost in Orange County, CA"
-description: "Your agency cannot be disciplined by the Dental Board. You can. That asymmetry is most of what separates a cheap quote from an honest one."
+description: "Orange County practices bid against hospital systems and advertise under Section 651. Why the cheap OC agency quote is usually missing a review step."
 publishedAt: 2026-12-10
+updatedAt: 2026-12-24
 published: true
 tags: ["Pricing", "Agency", "Healthcare"]
 ---
 
-Your agency cannot be disciplined by the Dental Board or the Medical Board. You can.
+Your agency can't be disciplined by the Dental Board or the Medical Board. You can.
 
 Hold that thought while you read the two proposals on your desk, because it explains most of the difference between them.
 
-I am not a lawyer and none of this is legal advice. Your counsel and your compliance officer decide these questions, not a blog post. What follows is about what the rules do to a price, which is a commercial question and a fair one to ask an agency.
+I'm not a lawyer and none of this is legal advice. Your counsel decides these questions, not a blog post. What follows is about what the rules do to a price, which is a commercial question and a fair one to ask an agency.
 
-The national answer to what an agency costs is written up separately, including [what actually moves the number](/blog/how-much-does-a-digital-marketing-agency-cost/), and I am not repeating the ranges. The Orange County answer, for the verticals this county actually contains, is narrower: in a regulated, high-ticket practice the honest price is higher than the advertised one, and the gap is not margin. It is review cycles and engineering time.
+The national answer to what an agency costs is written up separately, including [what actually moves the number](/blog/how-much-does-a-digital-marketing-agency-cost/), and I'm not repeating the ranges. The Orange County answer is narrower. For a dental, cosmetic, medical or wellness practice here, the honest price is higher than the advertised one, and the gap isn't margin. It's review time, and the cheap quote leaves it out.
 
-Which means the cheap quote in a dental, cosmetic, medical device or financial services practice is usually not a better deal. It is a quote from somebody who has not read the rules, and the person holding the license is the one who finds out.
+## Who you're actually bidding against
+
+Look at who employs this county. The Orange County Auditor-Controller's 2025 citizens' report, using the Orange County Business Journal's Book of Lists, ranks the top ten employers. Disney is first at 36,000 and UC Irvine second at 34,085. Then five of the remaining eight are health systems: Providence Southern California (25,155), Kaiser Permanente (10,293), Hoag (8,081), MemorialCare (6,326) and CHOC (5,555).
+
+That's the competitive set for a private practice in Irvine, Tustin or Mission Viejo.
+
+When you bid on a procedure in Google Ads, some of the other names in that auction may have in-house marketing teams and budgets you'll never match. You don't beat them by spending more. You beat them by being specific, on the procedure, the neighborhood and the reason a patient would pick a smaller practice.
+
+Specific is slower to produce, and every specific ad is one more thing to review. Which is where the money goes.
 
 ## Why the cheap quote is cheap
 
-Two things are missing from it, and neither is obvious from the scope list.
+Two things are missing from it, and neither shows up on a scope list.
 
-The first is copy review. California regulates what a healing arts licensee may say in public communications, and the requirements around before-and-after photographs and model images are specific rather than general: disclosure of which procedures were performed, comparability of the two images, a statement that results vary, the ability to substantiate the comparison. I could not get the official statute text to load while writing this, so take that as a description from secondary summaries rather than a quotation, and get the current wording from your counsel. The commercial point does not depend on the detail. Somebody has to read every ad, every landing page and every photo against those rules before it goes live, and that somebody costs money and adds days.
+The first is copy review. California's Business and Professions Code Section 651 governs advertising by healing arts licensees, and the parts that touch everyday marketing are precise:
 
-A generic proposal has no such step. The copy goes from writer to live.
+- A before-and-after image of a real patient has to state, "in a prominent location in easily readable type size", what procedures were performed.
+- The two views have to be comparable, so the result isn't distorted "by favorable poses, lighting, or other features of presentation".
+- They have to carry a statement that the same results may not occur for all patients.
+- A model's photo has to say clearly that it's a model.
+- Any price advertisement "shall be exact". The section names "as low as", "and up" and "lowest prices" as barred, along with "words or phrases of similar import".
 
-The second is the tracking setup. Configuring analytics and ad platforms so they do not receive what they should not is real engineering work, not a checkbox. [What you can and cannot run on a medical website](/blog/hipaa-compliant-marketing/) covers the current state of that properly, including which federal theory was struck down and what replaced it, and [which state privacy laws apply to you](/blog/state-privacy-laws-marketing-compliance/) covers the half that now carries more financial risk than the federal half. Read both. The point here is only that the correct setup takes an engineer several hours and the incorrect setup takes none, and both appear on a proposal as "analytics implementation".
+Read that last line against the price-led ads a generic agency writes for an implant or injectables offer. Whether "starting at" counts as similar import is a question for your counsel, not your copywriter. The point is that somebody has to ask it, on every ad, before it runs.
+
+And the downside sits with you. A violation is a misdemeanor and grounds for license discipline, and a physician who knowingly and intentionally violates the section can be fined up to $10,000 per event.
+
+The second missing piece is tracking. Configuring analytics and ad platforms so they don't receive what they shouldn't is real engineering work. [What you can and can't run on a medical website](/blog/hipaa-compliant-marketing/) covers the federal side, and [which state privacy laws apply to you](/blog/state-privacy-laws-marketing-compliance/) covers California's. The correct setup takes hours. The wrong one takes none. Both appear on a proposal as "analytics implementation".
+
+## A second language means a second review
+
+Little Saigon spans Westminster, Fountain Valley, Garden Grove and Santa Ana. Cal State Fullerton's economists put more than 100,000 Vietnamese American residents in that area, using 2021 Census survey data, and note that about half the county's Vietnamese residents live outside it.
+
+If your practice serves that community, you're probably advertising in Vietnamese, or you should be.
+
+Here's the cost nobody prices. Every Section 651 requirement above applies to the Vietnamese ad exactly as it does to the English one. The procedure disclosure, the results statement, the exact price. So the person reviewing those ads has to read Vietnamese well enough to catch a missing disclosure or a phrase that drifts into "as low as" territory.
+
+Most agencies don't have that person. They have a translator, and a translator isn't a reviewer.
+
+I made the general version of this argument in [the Los Angeles County cost post](/blog/marketing-agency-cost-los-angeles-county/): a second language is a second campaign. In a licensed practice it's also a second review queue, and it costs accordingly.
 
 ## The line items that should be there
 
-Here is the list to check a regulated-vertical proposal against, with the question to ask about each. If a line is missing, it is not that the work is free. It is that nobody has scoped it, and it will either not happen or happen as an emergency.
+Check a proposal against this list. A missing line doesn't mean the work is free. It means nobody scoped it, and it'll either not happen or happen as an emergency.
 
-**Copy and creative review.** Who reviews ad copy against the board's advertising rules, how many rounds are included, and what the turnaround is. Ask specifically whether review is before publication or after.
+**Copy and creative review.** Who reviews against Section 651 and your board's rules, how many rounds, and whether it happens before publication or after.
 
-**Before-and-after asset handling.** Who holds the records that substantiate a comparison, and who confirms the required disclosures are present on every placement. Ask what happens when the same image gets cropped for a different ad format.
+**Before-and-after handling.** Who confirms the procedure disclosure and results statement survive when an image gets cropped for a story ad or a carousel.
 
-**Analytics and tag configuration.** Who configures it, what is deliberately excluded, and who signs off that the configuration matches what was agreed. Ask for the list of third parties that will receive any data at all.
+**Price claims.** Who signs off on any ad that mentions a fee, and against what wording.
 
-**Consent and preference signals.** Ask what the site does with them and who tested it. The answer "the cookie banner handles it" is not an answer.
+**Non-English review.** Which languages, and the name of the person who reads them.
 
-**Form and intake routing.** Where submissions land, who can read them, and whether that mailbox is appropriate for what patients type into a free-text field. People disclose things in form fields nobody asked about.
+**Analytics and tags.** Ask for the list of third parties that will receive any data at all.
 
-**Vendor and processor agreements.** Which of their subcontractors touch your data, and under what terms. Ask whether their agreement with you flows down to those vendors.
+**Form routing.** Where submissions land and who can read them. Patients disclose things in free-text fields nobody asked about.
 
-**Reviews and testimonials.** Who approves what gets published and on what basis. The normal playbook for reviews does not transfer here, which [the dental practice post](/blog/dental-practice-marketing/) goes into for patient acquisition specifically.
+**Reviews and testimonials.** Who approves what gets published. Section 651 covers testimonials "likely to mislead or deceive", which is part of why [the dental practice post](/blog/dental-practice-marketing/) treats reviews differently.
 
-Seven lines. A generic proposal has one or two of them and prices accordingly.
-
-## The check to run this morning
-
-Not a compliance audit. A procurement one, and it takes fifteen minutes.
-
-Open your live website in a browser, open the developer tools, and list every third-party domain the site talks to on a page load. You do not need to interpret it. Just write the list down.
-
-Then open your last agency proposal or contract and find which of those domains it mentions.
-
-The gap is the point. Every tag on that list was installed by a decision somebody made, usually quickly, usually by an agency, usually without a line item attached to reviewing whether it belonged there. That gap is risk you are already carrying and have never been billed for, which sounds like a saving and is the opposite.
-
-If the list is longer than you expected, that is the normal result. Take it to whoever you are about to sign with and ask them what they would remove.
+Seven lines. A generic proposal has one or two and prices accordingly.
 
 ## The counterweight, in your favor
 
-Now the argument for spending the money, because the cost framing alone is misleading.
+Now the argument for spending the money.
 
-This county is affluent and the verticals in it are high ticket with long consideration. A single implant case, a single cosmetic procedure, a single financial advisory relationship in Newport Beach or Irvine is worth a multiple of the monthly difference between the cheap proposal and the careful one.
+This is an affluent county. The Auditor-Controller's same report puts the median home price at $1.4 million as of July 2025, citing local Realtor data. The procedures that get advertised here are high ticket with long consideration.
 
-So the arithmetic is not close. Paying a few thousand dollars a year more for work that has a review step is trivially justified by one additional case, and catastrophically justified by one complaint avoided. The practices that get this wrong are usually not being greedy. They are treating marketing as a cost line rather than as something attached to a license, and choosing on price the way you would for office supplies.
+So the arithmetic isn't close. Paying a few thousand dollars a year more for work with a real review step is justified by one additional case, and by one board complaint avoided many times over.
 
-One honest caveat: a careful agency is not automatically a competent one. Plenty of firms will sell you a compliance-flavored process and still not be able to run a search campaign. The review step is necessary and not sufficient, and [the red flags worth watching for](/blog/marketing-agency-red-flags/) apply here exactly as they do anywhere.
+One honest caveat: careful isn't the same as competent. Plenty of firms sell a compliance-flavored process and still can't run a search campaign. The review step is necessary, not sufficient, and [the red flags worth watching for](/blog/marketing-agency-red-flags/) apply here as anywhere.
 
 ## Before lunch
 
-Do the third-party domain list. Fifteen minutes, and it tells you more about your current arrangement than the last three monthly reports did.
+Open your ad accounts and your website. Pull every live ad and page that shows a price or a before-and-after image, in every language you run.
 
-Then read both proposals once more with one question in mind, which is the only reliable way to read a quote in a regulated vertical.
+Check each one for three things: the procedures named, the "may not occur for all patients" line, and any price wording that isn't exact.
 
-Not what does this cost. What does this not mention.
+If you run Vietnamese ads in Westminster or Garden Grove and nobody on your side reads Vietnamese, that's the first gap to close, whoever you hire.
 
-The cheapest proposal on your desk is usually the one that has quietly moved the most risk onto the person whose name is on the license, and it reads as a discount right up until the moment it does not. My [notes on performance marketing](/expertise/performance-marketing/) cover what good execution looks like once you have chosen. If you want a second opinion on a proposal before you sign it, [get in touch](/contact/) by email, phone or LinkedIn. I am taking a small number of contracts at the moment, so I will tell you plainly whether it is something I could help with.
+Then read both proposals again with one question. Not what does this cost. What does this not mention.
+
+My [notes on performance marketing](/expertise/performance-marketing/) cover what good execution looks like once you have chosen. If you want a second opinion on a proposal before you sign it, [get in touch](/contact/) by email, phone or LinkedIn. I am taking a small number of contracts at the moment, so I will tell you plainly whether it is something I could help with.

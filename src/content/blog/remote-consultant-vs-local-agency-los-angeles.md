@@ -1,92 +1,100 @@
 ---
 title: "Does a Los Angeles business need a Los Angeles agency?"
 seoTitle: "Remote Consultant vs Local Agency in Los Angeles"
-description: "Los Angeles County has 88 incorporated cities, so local tells you nothing about your market. Two things proximity genuinely buys, and the meeting is not one."
+description: "LA County has 88 cities, a million people living outside all of them, and five big home languages. What a local agency really knows, and what it doesn't."
 publishedAt: 2026-09-25
+updatedAt: 2026-12-24
 published: true
 tags: ["Hiring", "Agency", "Los Angeles"]
 ---
 
 The agency is twelve miles away. At four in the afternoon that is fifty minutes.
 
-So the in-person meeting you are paying a premium for is a thing that happens once a quarter, badly, with somebody arriving apologetic about the 405. Everybody knows this. Nobody says it during the pitch.
+So the in-person meeting you're paying a premium for happens once a quarter, badly, with somebody arriving apologetic about the 405. Everybody knows this. Nobody says it during the pitch.
 
-Here is the fact that should settle the argument before it starts. Los Angeles County contains 88 incorporated cities. An agency in Santa Monica and an agency in Pomona are both local, and they are describing two completely different places with different incomes, different languages at home and different commutes.
+Here's the fact that should settle the argument before it starts. Los Angeles County has 88 incorporated cities, and the county's own maps page says about a million more people live in unincorporated areas that belong to none of them. An agency in Santa Monica and an agency in Pomona are both local. They're describing two different places with different incomes, different languages at home and different commutes.
 
-Which means the word local, here, is a claim about a freeway rather than a claim about your market.
+So the word local, here, is a claim about a freeway rather than a claim about your market.
 
-That is not the whole answer though, because there are two things a genuinely local partner does buy you, and neither of them is the meeting.
+That isn't the whole answer, though. There are two things a genuinely local partner can buy you, and neither of them is the meeting.
 
 ## What people actually mean when they say they want local
 
-Be fair to the instinct, because it is not stupid.
+Be fair to the instinct, because it isn't stupid.
 
-An owner asking for a local agency is almost never asking for geography. They are asking for three things: somebody who will answer the phone, somebody who cannot disappear, and somebody they can look in the eye if the thing goes wrong.
+An owner asking for a local agency is almost never asking for geography. They want somebody who answers the phone, somebody who can't disappear, and somebody they can look in the eye if it goes wrong.
 
-Geography feels like a proxy for all three. It is a bad one. A firm eight miles away can ghost you just as easily, and the published view on this is consistent: what predicts a good engagement is communication quality rather than communication format, and relevant category experience rather than a shared area code.
+Geography feels like a proxy for all three. It's a bad one. A firm eight miles away can ghost you just as easily.
 
-The accountability you want comes from a contract, a named person, a weekly rhythm and clear reporting. If you cannot get those, proximity will not save you. If you can get them, distance stops mattering.
+The accountability you want comes from a contract, a named person, a weekly rhythm and clear reporting. If you can't get those, proximity won't save you. If you can, distance stops mattering.
 
-I went through [the model question separately](/blog/agency-vs-freelancer-vs-in-house/), agency against freelancer against in house, and that decision matters considerably more than the map does.
+I went through [the model question separately](/blog/agency-vs-freelancer-vs-in-house/), agency against freelancer against in-house, and that decision matters more than the map does.
 
-## The first real exception, and the version of it people get wrong
+## The first real exception is language, and it's bigger than one language
 
-The Hispanic and Latino market in Los Angeles is the strongest argument for local knowledge, and most people state it incorrectly.
+An earlier version of this post understated the Spanish numbers, so here they are properly.
 
-The lazy version is that you need Spanish creative or you are leaving money on the table. Check the numbers. Around 20% of LA County residents aged five and over speak Spanish at home, and roughly 85% of those speak English very well.
+The Census Bureau's 2024 American Community Survey, as tabulated by the Los Angeles Almanac, counts about 3.49 million county residents aged five and over who speak Spanish at home. That's roughly 38 percent of everyone. About 42 percent of them speak English less than "very well".
 
-So this is not primarily a translation problem. A campaign in English reaches most of these customers perfectly well.
+So both things are true at once. Most Spanish speakers here can be reached in English. And roughly 1.48 million can't be reached comfortably, which is more people than live in most US cities.
 
-What it is, is a cultural register problem, and the geography makes it concrete: of the 88 cities in the county, 35 are 50% or more Hispanic or Latino. Household composition, who makes the purchase decision, which holidays and moments matter, what a trustworthy business looks like, which channels get used. Those differ, and they differ by city.
+The other home languages are smaller, but they cluster, which is what makes them matter for an ad account:
 
-The failure mode I would watch for is creative that was written in English for a general audience and then run through translation, which produces Spanish that is grammatically fine and reads like a form. If you are going to work in Spanish, it has to be written in Spanish by somebody who lives in that register.
+| Language at home | Speakers (age 5+) | Share who speak English less than "very well" |
+|---|---|---|
+| Chinese | 383,000 | about 57% |
+| Tagalog | 224,000 | about 30% |
+| Armenian | 199,000 | about 46% |
+| Korean | 148,000 | about 60% |
 
-Can a remote agency do this? Yes, if it has actually done it, which is a portfolio question rather than an address question. The thing to ask is not are you in LA, it is show me work you wrote in Spanish and tell me who wrote it.
+(The shares are my arithmetic from the same table.)
 
-## The second real exception, which is a data skill
+You already know the big clusters. Armenian in Glendale. Korean in Koreatown. Chinese across the San Gabriel Valley, Monterey Park and Alhambra and Arcadia. A dental practice in Glendale and a dental practice in Downey are writing for different readers before anyone opens Google Ads.
 
-Knowing which of the 88 cities your buyers live in.
+The failure mode is the same in every language: English creative run through translation, which produces copy that's grammatically fine and reads like a form. If you're going to work in a language, it has to be written by somebody who lives in it.
 
-This is where out-of-market agencies genuinely lose money, and it shows up as a radius. Somebody sets a fifteen mile circle around your address because that looks reasonable on a map, and in this county a fifteen mile circle contains four or five distinct markets, two of which cannot afford you and one of which will never cross that stretch of freeway to reach you.
+Can a remote team do that? Yes, if it has actually done it. That's a portfolio question, not an address question. Ask to see work they wrote in that language and who wrote it.
 
-The right setup is usually not a radius at all. It is a specific list of cities or ZIP codes drawn from where your existing customers actually came from, which is a question you can answer today from your own records.
+## The second real exception is knowing where your buyers live
 
-That is the test I would apply to any agency, local or not. Ask how they would decide your geographic targeting. If the answer involves a radius and no reference to your customer list, they have never thought about this county properly, and sitting in Culver City did not help them.
+Of the county's 88 cities, 35 are at least half Hispanic or Latino, according to the Almanac's city table from the same Census data. And the most Hispanic community in that table isn't a city at all. East Los Angeles, at about 95 percent, is unincorporated.
+
+That's the trap.
+
+A targeting list built from the 88 city names quietly skips East Los Angeles, Altadena and every other unincorporated community, roughly a million people in all. A fifteen mile radius around your office does the opposite. It swallows four or five distinct markets, two of which can't afford you and one of which will never cross that stretch of freeway to reach you.
+
+The right setup is usually a list of specific cities, communities or ZIP codes drawn from where your existing customers actually came from. That's a question you can answer from your own records.
+
+So ask any agency, local or not, how they'd decide your geographic targeting. If the answer is a radius with no mention of your customer list, sitting in Culver City didn't help them.
 
 Multi-site businesses have the same problem one level up, which is [why one location outperforms the others](/blog/multi-location-local-seo/) more often than the ad account explains.
 
 ## What travels perfectly well over a video call
 
-Almost everything else, and it is worth saying plainly so the exceptions above do not get inflated.
+Almost everything else.
 
-Search and paid media. Analytics and measurement. Email and lifecycle work. Technical SEO. Content. Conversion work on your site. DTC creative production, which in this city is frequently the reason a company hires locally and is also the thing most easily done by whoever is best at it, wherever they are.
+Search and paid media. Analytics. Email and lifecycle work. Technical SEO. Content. Conversion work on your site. None of it improves because the person can drive to you.
 
-None of that is improved by the person being able to drive to you. Some of it is actively better remote, because a remote firm hired from a national pool rather than from whoever was willing to commute to Century City.
-
-The one genuine physical requirement is shooting. If your plan needs photography or video at your premises, somebody has to be in the room. That is a day of work you can hire locally on its own, and it is a strange reason to choose a year-long strategic partner.
+The one physical requirement is shooting. If your plan needs photography or video at your premises, somebody has to be in the room. You can hire that locally for a day, and it's a strange reason to choose a year-long strategic partner.
 
 ## The questions that actually test an agency
 
-None of these are about location, and all of them are harder to answer than where is your office.
+Who specifically will do the work, and what else are they on this month?
 
-Who specifically will do the work, and what else are they on this month.
+Which languages will you write in, and who writes them?
 
-Show me a company like mine that you took from where I am to where I want to be, and tell me what went wrong in the middle.
+How would you decide my geographic targeting, and what do you need from me to do it?
 
-How would you decide my geographic targeting, and what would you need from me to do it.
+What would make you tell me to stop spending?
 
-What would make you tell me to stop spending.
+How do I leave, and what do I keep?
 
-How do I leave, and what do I keep.
-
-An agency down the street that fumbles those is worse than one in Denver that answers them cleanly, and [the cost conversation](/blog/how-much-does-a-digital-marketing-agency-cost/) is a separate matter that proximity has never made cheaper.
+An agency down the street that fumbles those is worse than one in Denver that answers them cleanly. And the cost conversation, [nationally](/blog/how-much-does-a-digital-marketing-agency-cost/) and [in LA County specifically](/blog/marketing-agency-cost-los-angeles-county/), is a separate matter that proximity has never made cheaper.
 
 ## Where I come out
 
-In a county of 88 cities, local is a weak signal dressed up as a strong one. Buy category experience, buy communication discipline, and buy somebody who asks about your customer list before they set a radius.
+Before you take a single pitch meeting, do this. Export the last twelve months of customer addresses, and next to each one write two things: the city or unincorporated community it sits in, and the language you'd write to that customer in. It takes an afternoon.
 
-Hire local specifically when you need Spanish-language creative written rather than translated, when you need somebody in the room with a camera, or when a person's genuine knowledge of a specific city is doing real work in your plan.
+That sheet is the brief. Any agency, in Pasadena or in Bengaluru, should be able to read it and tell you how they'd target and in what languages. The ones who can't won't get better by being closer.
 
-Otherwise the question is not where they sit. It is whether they will still be answering the phone in month seven.
-
-My [notes on performance marketing](/expertise/performance-marketing/) cover what good execution looks like once you have picked. If you'd like to think through your own shortlist, [drop me a line](/contact/) on email, WhatsApp or LinkedIn and we can have a quick chat. 
+My [notes on performance marketing](/expertise/performance-marketing/) cover what good execution looks like once you have picked. If you'd like to think through your own shortlist, [drop me a line](/contact/) on email, WhatsApp or LinkedIn and we can have a quick chat.

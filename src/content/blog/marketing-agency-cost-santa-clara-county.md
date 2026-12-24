@@ -1,76 +1,85 @@
 ---
 title: "What should a marketing engagement cost in Santa Clara County?"
 seoTitle: "Marketing Agency Cost In Santa Clara County"
-description: "Your skepticism about agencies is mostly correct. It is also why the smallest line in the proposal, the one worth the most, keeps getting cut."
+description: "Santa Clara County founders are right to distrust agency retainers. Why California privacy rules make measurement the line worth paying for in 2026."
 publishedAt: 2026-12-19
+updatedAt: 2026-12-24
 published: true
 tags: ["Pricing", "Measurement", "B2B"]
 ---
 
 You're right about agencies.
 
-Most of what the standard proposal contains, a product-led company with self-serve signup genuinely does not need. The content engine, the social calendar, the campaign management, the quarterly brand refresh. A company whose product does its own selling is not short of any of that, and refusing to buy it is good judgment rather than stubbornness.
+Most of what the standard proposal contains, a product-led company with self-serve signup genuinely doesn't need. The content engine, the social calendar, the campaign management, the quarterly brand refresh. Refusing to buy that is good judgment, and I'm not here to talk anybody in Sunnyvale or San Jose out of it.
 
-So the skepticism in this county is well founded, and I'm not here to talk anybody out of it.
+Here's the problem. That instinct is a blunt instrument, and it takes out the one line in the proposal worth paying for. In almost every Santa Clara proposal I've read, measurement and instrumentation are quoted as a modest side project and campaign execution is the headline number.
 
-Here's the problem. That instinct is a blunt instrument, and when it comes down it takes out the one line in the proposal that was worth paying for. In almost every Santa Clara proposal I've read, measurement and instrumentation are quoted as a modest side project and campaign execution is the headline number.
-
-The ratio is backwards. The small line changes decisions for years. The big line is the most likely thing in the document to be waste, in this market specifically.
+The ratio is backwards. And in California in 2026 it's more backwards than anywhere else, because state privacy rules now decide what your measurement can see.
 
 ## What you genuinely don't need
 
-Being concrete, because a vague concession is worthless.
+If people find your product through searches they already know how to run, sign up without talking to anyone, and get value in the first session, paid acquisition is mostly a tax on demand you already have. The national piece on [what a marketing agency actually costs](/blog/how-much-does-a-digital-marketing-agency-cost/) walks through the fee models, and for a company in that position a lot of what sits above the floor is optional.
 
-If people find your product through a search they already know how to run, sign up without talking to anyone, and get value in the first session, then paid acquisition is a tax on demand you already have and most campaign work is decoration on top of a product that is doing the job. The national piece on [what a marketing agency actually costs](/blog/how-much-does-a-digital-marketing-agency-cost/) walks through the fee models and the arithmetic floor, and for a company in that position a good chunk of what sits above the floor is optional.
+Keep refusing it.
 
-Keep refusing it. That part of your reputation is earned.
+But look at why the retainer is priced the way it is here. The Bureau of Labor Statistics puts the mean hourly wage across all jobs in the San Jose-Sunnyvale-Santa Clara metro at $57.32 in May 2025, against $33.54 nationally. Software developers alone number 87,350, at 7.09 times the national concentration and a mean of $221,710 a year.
 
-## And why the refusal goes too far
+The senior, technical people who can do instrumentation properly get priced against that market. Junior campaign staff don't. So a local proposal tends to be heavy on the cheap-to-staff recurring work and light on the expensive-to-staff work that matters. That's arithmetic, not malice.
 
-Because almost nobody here is actually running pure self-serve any more.
+## Almost nobody here is pure self-serve any more
 
-The people writing seriously about product-led growth this year make the same point: pure self-serve, where no human ever touches a customer, works in a narrow band of price points, and the dominant pattern in high-growth B2B software is now hybrid. Self-serve adoption first, sales layered on once an account looks big enough to be worth a conversation.
+The people writing seriously about product-led growth this year make the same point: pure self-serve, with no human ever touching a customer, works in a narrow band of price points. The dominant pattern in B2B software is hybrid. Self-serve adoption first, sales layered on once an account looks big enough.
 
-Think about what that does to your numbers. The motion you're measuring is no longer one funnel. It's a product database that knows what users did, a CRM that knows what the sales team touched, and an analytics property that knows where traffic came from, and the three of them disagree about which accounts matter and when they started mattering. Deciding whether to [keep the demo gate at all](/blog/book-a-demo-vs-self-serve/) is downstream of being able to see any of this.
+And a lot of this county isn't software-only. The state Employment Development Department's November 2026 release shows computer and electronic product manufacturing in the San Jose metro rising from 76,200 to 81,200 jobs over the year, while the information sector slipped by 1,000. Total nonfarm jobs grew by 26,000 and unemployment sat at 3.6%. If you sell developer tools or components into that hardware economy, your "self-serve" signups are often engineers evaluating something a procurement team buys a year later.
 
-That is not a campaign problem. It's an instrumentation problem, and it's the one you cut along with everything else when you rejected the proposal wholesale.
+Meanwhile the software side has been cutting. San José Spotlight, reporting a Joint Venture Silicon Valley analysis of state WARN filings, counted 7,295 tech job cuts in Santa Clara and San Mateo counties in the first half of 2026, on pace for the worst year since 2023. Budgets are tight, which makes every dollar of acquisition you can't evaluate harder to defend.
 
-**The companies here that are structurally skeptical of agencies are usually the ones flying with the worst instruments.**
+Put those together and your motion is no longer one funnel. It's a product database that knows what users did, a CRM that knows what sales touched, and an analytics property that knows where traffic came from, all disagreeing. Deciding whether to [keep the demo gate at all](/blog/book-a-demo-vs-self-serve/) depends on seeing through that.
+
+**The companies here that are most skeptical of agencies are usually the ones flying with the worst instruments.**
+
+## California just changed what your instruments are allowed to see
+
+This is the part a proposal written for a generic US client misses.
+
+**Opt-out preference signals.** The California Privacy Protection Agency's guidance says a business covered by the CCPA that sells or shares personal information must treat a signal like Global Privacy Control as a valid opt-out. It has to stop selling and sharing data tied to that browser or device, and any profile linked to it, within 15 business days. "Sharing" here means passing data to a third party for cross-context behavioral advertising, which can describe a lot of ad-platform conversion tracking.
+
+So for California visitors, your ad platforms will see less than your product database by design. Plan for the gap instead of treating it as a bug.
+
+**New regulations from January 1, 2026.** The CPPA announced in September 2025 that rules on risk assessments, cybersecurity audits and automated decisionmaking technology were approved. Risk assessment compliance began January 1, 2026, with attestations due April 1, 2028. Rules on automated decisionmaking used for significant decisions apply from January 1, 2027.
+
+**Data broker deletions.** Registered data brokers have had to download consumer deletion lists from the state's DROP platform at least every 45 days since August 1, 2026, with a 30-day processing deadline from January 1, 2027. If your definition of a qualified signup leans on a purchased enrichment feed, expect gaps in it for Californians.
+
+None of this is legal advice, and a privacy lawyer should look at your setup. But a measurement plan that ignores it isn't finished.
 
 ## What a real measurement engagement contains
 
-This is how you tell the thing worth buying from a dashboard build dressed up as strategy. Four components, and a proposal missing any of them is not the thing.
+Five components. A proposal missing any of them is a dashboard build.
 
-**An event and key-event plan, written before a single tag is placed.** On paper, agreed, with each event's definition and why it exists. Everyone does this the other way round: install first, then work out what to report. That order is why most properties collect six months of data nobody can use.
-
-**First-party or server-side collection where the product lives behind a login.** The interesting behavior in a product-led company happens after sign-in, which is exactly where browser-side tracking is least reliable and most blocked. If the proposal's measurement plan stops at the marketing site, it stops before the part you care about.
-
-**A written definition of a qualified signup that the sales side has actually agreed to.** Not marketing's definition. A definition someone in sales has signed off, in a document, so that the number means the same thing in both weekly meetings. This is the single most skipped item on this list and the cheapest one.
-
-**A reconciliation between the product database and the analytics platform.** A stated process for what happens when they disagree, which they will, because [GA4 and the ad platforms already disagree with each other](/blog/ga4-vs-google-ads-conversions/) for structural reasons before your product database joins the argument.
+1. **An event and key-event plan, written before a single tag is placed.** Each event's definition, and why it exists. Most teams install first and decide what to report later, which is why six months of data ends up unusable.
+2. **Consent state as a property on every event.** Record whether an opt-out signal was present, so the gap between systems can be explained rather than argued about.
+3. **First-party or server-side collection where the product lives behind a login.** The interesting behavior happens after sign-in, where browser-side tracking is least reliable.
+4. **A written definition of a qualified signup that sales has signed off.** The most skipped item and the cheapest.
+5. **A reconciliation process between the product database and the analytics platform.** [GA4 and the ad platforms already disagree with each other](/blog/ga4-vs-google-ads-conversions/) before your product data joins the argument.
 
 ## The question that sorts them
 
 Ask this, exactly: *what will you do when your numbers disagree with our product database?*
 
-A dashboard builder has no answer. They'll say something about making sure the tracking is correct, which is a promise that the disagreement won't happen, which means they haven't done this before.
+A dashboard builder will promise the disagreement won't happen. Wrong answer.
 
-The real answer is unglamorous and specific. It names which system is authoritative for which question, it says the product database wins on what happened and the analytics wins on where it came from, and it includes a periodic check with a tolerance, so a 4% gap is normal and a 30% gap is an incident. If somebody gives you that answer, they've been through it.
+The real answer names which system is authoritative for which question (the product database wins on what happened, analytics wins on where it came from) and sets a tolerance, so a small gap is normal and a large one is an incident. A good answer from someone working in California will also mention opt-out signals without being prompted.
 
-Second question, if you want one: ask who writes the event definitions. If the answer is an analyst rather than an account manager, that's the engagement.
+## Where the money should sit
 
-## What the money should actually look like
+I won't publish a rate. The shape matters more.
 
-I'm not going to publish a rate, because the useful thing here is the shape rather than a number, and anyone quoting you a market rate for this county is quoting their own price list.
+In a first engagement with a product-led company, a meaningful share should sit in measurement and technical work, and in the engagements that have gone well for me it's been closer to half than the tenth it usually gets quoted at. Front-loaded, finite, with a deliverable that exists afterwards. Campaign work, if any, comes after the instruments.
 
-The shape: in a first engagement with a product-led company, a meaningful share of the money should sit in measurement and technical work, and in the ones that have gone well for me it's been closer to half than to the tenth it usually gets quoted at. Front-loaded, finite, with a deliverable that exists afterwards. Campaign execution, if you buy any, comes after the instruments work, because buying traffic you cannot evaluate is how a skeptical operator ends up proving themselves right about agencies for the wrong reason.
+Nobody will push this on you, for a plain reason. Measurement work ends. Campaign management recurs forever. Which means you have to ask for it.
 
-And here's why nobody will push this on you, which is the honest part of the argument. Measurement work doesn't recur. You do it, it's done, it keeps paying out for years, and the invoice stops. Campaign management recurs forever. An agency that leads with instrumentation is leading with the lowest-margin, shortest thing it sells, so it leads with something else, and that is a rational business decision rather than a conspiracy.
+One caveat: if the product isn't working yet, precise measurement just tells you the exact size of the problem. And reporting discipline is a separate habit, which is [why the monthly report usually says nothing](/blog/monthly-marketing-report/).
 
-Which means you have to ask for it. It will not be the thing in the big font.
-
-One honest caveat: if your product genuinely isn't working yet, none of this helps. Measuring a leaky funnel precisely tells you the exact dimensions of your problem and does not fix it. And once the instruments are in, the reporting discipline is a separate habit, which is [why the monthly report usually says nothing](/blog/monthly-marketing-report/).
-
-The cheapest line in a Santa Clara proposal is usually the one worth the most. Go and look at the last proposal you turned down, find the measurement line, and check what fraction of the total it was. If it was under a tenth, you were right to refuse the document and wrong about which part to keep.
+Here's something to do this week. Turn on Global Privacy Control in your own browser, sign up for your product as a new user, and watch which tags still fire and whether your analytics records that the signal was there. If you can't tell, that's your first measurement line item.
 
 If you'd like to talk through how your own measurement or [content problem](/expertise/content-marketing/) could be solved, [get in touch](/contact/) by email, WhatsApp, phone or LinkedIn. I'm taking on a small number of contracts right now, so I'll tell you plainly whether it's something I could help with.

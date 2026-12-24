@@ -1,80 +1,91 @@
 ---
 title: "Does a Manhattan business need a New York marketing agency?"
 seoTitle: "Manhattan Agency Or Remote Consultant: Which To Hire"
-description: "In Manhattan the real alternative to a local agency is not a remote consultant. It is your own team, and that changes what you should be buying."
+description: "In Manhattan your real alternative to a local agency is your own team. What New York rents, freelance law and 2026 jobs data mean for who you hire."
 publishedAt: 2026-12-17
+updatedAt: 2026-12-24
 published: true
 tags: ["Hiring", "Agency", "New York"]
 ---
 
 You've framed this as local agency or remote consultant.
 
-In Manhattan that's the wrong pair. The best-qualified marketing person for the job is probably already on your payroll, sitting about three desks away, and booked solid until March. That's the real competition for the budget, and neither an agency nor a consultant is going to raise it with you.
+In Manhattan that's the wrong pair. The best-qualified marketing person for the job is probably already on your payroll, three desks away, and booked solid until March. That's the real competition for the budget, and neither an agency nor a consultant is going to raise it with you.
 
-Which means the question is not where to buy from. It's what is actually missing, and whether what's missing is a department or a specific capability for a specific number of weeks.
+So the useful question is what's actually missing. A whole department, or one specific capability for a specific number of weeks?
 
-If you have a working team, it's almost always the second one. And an address has nothing to do with buying it.
+If you have a working team, it's almost always the second. And an address has nothing to do with buying it.
 
 I've made [the general case about remote versus local](/blog/remote-consultant-vs-local-agency-los-angeles/) elsewhere, including what genuinely does need somebody in the room. This is the version for a market where the talent is already indoors.
 
-## The city is full of the thing you are about to buy
+## The city is full of the thing you're about to buy
 
-The Bureau of Labor Statistics puts 54,730 marketing managers in the New York-Newark-Jersey City metro area as of May 2025, employed at 2.27 times the national rate. Advertising and promotions managers are denser still at 2.77 times. Mean pay for a marketing manager there comes out at $207,770 a year.
+The Bureau of Labor Statistics puts 54,730 marketing managers in the New York-Newark-Jersey City metro area as of May 2025, employed at 2.27 times the national rate. Advertising and promotions managers are denser still, at 2.77 times. Mean pay for a marketing manager there is $207,770 a year.
 
-A note on that geography, because precision matters when you're the one living in it: that's the 22-county metro, not New York County. Nobody publishes a clean Manhattan-only count. The shape of the finding holds anyway, and it's the only part you need.
+That's the 22-county metro, not New York County. Nobody publishes a clean Manhattan-only count, but the shape holds.
 
-Here's the consequence. Generalist marketing capability is the least scarce commodity in this city. You are surrounded by it, you probably employ some of it, and your competitors are bidding for the same people at the same prices.
+Look at where the jobs are moving, too. NYCEDC's October 2026 economic snapshot has the city's information sector (publishing, media, broadcasting, software) down 3.2% over the year and 13,700 jobs below its pre-pandemic level. Professional, scientific and technical services sit at 460,900 and growing. Finance and insurance holds at 384,100.
 
-So when an agency's pitch is essentially "we are a marketing team", they are selling you the one thing this market has a surplus of.
+Translate that. Generalist marketing capability is the least scarce thing in this city, and a shrinking media sector, if anything, puts more experienced people on the market. Your competitors are bidding for the same people at the same prices.
+
+So when an agency's pitch is essentially "we are a marketing team", it's selling the one thing this market has a surplus of.
+
+## What a Manhattan address is really billing you for
+
+Agencies price off their own costs, and in Manhattan two of those are unusual.
+
+**The office.** The city's Department of Finance charges commercial rent tax on space south of the center line of 96th Street where annual rent is $250,000 or more, at an effective rate of 3.9% of base rent. Midtown, Flatiron and the Financial District all sit inside that line. The tax sits on top of the rent itself, and it's in the hourly rate whether or not anyone from that office ever visits you.
+
+**The empty desks.** NYCEDC puts Manhattan office availability at 13.9% in Q3 2026, against a pre-COVID average of 10.3%, and citywide office visits in September at 79.3% of 2019 levels. That's the best September since 2019, and still about a fifth below 2019 foot traffic.
+
+Read those two together. In my experience most weekly contact with any agency happens on a video call, local or not, so a good part of what the Manhattan premium buys is proximity you rarely use.
+
+None of this is a knock on any particular agency. Rent is a real cost and someone has to pay it.
 
 ## Which makes full service the wrong product
 
-An agency's default product is a department. Strategy, content, paid, analytics, reporting, a weekly call. It's a coherent offer and it's genuinely right for a company that has nobody.
+An agency's default product is a department. Strategy, content, paid, analytics, reporting, a weekly call. It's a coherent offer and genuinely right for a company that has nobody.
 
-You have somebody. Often you have eight somebodies.
+You have somebody. Often eight somebodies.
 
-What a working team lacks is never the whole function. It's one capability it cannot staff this quarter, usually because the person who could do it is doing something else, or because the thing is specialised enough that nobody is going to be good at it part-time. That's the purchase. Everything bolted around it is inventory you're storing at Manhattan rates.
+What a working team lacks is one capability it can't staff this quarter, usually because the person who could do it is busy, or because the thing is specialized enough that nobody's good at it part-time. That's the purchase. Everything bolted around it is inventory you're storing at Manhattan rates.
 
-**The failure here isn't paying too much per hour. It's buying nine things to get the one you needed.**
+**Overbuying is the expensive mistake here: nine things bought to get the one you needed.**
 
-## Why the overbuying is invisible
+And it's invisible, because a retainer that would make a Charlotte CFO ask three questions reads as unremarkable in New York. If a full-time marketing manager in this metro averages $207,770, work out what fraction of a person you're renting, then ask whether you're getting that fraction of one person's output or a slice of six people's attention.
 
-Because every number in this market looks like that.
+## Scope a gap, in a contract New York already expects
 
-Price anchoring in New York is the highest in the country, which does something subtle to a proposal. A retainer that would make a Charlotte CFO ask three questions reads as unremarkable here, so scope inflation never trips the alarm it would anywhere else. The number looks normal, so nobody audits the line items underneath it.
+Three things, in writing, before anything is signed. This takes an afternoon.
 
-The useful yardstick is the one above. If a full-time marketing manager in this metro averages $207,770, then you can work out roughly what fraction of a person you're renting, and ask whether you're getting that fraction of a person's output or a slice of six people's attention. The second is how most retainers are actually staffed.
+**One: the thing your team can't do this quarter, as one sentence.** "We can't instrument the new checkout so revenue is attributable by channel" is a gap. "Analytics support" is a department.
 
-## Scope a gap, not a relationship
+**Two: the deliverable that proves it's done.** A working tracking implementation with a documented event list. A migration with redirects mapped. Twelve landing pages live.
 
-Three things, in writing, before anything is signed. This is the whole method and it takes an afternoon.
+**Three: an end date.** Not a notice period. A date after which the engagement is finished unless somebody actively renews it. Agencies negotiate this one hardest, because the renewal is the business model. A retainer that rolls over silently turns into a subscription to work you may have stopped using.
 
-**One: the thing your team cannot do this quarter, written as one sentence.** Not a category. "We cannot instrument the new checkout flow so that revenue is attributable by channel" is a gap. "Analytics support" is a department. If you can't get it into one sentence, you don't know what you're buying, and the proposal you receive will reflect that back at you as scope.
+If you're hiring an individual rather than a firm, New York law already pushes you toward this shape. The state's Freelance Isn't Free Act, in force since August 28, 2024, requires a written contract for freelance work worth $800 or more (counting multiple projects over 120 days). It has to itemize the services, their value, and the rate and method of payment. Payment is due within 30 days unless you agree otherwise, the hiring party keeps the record for six years, and the attorney general enforces it.
 
-**Two: the deliverable that proves it's done.** A working tracking implementation with a documented event list. A migration completed with redirects mapped. Twelve landing pages live. Something that exists in the world afterwards, that your own team can inspect and maintain.
+So the one-sentence gap, the deliverable and the end date double as most of a contract you'd be required to write anyway.
 
-**Three: an end date.** Not a notice period. An end date, after which the engagement is finished unless somebody actively decides otherwise.
-
-That third one is where the money is, and it's the one agencies will negotiate hardest, because the renewal is the business model. A retainer that rolls over silently is not a service, it's a subscription to a service you may have stopped using. Make the default off.
-
-What to refuse: a strategy phase that produces no artifact your team can act on without the agency present, and a discovery period long enough that you've paid two months before anything ships. [What a competent first 90 days actually looks like](/blog/first-90-days-with-a-marketing-consultant/) is a reasonable benchmark to hold any of them against.
+What to refuse: a strategy phase that produces nothing your team can act on without the agency in the room, and a discovery period long enough that two months are paid before anything ships. [What a competent first 90 days looks like](/blog/first-90-days-with-a-marketing-consultant/) is a reasonable yardstick.
 
 ## The caveat, and it's a real one
 
 Some gaps are permanent.
 
-If you've bought the same gap for three consecutive quarters, that is not a gap. It's a role you haven't posted. Keep contracting it and you'll pay a premium indefinitely for something that should be a salary, and you'll never build the institutional memory, because it walks out at the end of every engagement.
+If you've bought the same gap for three straight quarters, you have a role you haven't posted. Keep contracting it and you'll pay a premium indefinitely, and the institutional memory walks out at the end of every engagement.
 
-The honest test: would this work still need doing in eighteen months? If yes, hire. If it's a project with a shape and an end, contract it. [The agency, freelancer or in-house question](/blog/agency-vs-freelancer-vs-in-house/) goes through the five factors that settle it properly.
+The test: will this work still need doing in eighteen months? If yes, hire. If it's a project with a shape and an end, contract it. [The agency, freelancer or in-house question](/blog/agency-vs-freelancer-vs-in-house/) goes through the factors properly.
 
 ## Where a New York address does earn something
 
-Being fair about this, because it isn't nothing.
+Being fair, because it isn't nothing.
 
-Production that physically happens here. A shoot, an event, a studio day. Industries where somebody has to sit in a room with legal and compliance and go through claims line by line. Relationships with New York media and the kind of access that genuinely does not transfer over a video call. A local firm with real standing in your sector has something a remote consultant does not, and pretending otherwise would be dishonest.
+Production that physically happens here: a shoot, an event, a studio day. Financial services firms where somebody has to sit with legal and compliance and go through claims line by line. Relationships with New York media that don't transfer over a video call. A local firm with real standing in your sector has something a remote consultant doesn't.
 
-None of that is the gap most teams in this city actually have. The common gap is technical, measurement-shaped, or a volume problem, and all three travel perfectly well.
+None of that is the gap most teams here actually have. The common gap is technical, measurement-shaped, or volume, and all three travel well.
 
-In a market this deep in marketing talent, buying generalists is the expensive mistake, and whether they sit on Madison Avenue or in another time zone makes no difference to it. Write the one sentence. If your team can already do the thing in it, you have a capacity problem and should be hiring or reprioritising, not procuring.
+This week, write the one sentence. Then draft it as the services line of a contract that would satisfy the Freelance Isn't Free Act, with a deliverable, a value and an end date. If your team can already do what's in that sentence, you've got a capacity problem and should be hiring or reprioritizing, not procuring.
 
 If you'd like to talk through how your own [marketing problem](/expertise/) could be solved, [get in touch](/contact/) by email, WhatsApp, phone or LinkedIn. I'm taking on a small number of contracts right now, so I'll tell you plainly whether it's something I could help with.

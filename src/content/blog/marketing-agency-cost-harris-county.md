@@ -1,80 +1,81 @@
 ---
 title: "How much does a digital marketing agency cost in Harris County?"
 seoTitle: "Marketing Agency Cost in Harris County, Texas"
-description: "Texas roofing claims fell 43.5% this year. If your demand is a lottery, a flat retainer is the wrong instrument, and the fix is three contract terms."
+description: "Beryl knocked out 2.26 million CenterPoint customers. 2026 brought one Atlantic hurricane, in Florida. How Harris County firms should buy agency time."
 publishedAt: 2026-12-08
+updatedAt: 2026-12-24
 published: true
 tags: ["Pricing", "Agency", "Houston"]
 ---
 
-Texas roofing claim volume fell 43.5% year over year through August, according to Verisk data reported in the roofing trade press. Nationally the drop was 11.9%.
+In July 2024, Hurricane Beryl came ashore near Matagorda and CenterPoint ended up with about 2.26 million outages, according to the Texas Tribune's running coverage. Eight days later, 88,000 CenterPoint customers still had no power.
 
-The 2026 Atlantic season was extremely inactive. One hurricane.
+In 2026 the Atlantic produced one hurricane all season. Isaias. It made landfall in Florida.
 
-So if you run a restoration or roofing business in Harris County and you geared up in May, you spent the year paying for a surge that did not arrive. And if you geared down, you spent it hoping. Neither of those is a marketing problem and both of them show up on your marketing invoice.
+So if you run a roofing, restoration, tree or generator business in Harris County, two of the last three seasons gave you one of the loudest weeks in recent memory and a year NOAA summed up as "only 10 named storms and one hurricane." Your marketing invoice probably looked the same in both.
 
-The national answer to what an agency costs is already written up, including [what actually moves the number](/blog/how-much-does-a-digital-marketing-agency-cost/), and I am not going to repeat the ranges here. The Harris County answer is about a different variable. In this county, for a large share of businesses, demand is not a curve you can plan against. It is a lottery with a season attached, and almost every retainer on the market is priced as though demand were flat.
+The national answer to what an agency costs is already written up, including [what actually moves the number](/blog/how-much-does-a-digital-marketing-agency-cost/), and I'm not going to repeat the ranges here. The Harris County answer turns on a different variable. For a big share of businesses here, demand isn't a curve you can plan against. It's a lottery with a season attached, and almost every retainer on the market is priced as though demand were flat.
 
-What you actually need to buy is not more service. It is the right to go fast in a week you cannot predict, at a price agreed when nobody was panicking.
+**What you actually need to buy is the right to go fast in a week you can't predict, at a price agreed while nobody was panicking.**
 
 ## A flat retainer is the wrong instrument for a lottery
 
-Think about what a twelve-month flat retainer does to a business like this.
+In a quiet year, which 2026 was, you pay the same in October as you would have in a week when every phone line in Katy was busy. You get a year of competent, unremarkable reports and the nagging sense you overpaid. You did.
 
-In a quiet year, which 2026 was, you pay the same amount in October as you would have in a week when every phone line in Katy was busy. The agency delivers the same reports. You get a year of competent, unremarkable work and the nagging sense that you overpaid, because you did.
+In a loud year, the opposite. Something lands, your category's search volume goes vertical for about ten days, and the contract has no mechanism for spending four times your usual budget by Tuesday. Your account manager is helpful and has to ask someone. By the time approval clears, the people who needed a roof have called somebody else.
 
-In a loud year, the opposite. Something lands, your category's search volume goes vertical for about ten days, and the contract you signed has no mechanism for spending four times your usual budget by Tuesday. Your account manager is helpful and has to ask someone. By the time the approval chain clears, the people who needed a roof have called somebody else.
+Owners experience that as the agency being slow when it mattered, and they fire them for it. Usually unfairly. The contract shape caused it.
 
-Owners experience that second version as the agency being slow when it mattered, and they fire them for it. Usually unfairly. The contract shape caused it. Nobody wrote down what was supposed to happen in that week, so what happened was a conversation.
+## Harris County runs two lotteries, and one of them has a calendar
 
-And the industrial side of this county has the same problem with the sign flipped. If you supply the petrochemical plants around Pasadena and Baytown, your spikes are turnarounds and planned outages, which are schedulable. Same contract need, different trigger: a calendar you already have rather than a storm you cannot see.
+The storm lottery is the obvious one. The industrial one is quieter and just as real.
+
+The county's economic development office counts 5,180 manufacturing facilities and describes the petrochemical complex here as the largest in the US. If you supply plants around Pasadena, Deer Park, La Porte or Baytown, your spikes are turnarounds and planned outages. Same contract need, different trigger: a calendar you already have rather than a storm you can't see.
+
+And 2026 adds a wrinkle for that side of the county. The Greater Houston Partnership's December outlook forecasts metro Houston adding 30,900 jobs in 2026, well under the recent average of about 50,000, with oil and gas extraction expected to lose 3,200 jobs. The same report has WTI sliding from about $75 a barrel in January 2025 to about $64 by September.
+
+So if your customers are operators, the budget you planned in a $75 January isn't the budget that gets approved next year. A retainer that can't shrink is as bad as one that can't grow.
+
+Then there's the part of the county where a flat retainer is fine. The Texas Medical Center alone has more than 120,000 employees across 60-plus institutions, and the Partnership expects health care to add 14,000 jobs in 2026. If you sell into that economy, demand is steady and a steady contract fits it. Not everyone in Harris County needs a surge clause. Know which county you're in.
 
 ## Three terms, written before the season
 
 This is the part to take into a proposal conversation. It costs nothing and almost nobody asks for it.
 
-**One. Size the baseline to your quiet months, not your average.** The average is a fiction created by the spike. If your floor months need maintenance, local listings and a site that works, buy that and nothing more. Paying surge-ready prices for eleven quiet months to be ready for one is how this gets expensive, and it is the default.
+**One. Size the baseline to your quiet months, not your average.** The average is a fiction created by the spike. If your floor months need maintenance, local listings and a site that works, buy that and nothing more.
 
-**Two. Write the surge arrangement before you need it.** Four things in it, specifically. What triggers it, in words that do not require interpretation at 6am. What the response time is, in hours rather than "promptly". What the pre-approved budget ceiling is, so nobody has to seek permission to spend money you already decided to spend. And what the rate is during a surge, agreed now, because a rate negotiated in the middle of a storm week is a rate negotiated by the party who is not panicking.
+**Two. Write the surge arrangement before you need it.** What triggers it, in words that don't need interpreting at 6am. The response time, in hours. The pre-approved budget ceiling. And the surge rate, agreed now, because a rate negotiated in a storm week is negotiated by the party who isn't panicking.
 
-**Three. Name the two humans and their phone numbers.** Who on your side can authorise a budget increase on a Saturday morning, and who on theirs can execute it without a meeting. Not roles. Names, and mobile numbers, on the agreement.
+In this county, add a fifth item to that list: **the Spanish version, already built.** The Census Bureau's QuickFacts puts Harris County at 45.0% Hispanic or Latino, and 45.0% of residents five and older speak a language other than English at home. Surge ads and a landing page in Spanish should exist in the quiet months, approved and parked. Nobody writes good copy in a second language at 6am on the Tuesday after a storm.
 
-That third one is the whole thing, and it is the one that gets left as "we'll sort it out". A named person with authority is the difference between a campaign live by lunchtime and a campaign live on Thursday.
+**Three. Name the two humans and their phone numbers.** Who on your side can authorize a budget increase on a Saturday morning, and who on theirs can execute it without a meeting. Names and mobile numbers, on the agreement.
+
+## Check the text message plan before you write it into the contract
+
+The storm-week instinct is to text everyone who ever asked for a quote. Since September 1, 2025, that instinct has a legal edge. Senate Bill 140 extended the Texas telephone solicitation law to marketing texts, and as the law firm Morgan Lewis summarizes it, a business texting Texans to sell has to register with the Texas Secretary of State unless an exemption applies. Registration means a $10,000 security deposit and a $200 filing fee per business location.
+
+There are exemptions, including ones for messages to current or former customers and for businesses that mostly sell from a physical store. Morgan Lewis also notes they aren't all straightforward. And consumers can now sue directly, for up to $1,500 per violation.
+
+I'm not a lawyer, and this is a question for yours. But if your surge plan says "SMS blast to past leads", find out now whether that plan needs a registration behind it. Finding out during the storm is too late.
 
 ## The question that tests the proposal
 
-Do not ask whether they can scale. Everybody says yes.
+Don't ask whether they can scale. Everybody says yes.
 
-Ask what they actually did for a comparable client during the last bad week. Who was awake, what got changed, how fast the budget moved, and what they would do differently. An agency that has genuinely been through it will tell you a specific and slightly messy story. One that has not will describe a process.
+Ask what they actually did for a comparable client during the last bad week. For a Houston agency, that's Beryl. Who was awake, what changed, how fast the budget moved, what they'd do differently. An agency that's been through it tells a specific and slightly messy story. One that hasn't describes a process.
 
-Then ask the honest version of the same question about this year: what did they do for their seasonal clients in a season when nothing happened. The answer tells you whether they will quietly bill you for readiness you never used.
+Then ask the honest version for this year: what did they do for seasonal clients in a season when nothing happened? The answer tells you whether they'll quietly bill you for readiness you never used.
 
-## What this is not
+If you're earlier than contract terms, read [where a home services business should start](/blog/home-services-marketing-order/) first. And a surge you handled well still fails if the phone work is weak. Readiness gets you the call. [Whether the call becomes a job](/blog/home-services-booking-rate/) is a separate and usually bigger problem.
 
-Two things to keep separate, because conflating them is common and expensive.
+Worth saying plainly: the spike everybody plans for is somebody's roof coming off. The reason to be ready is that people who've just lost one deserve to reach a company that answers.
 
-This is not about which channels to run. If you are earlier than that, the order to do things in is already covered in [where a home services business should start](/blog/home-services-marketing-order/), and it matters more than any contract clause.
+## Fix it in December, while nothing is happening
 
-And a surge you handled well still fails if the phone work is weak. Readiness gets you the call. [Whether the call becomes a job](/blog/home-services-booking-rate/) is a separate and usually bigger problem, and no agency contract fixes it.
+One structural thing keeps this county's baseline growing regardless of the weather. The Partnership counts more than a million residents added to metro Houston over the past decade, a 20.1% increase. So your underlying market grows while your event-driven demand swings. Those want two kinds of spend: patient work on the baseline, and optionality on the swings. A proposal that treats both as one monthly number isn't reading your business.
 
-Worth saying plainly, since we are talking about demand in dollars: the spike everybody plans for is somebody's roof coming off. The reason to be ready is that people who have just lost one deserve to reach a company that answers.
+This week, pull your current agreement and look for four things: the response time in hours, the pre-approved ceiling, a named person with authority, and the Spanish creative. If any one is missing, you don't have a surge arrangement. You have an intention.
 
-## The structural footnote on Texas
+The terms are easy to agree in a quiet month and impossible to agree in a loud one.
 
-One thing that genuinely differs here and does affect your pricing conversation.
-
-No state income tax keeps pulling businesses and people into this metro, steadily, every year regardless of the weather. So your underlying market grows while your event-driven demand swings wildly. Those are two separate trends and they want two different kinds of spend: patient work on the growing baseline, and optionality on the swings.
-
-An agency that treats both as one monthly number is not reading your business. If a proposal does not distinguish them, that is a reasonable thing to raise, and the answer will tell you a lot.
-
-## Before lunch
-
-Take your current agreement and look for three things: the response time in hours, the pre-approved ceiling, and a named person with authority.
-
-If any of the three is missing, you do not have a surge arrangement. You have an intention, and intentions do not get approved on a Saturday.
-
-Fix it now, in December, while nothing is happening. The whole point is that the terms are easy to agree in a quiet month and impossible to agree in a loud one.
-
-In a seasonal trade the contract is a readiness purchase rather than a service purchase. The cheapest retainer on your desk is not the one with the lowest number. It is the one that can be scaled in the week it has to be, and this year, when the week never came, that distinction cost people real money in the other direction.
-
-My [notes on how I work with companies](/expertise/) cover the wider version of this. If you are holding a proposal and cannot tell whether it covers the week you actually care about, [get in touch](/contact/) by email, phone or LinkedIn. I am taking a small number of contracts at the moment, so I will tell you plainly whether it is something I could help with.
+My [notes on how I work with companies](/expertise/) cover the wider version of this. If you're holding a proposal and can't tell whether it covers the week you actually care about, [get in touch](/contact/) by email, phone or LinkedIn. I'm taking a small number of contracts at the moment, so I'll tell you plainly whether it's something I could help with.
