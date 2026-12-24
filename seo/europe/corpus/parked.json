@@ -1,0 +1,14 @@
+[
+  {"keyword": "business growth consultant <european city>",
+   "reason": "Geo head terms for the positioning. SERP checked December 2026: directories plus publicly funded advisory bodies — the Growth Hub Network, Business Gateway, Business Wales, Enterprise Ireland. In Europe the growth-advisory slot is partly occupied by free state-funded advice, which is a harder commercial position than a directory. Deliberately not harvested."},
+  {"keyword": "digital marketing agency <european city>",
+   "reason": "Same call as the US metro head terms and the Estonian turundusagentuur terms. Directories and funded local agencies with a local address. A remote consultant with no EU entity does not displace them."},
+  {"keyword": "German, French, Italian and Spanish language service terms",
+   "reason": "Require native-language execution. VOICE.md already forbids writing in a language Vikram does not write in, and faking it is worse than skipping it. The German startup layer is reachable in English and is marked with seven boundary clusters, nothing more."},
+  {"keyword": "marketing terms targeting Poland and non-Baltic CEE",
+   "reason": "Supplier markets rather than buyer markets. Warsaw alone holds roughly 666 VC-backed B2B SaaS companies competing for the same work at the same price point. Marketing into them is marketing to competitors."},
+  {"keyword": "the remaining twenty-odd European countries",
+   "reason": "Thirty thin country pages is the country-level form of the doorway-page problem the whole plan is built to avoid. Four markets plus Estonia is the limit of what one person can say something true about."},
+  {"keyword": "gdpr compliance head terms (what is gdpr, gdpr checklist, gdpr fines)",
+   "reason": "SERP checked: EDPS, gdpr.eu, Taylor Wessing, Vanta and Gartner. A marketing site does not outrank institutional and legal sources on the statute. The plan goes at the implementation layer underneath them instead, where nothing ranks."}
+]

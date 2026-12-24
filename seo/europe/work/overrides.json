@@ -1,0 +1,984 @@
+{
+  "c-001": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 5,
+    "reason": "Held deliberately thin. These are boundary markers, not a build order, and fit is capped because the work needs a native speaker."
+  },
+  "c-002": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-003": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level read: thin, scattered across forum threads and single-country posts. The best winnability in the plan, same pattern as the US diagnostic themes."
+  },
+  "c-004": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-005": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-006": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-007": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: law firms and compliance vendors hold the statute, but the non-EEA marketing-processor specifics are unoccupied. The single strongest Europe angle."
+  },
+  "c-008": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-009": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-010": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-011": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-012": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-013": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-014": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-015": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-016": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-017": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-018": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-019": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-020": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-021": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "The inversion of the problem above. If free public advisory occupies the growth-consultant slot, the winnable page is the honest comparison of what those schemes do and do not cover, written by someone who is not competing for their funding.",
+    "effort": 4
+  },
+  "c-022": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-023": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories plus publicly funded advisory. Scored lowest in the plan on purpose; see the brief."
+  },
+  "c-024": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-025": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-026": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-027": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-028": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-029": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: law firms and compliance vendors hold the statute, but the non-EEA marketing-processor specifics are unoccupied. The single strongest Europe angle."
+  },
+  "c-030": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-031": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: law firms and compliance vendors hold the statute, but the non-EEA marketing-processor specifics are unoccupied. The single strongest Europe angle."
+  },
+  "c-032": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: outsourcing vendors and nearshore agencies. The honest answer to the price-gap question is unoccupied and is the highest-conviction page in this plan."
+  },
+  "c-033": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-034": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-035": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-036": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level read: thin, scattered across forum threads and single-country posts. The best winnability in the plan, same pattern as the US diagnostic themes."
+  },
+  "c-037": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-038": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-039": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-040": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-041": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-042": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-043": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-044": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-045": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-046": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 5,
+    "reason": "Held deliberately thin. These are boundary markers, not a build order, and fit is capped because the work needs a native speaker."
+  },
+  "c-047": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: analytics vendors assuming volume. The low-volume, many-markets problem is unwritten."
+  },
+  "c-048": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-049": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-051": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-052": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-053": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: analytics vendors assuming volume. The low-volume, many-markets problem is unwritten."
+  },
+  "c-054": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-055": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-056": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level read: thin, scattered across forum threads and single-country posts. The best winnability in the plan, same pattern as the US diagnostic themes."
+  },
+  "c-057": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-058": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-059": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-060": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-061": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-062": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-063": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-064": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-065": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-066": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 5,
+    "reason": "Held deliberately thin. These are boundary markers, not a build order, and fit is capped because the work needs a native speaker."
+  },
+  "c-067": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-068": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-069": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-070": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level read: thin, scattered across forum threads and single-country posts. The best winnability in the plan, same pattern as the US diagnostic themes."
+  },
+  "c-071": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-072": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-073": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-074": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-075": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-076": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: law firms and compliance vendors hold the statute, but the non-EEA marketing-processor specifics are unoccupied. The single strongest Europe angle."
+  },
+  "c-077": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-078": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-079": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-080": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-081": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-082": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-083": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-084": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-085": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: law firms and compliance vendors hold the statute, but the non-EEA marketing-processor specifics are unoccupied. The single strongest Europe angle."
+  },
+  "c-087": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-088": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-089": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-090": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-091": {
+    "value": 9,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "The question that decides whether Vikram gets the engagement at all, asked by the buyer's legal or ops function rather than by the buyer. He is the non-EEA processor the rules are written about, so he can answer it from the inside with the clause list attached. Highest value cluster in the Europe plan.",
+    "effort": 5
+  },
+  "c-092": {
+    "value": 6,
+    "fit": 7,
+    "winnability": 3,
+    "reason": "SERP checked December 2026: directories plus publicly funded advisory bodies. In Europe this term competes with free state-funded growth advice, which is a harder commercial position than the US directory problem. One page, kept for entity consistency, not as a traffic bet.",
+    "effort": 6
+  },
+  "c-093": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories plus publicly funded advisory. Scored lowest in the plan on purpose; see the brief."
+  },
+  "c-094": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-095": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: law firms and compliance vendors hold the statute, but the non-EEA marketing-processor specifics are unoccupied. The single strongest Europe angle."
+  },
+  "c-096": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: analytics vendors assuming volume. The low-volume, many-markets problem is unwritten."
+  },
+  "c-097": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-098": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level read: thin, scattered across forum threads and single-country posts. The best winnability in the plan, same pattern as the US diagnostic themes."
+  },
+  "c-099": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-100": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-101": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-102": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-103": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-104": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-105": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level read: thin, scattered across forum threads and single-country posts. The best winnability in the plan, same pattern as the US diagnostic themes."
+  },
+  "c-106": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: analytics vendors assuming volume. The low-volume, many-markets problem is unwritten."
+  },
+  "c-107": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 8,
+    "reason": "Theme level read: thin, scattered across forum threads and single-country posts. The best winnability in the plan, same pattern as the US diagnostic themes."
+  },
+  "c-108": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-109": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-110": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+  },
+  "c-111": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-112": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-113": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-114": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read, anchored on a direct check: law firms and compliance vendors hold the statute, but the non-EEA marketing-processor specifics are unoccupied. The single strongest Europe angle."
+  },
+  "c-115": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-116": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-117": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-118": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-119": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-120": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-121": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-122": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-123": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 5,
+    "reason": "Held deliberately thin. These are boundary markers, not a build order, and fit is capped because the work needs a native speaker."
+  },
+  "c-124": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-125": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-126": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-127": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-128": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-129": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-130": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: outsourcing vendors and nearshore agencies. The honest answer to the price-gap question is unoccupied and is the highest-conviction page in this plan."
+  },
+  "c-131": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-132": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-133": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-134": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-135": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 5,
+    "reason": "Held deliberately thin. These are boundary markers, not a build order, and fit is capped because the work needs a native speaker."
+  },
+  "c-136": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: outsourcing vendors and nearshore agencies. The honest answer to the price-gap question is unoccupied and is the highest-conviction page in this plan."
+  },
+  "c-137": {
+    "value": 8,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories plus publicly funded advisory. Scored lowest in the plan on purpose; see the brief."
+  },
+  "c-138": {
+    "value": 7,
+    "fit": 7,
+    "winnability": 4,
+    "reason": "Theme level SERP read, anchored on a direct check: directories plus publicly funded advisory. Scored lowest in the plan on purpose; see the brief."
+  },
+  "c-139": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 6,
+    "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+  },
+  "c-140": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-141": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-142": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-143": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-144": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-145": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+  },
+  "c-146": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: outsourcing vendors and nearshore agencies. The honest answer to the price-gap question is unoccupied and is the highest-conviction page in this plan."
+  },
+  "c-147": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-148": {
+    "value": 8,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-149": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+  },
+  "c-150": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level read: analytics vendors assuming volume. The low-volume, many-markets problem is unwritten."
+  },
+  "c-151": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 6,
+    "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+  },
+  "c-152": {
+    "value": 9,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "The first objection in every European conversation. Answering it honestly, including what the lower rate does not buy, is more persuasive than avoiding it, and nobody ranking is positioned to write it.",
+    "effort": 4
+  },
+  "c-153": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-154": {
+    "value": 8,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+  },
+  "c-155": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  },
+  "c-156": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 5,
+    "reason": "Held deliberately thin. These are boundary markers, not a build order, and fit is capped because the work needs a native speaker."
+  },
+  "c-157": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-158": {
+    "value": 7,
+    "fit": 10,
+    "winnability": 7,
+    "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+  },
+  "c-159": {
+    "value": 7,
+    "fit": 6,
+    "winnability": 5,
+    "reason": "Held deliberately thin. These are boundary markers, not a build order, and fit is capped because the work needs a native speaker."
+  },
+  "c-160": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-161": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-162": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+  },
+  "c-163": {
+    "value": 7,
+    "fit": 8,
+    "winnability": 7,
+    "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+  },
+  "c-164": {
+    "value": 7,
+    "fit": 9,
+    "winnability": 7,
+    "reason": "Theme level SERP read: outsourcing vendors and nearshore agencies. The honest answer to the price-gap question is unoccupied and is the highest-conviction page in this plan."
+  },
+  "c-165": {
+    "value": 8,
+    "fit": 9,
+    "winnability": 5,
+    "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+  }
+}

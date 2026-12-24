@@ -1,0 +1,4950 @@
+{
+  "meta": {
+    "keywords_in": 380,
+    "clusters_out": 165,
+    "merge_threshold": 0.85,
+    "hand_merges_applied": 215
+  },
+  "clusters": [
+    {
+      "id": "c-001",
+      "name": "When German Companies Accept English Only Marketing",
+      "primary_keyword": "when german companies accept english only marketing",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "when german companies accept english only marketing",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "marketing to german companies in english",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "german buyers proof and references",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "when german companies accept english only marketing"
+      ]
+    },
+    {
+      "id": "c-002",
+      "name": "European Accessibility Act Deadline Small Business",
+      "primary_keyword": "european accessibility act deadline small business",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "european accessibility act deadline small business",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "eu accessibility act website requirements",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "wcag compliance for an eu ecommerce site",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-003",
+      "name": "European Ad Account Suspended Vat Verification",
+      "primary_keyword": "european ad account suspended vat verification",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european ad account suspended vat verification",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "google ads vat invoice europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "meta business verification europe",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european payment declines on ads account",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-004",
+      "name": "Google Ads Europe Account Structure By Country",
+      "primary_keyword": "google ads europe account structure by country",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "google ads europe account structure by country",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "one campaign per country or one for europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "language targeting versus country targeting google ads",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "performance max across multiple european countries",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-005",
+      "name": "Digital Services Act Obligations For Advertisers",
+      "primary_keyword": "digital services act obligations for advertisers",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "digital services act obligations for advertisers",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "dsa ad repository requirements",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-006",
+      "name": "Eu Ai Act Transparency For Marketing Content",
+      "primary_keyword": "eu ai act transparency for marketing content",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "eu ai act transparency for marketing content",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "do i have to disclose ai generated ads in the eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "ai labelling requirements marketing eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-007",
+      "name": "Ad Platform Data Transfers After The Dpf",
+      "primary_keyword": "ad platform data transfers after the dpf",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "ad platform data transfers after the dpf",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "data privacy framework and advertising vendors",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-008",
+      "name": "Dutch Directness In Ad Copy",
+      "primary_keyword": "dutch directness in ad copy",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "dutch directness in ad copy",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-009",
+      "name": "Uk Local Seo Without A Local Address",
+      "primary_keyword": "uk local seo without a local address",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "uk local seo without a local address",
+          "geo": null,
+          "modifiers": [
+            "proximity"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "google business profile uk service area",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-010",
+      "name": "Meta Ads Europe Audience Restrictions",
+      "primary_keyword": "meta ads europe audience restrictions",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "meta ads europe audience restrictions",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "limited data use and european targeting",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-011",
+      "name": "Netherlands Google Ads Cpc Benchmark",
+      "primary_keyword": "netherlands google ads cpc benchmark",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "netherlands google ads cpc benchmark",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-012",
+      "name": "Nordic Google Ads Cpc Benchmark",
+      "primary_keyword": "nordic google ads cpc benchmark",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "nordic google ads cpc benchmark",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-013",
+      "name": "Linkedin Ads Europe Cost Per Lead Benchmark",
+      "primary_keyword": "linkedin ads europe cost per lead benchmark",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "linkedin ads europe cost per lead benchmark",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "linkedin targeting by eu country and language",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "which european countries use linkedin for b2b",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "xing still relevant in germany",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-014",
+      "name": "Ireland Google Ads Cpc Compared To The Uk",
+      "primary_keyword": "ireland google ads cpc compared to the uk",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "ireland google ads cpc compared to the uk",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-015",
+      "name": "Dma Effects On Google Ads And Shopping",
+      "primary_keyword": "dma effects on google ads and shopping",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "dma effects on google ads and shopping",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "dma browser choice screen effect on search share",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-016",
+      "name": "Asai Advertising Rules Ireland",
+      "primary_keyword": "asai advertising rules ireland",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "asai advertising rules ireland",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "irish consumer protection advertising",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-017",
+      "name": "Cap Code Advertising Rules Uk",
+      "primary_keyword": "cap code advertising rules uk",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "cap code advertising rules uk",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "asa ruling against a small business",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "uk advertising claims substantiation",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-018",
+      "name": "Eu Greenwashing Rules For Advertising",
+      "primary_keyword": "eu greenwashing rules for advertising",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "eu greenwashing rules for advertising",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "green claims directive marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-019",
+      "name": "European Trade Publications Advertising",
+      "primary_keyword": "european trade publications advertising",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european trade publications advertising",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european industry association marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "nordic trade press and pr",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-020",
+      "name": "Why Uk Marketing Advice Does Not Apply In Ireland",
+      "primary_keyword": "why uk marketing advice does not apply in ireland",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "why uk marketing advice does not apply in ireland",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "irish vat rate for digital services",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "irish english spelling for website copy",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "why uk marketing advice does not apply in ireland"
+      ]
+    },
+    {
+      "id": "c-021",
+      "name": "Eu Funded Growth Advisory Schemes",
+      "primary_keyword": "eu funded growth advisory schemes",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "eu funded growth advisory schemes",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "enterprise ireland growth advisory alternative",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "growth hub advisory england alternative",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "free business advisory versus paid consultant europe",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "price",
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "what eu grant funded advisors will not tell you",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "micro"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-022",
+      "name": "European Company Selling Into The Uk After Brexit",
+      "primary_keyword": "european company selling into the uk after brexit",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "european company selling into the uk after brexit",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "eu to uk vat and customs for ecommerce",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-023",
+      "name": "European Scaleup Stuck After Series A",
+      "primary_keyword": "european scaleup stuck after series a",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european scaleup stuck after series a",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "growth stalled after european expansion",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "scaleup growth consultant versus startup advisor",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-024",
+      "name": "Cookie Banner Reject All Requirement",
+      "primary_keyword": "cookie banner reject all requirement",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "cookie banner reject all requirement",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "edpb cookie guidance what changed",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "pay or okay consent model legality",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "is legitimate interest valid for marketing cookies",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-025",
+      "name": "One Webshop For All Of Europe Or One Per Country",
+      "primary_keyword": "one webshop for all of europe or one per country",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "one webshop for all of europe or one per country",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "country domains or subfolders for european ecommerce",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "cctld versus subfolder for european expansion",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european website structure for multiple markets",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-026",
+      "name": "European Marketplace Strategy Bol Zalando Allegro",
+      "primary_keyword": "european marketplace strategy bol zalando allegro",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european marketplace strategy bol zalando allegro",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "amazon europe versus own webshop",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-027",
+      "name": "Amsterdam Saturation And Regional Dutch Demand",
+      "primary_keyword": "amsterdam saturation and regional dutch demand",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "amsterdam saturation and regional dutch demand",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "marketing to dutch smes from abroad",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-028",
+      "name": "Analytics Without Cookies In The Eu",
+      "primary_keyword": "analytics without cookies in the eu",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "analytics without cookies in the eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "eu marketing measurement without third party cookies",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "first party data strategy for eu companies",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-029",
+      "name": "Is Google Analytics Legal In The Eu Now",
+      "primary_keyword": "is google analytics legal in the eu now",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "is google analytics legal in the eu now",
+          "geo": null,
+          "modifiers": [
+            "urgency"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "google analytics gdpr status 2026",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "eu alternatives to google analytics",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-030",
+      "name": "Do Ir35 Rules Apply To An Overseas Consultant",
+      "primary_keyword": "do ir35 rules apply to an overseas consultant",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "do ir35 rules apply to an overseas consultant",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "uk clients and ir35 for overseas contractors",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "paying an indian consultant from a uk company",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-031",
+      "name": "Article 28 Processor Clauses For A Marketing Contract",
+      "primary_keyword": "article 28 processor clauses for a marketing contract",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "article 28 processor clauses for a marketing contract",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "dpa template for a one person consultant",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "processor outside the eu what the dpa must say",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "sub processor approval marketing agency",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "deleting data at the end of a marketing contract",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "data breach notification clause marketing vendor",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-032",
+      "name": "Do I Need An Eu Representative As A Non Eu Processor",
+      "primary_keyword": "do i need an eu representative as a non eu processor",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "do i need an eu representative as a non eu processor",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "eu representative requirement article 27",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-033",
+      "name": "Working With Eu Clients From Asia Time Zone",
+      "primary_keyword": "working with eu clients from asia time zone",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "working with eu clients from asia time zone",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "august shutdown in europe marketing planning",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "notice periods and holiday law effect on projects",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-034",
+      "name": "European Company Entering Asian Markets Marketing",
+      "primary_keyword": "european company entering asian markets marketing",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "european company entering asian markets marketing",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-035",
+      "name": "Why Eu Buyers Ask For A Dpa Before A Proposal",
+      "primary_keyword": "why eu buyers ask for a dpa before a proposal",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "why eu buyers ask for a dpa before a proposal",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "eu prospects ask for a dpa and disappear",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "why eu buyers ask for a dpa before a proposal"
+      ]
+    },
+    {
+      "id": "c-036",
+      "name": "European Seasonality August And December",
+      "primary_keyword": "european seasonality august and december",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european seasonality august and december",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "nordic summer shutdown effect on b2b",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-037",
+      "name": "Finland B2B Buying Behaviour",
+      "primary_keyword": "finland b2b buying behaviour",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "finland b2b buying behaviour",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-038",
+      "name": "Dutch Linkedin B2B Behaviour",
+      "primary_keyword": "dutch linkedin b2b behaviour",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "dutch linkedin b2b behaviour",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-039",
+      "name": "Do Dutch B2B Buyers Search In English",
+      "primary_keyword": "do dutch b2b buyers search in english",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "do dutch b2b buyers search in english",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "english or dutch for a b2b website in the netherlands",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "dutch keyword research when buyers use english terms",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "micro"
+        },
+        {
+          "term": "hreflang for dutch and english versions",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-040",
+      "name": "Dutch B2B Lead Generation Cost",
+      "primary_keyword": "dutch b2b lead generation cost",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "dutch b2b lead generation cost",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-041",
+      "name": "Invoice Requirements Vat Id B2B Eu",
+      "primary_keyword": "invoice requirements vat id b2b eu",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "invoice requirements vat id b2b eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "e invoicing mandates europe 2026",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-042",
+      "name": "Tiktok In European B2B",
+      "primary_keyword": "tiktok in european b2b",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "tiktok in european b2b",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-043",
+      "name": "Ireland B2B Lead Generation Cost",
+      "primary_keyword": "ireland b2b lead generation cost",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "ireland b2b lead generation cost",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-044",
+      "name": "Uk B2B Marketing To Smes",
+      "primary_keyword": "uk b2b marketing to smes",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "uk b2b marketing to smes",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-045",
+      "name": "Consent Banner That Does Not Destroy Conversion Rate",
+      "primary_keyword": "consent banner that does not destroy conversion rate",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "consent banner that does not destroy conversion rate",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "european cookie banner killed our analytics",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "attribution broken since consent mode",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-046",
+      "name": "Belgium Bilingual Marketing Dutch French",
+      "primary_keyword": "belgium bilingual marketing dutch french",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "belgium bilingual marketing dutch french",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-047",
+      "name": "European Benchmarks Where To Find Real Ones",
+      "primary_keyword": "european benchmarks where to find real ones",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european benchmarks where to find real ones",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "nordic b2b lead generation cost",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "b2b lead generation europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "european benchmarks where to find real ones"
+      ]
+    },
+    {
+      "id": "c-048",
+      "name": "Uk Marketing Agency Pricing Benchmark",
+      "primary_keyword": "uk marketing agency pricing benchmark",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "uk marketing agency pricing benchmark",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "day rate for a marketing consultant uk",
+          "geo": null,
+          "modifiers": [
+            "urgency"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-049",
+      "name": "Contract Law Which Jurisdiction For A Cross Border Engagement",
+      "primary_keyword": "contract law which jurisdiction for a cross border engagement",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "contract law which jurisdiction for a cross border engagement",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "english language contracts with eu clients",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "contract law which jurisdiction for a cross border engagement"
+      ]
+    },
+    {
+      "id": "c-050",
+      "name": "Cross Border Ecommerce Europe",
+      "primary_keyword": "cross border ecommerce europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "cross border ecommerce europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-051",
+      "name": "Cross Border Returns Cost Europe",
+      "primary_keyword": "cross border returns cost europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "cross border returns cost europe",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european ecommerce shipping thresholds",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-052",
+      "name": "European Brand Sounds Foreign To Us Buyers",
+      "primary_keyword": "european brand sounds foreign to us buyers",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european brand sounds foreign to us buyers",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "localising european copy for the us",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "time zone coverage for us customers from europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-053",
+      "name": "Brand Tracking On A Small Budget Europe",
+      "primary_keyword": "brand tracking on a small budget europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "brand tracking on a small budget europe",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european share of search measurement",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european customer interviews across languages",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-054",
+      "name": "British Understatement In Marketing Copy",
+      "primary_keyword": "british understatement in marketing copy",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "british understatement in marketing copy",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-055",
+      "name": "Building Trust With Eu Buyers Without An Eu Entity",
+      "primary_keyword": "building trust with eu buyers without an eu entity",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "building trust with eu buyers without an eu entity",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "do i need an eu entity to serve eu clients",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "vat registration threshold for services into the eu",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-056",
+      "name": "European Traffic But No Enquiries",
+      "primary_keyword": "european traffic but no enquiries",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european traffic but no enquiries",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european leads do not convert to calls",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european buyers go quiet after the proposal",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-057",
+      "name": "How European Companies Buy Marketing Services",
+      "primary_keyword": "how european companies buy marketing services",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "how european companies buy marketing services",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "procurement process for a small eu company",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "vendor onboarding for a one person consultancy",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "how european companies buy marketing services"
+      ]
+    },
+    {
+      "id": "c-058",
+      "name": "Swedish Buyers And English Language Content",
+      "primary_keyword": "swedish buyers and english language content",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "swedish buyers and english language content",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "b2b marketing in sweden in english",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "finnish language or english for marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-059",
+      "name": "Uk Buyers Expectations On Contracts And Notice",
+      "primary_keyword": "uk buyers expectations on contracts and notice",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "uk buyers expectations on contracts and notice",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-060",
+      "name": "Cultural Differences Selling To Nordic Buyers",
+      "primary_keyword": "cultural differences selling to nordic buyers",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "cultural differences selling to nordic buyers",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-061",
+      "name": "Helsinki Deep Tech Marketing To Non Technical Buyers",
+      "primary_keyword": "helsinki deep tech marketing to non technical buyers",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "helsinki deep tech marketing to non technical buyers",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-062",
+      "name": "Selling To Dutch Government And Semi Public Buyers",
+      "primary_keyword": "selling to dutch government and semi public buyers",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "selling to dutch government and semi public buyers",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-063",
+      "name": "Companies House Filings And Buyer Trust Uk",
+      "primary_keyword": "companies house filings and buyer trust uk",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "companies house filings and buyer trust uk",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-064",
+      "name": "Marketing To Irish Buyers From Outside Ireland",
+      "primary_keyword": "marketing to irish buyers from outside ireland",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "marketing to irish buyers from outside ireland",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-065",
+      "name": "German Buyers And Proof Requirements",
+      "primary_keyword": "german buyers and proof requirements",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "german buyers and proof requirements",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-066",
+      "name": "Switzerland High Budget Marketing Buyers",
+      "primary_keyword": "switzerland high budget marketing buyers",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "switzerland high budget marketing buyers",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-067",
+      "name": "Irish Multinational Hq Buyer Vs Irish Sme Buyer",
+      "primary_keyword": "irish multinational hq buyer vs irish sme buyer",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "irish multinational hq buyer vs irish sme buyer",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "micro"
+        },
+        {
+          "term": "selling into irish subsidiaries of us companies",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-068",
+      "name": "Eu Clients Expectations On Reporting Cadence",
+      "primary_keyword": "eu clients expectations on reporting cadence",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "eu clients expectations on reporting cadence",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-069",
+      "name": "Uk Seasonal Retail Calendar Marketing",
+      "primary_keyword": "uk seasonal retail calendar marketing",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "uk seasonal retail calendar marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-070",
+      "name": "We Cannot Tell Which European Market Is Working",
+      "primary_keyword": "we cannot tell which european market is working",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "we cannot tell which european market is working",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "reporting by country when volumes are small",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "small sample sizes per country how to decide",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "country level reporting with low volume",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "measuring marketing across european countries",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "we cannot tell which european market is working"
+      ]
+    },
+    {
+      "id": "c-071",
+      "name": "Uk Gdpr Divergence From Eu Gdpr What Changed",
+      "primary_keyword": "uk gdpr divergence from eu gdpr what changed",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "uk gdpr divergence from eu gdpr what changed",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "micro"
+        },
+        {
+          "term": "uk cookie rules compared to the eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "ico guidance on cookies and consent",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "uk gdpr divergence from eu gdpr what changed"
+      ]
+    },
+    {
+      "id": "c-072",
+      "name": "Vat Reverse Charge For An Indian Consultant",
+      "primary_keyword": "vat reverse charge for an indian consultant",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "vat reverse charge for an indian consultant",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "place of supply rules for marketing services",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "do i withhold tax paying an indian contractor from the eu",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "invoicing an eu company from india",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-073",
+      "name": "Consent Mode V2 Implementation Checklist",
+      "primary_keyword": "consent mode v2 implementation checklist",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "consent mode v2 implementation checklist",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "consent mode v2 reduced my conversion data",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "consent mode europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "tcf string errors google ads",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "iab tcf do i need it",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-074",
+      "name": "Klarna Dominance In Nordic Checkout",
+      "primary_keyword": "klarna dominance in nordic checkout",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "klarna dominance in nordic checkout",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "swish payment in swedish ecommerce",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "mobilepay denmark checkout",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "vipps norway payments",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "bankid login friction and conversion",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-075",
+      "name": "Eu Vat Number Validation On Checkout",
+      "primary_keyword": "eu vat number validation on checkout",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "eu vat number validation on checkout",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "vies validation and b2b checkout friction",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european form fields that break conversion",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-076",
+      "name": "Standard Contractual Clauses For A Marketing Vendor",
+      "primary_keyword": "standard contractual clauses for a marketing vendor",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "standard contractual clauses for a marketing vendor",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "do i need sccs for a freelance marketer outside the eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "transfer impact assessment for a small vendor",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "what counts as a transfer under gdpr",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "is remote access to eu data a transfer",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-077",
+      "name": "Eu Client Payment Terms 30 60 Days",
+      "primary_keyword": "eu client payment terms 30 60 days",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "eu client payment terms 30 60 days",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "late payment directive europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "getting paid in euro as a non eu consultant",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-078",
+      "name": "Dutch Directness In Client Feedback",
+      "primary_keyword": "dutch directness in client feedback",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "dutch directness in client feedback",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-079",
+      "name": "Price In Euro Or Dollar For Eu Clients",
+      "primary_keyword": "price in euro or dollar for eu clients",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "price in euro or dollar for eu clients",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-080",
+      "name": "Security Questionnaire From An Eu Client",
+      "primary_keyword": "security questionnaire from an eu client",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "security questionnaire from an eu client",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "iso 27001 do i need it to sell to eu companies",
+          "geo": "27001",
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "soc 2 vs iso 27001 for eu buyers",
+          "geo": "27001",
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-081",
+      "name": "Cms That Handles Multiple European Languages",
+      "primary_keyword": "cms that handles multiple european languages",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "cms that handles multiple european languages",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "translation workflow for a small marketing team",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-082",
+      "name": "Cold Email To Eu Companies Legality",
+      "primary_keyword": "cold email to eu companies legality",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "cold email to eu companies legality",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "b2b email marketing legal basis eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "eprivacy and marketing emails b2b",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "buying a b2b contact list in europe",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-083",
+      "name": "European Pricing Psychology Comma Decimal",
+      "primary_keyword": "european pricing psychology comma decimal",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "european pricing psychology comma decimal",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "number and date formats in european copy",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "address and phone formats on european forms",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-084",
+      "name": "Eu Hosting For Latency And Compliance",
+      "primary_keyword": "eu hosting for latency and compliance",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "eu hosting for latency and compliance",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european site speed hosting location",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "cdn and european data residency",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-085",
+      "name": "Server Side Tagging For Eu Compliance",
+      "primary_keyword": "server side tagging for eu compliance",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "server side tagging for eu compliance",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-086",
+      "name": "Gdpr Marketing Compliance",
+      "primary_keyword": "gdpr marketing compliance",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "gdpr marketing compliance",
+          "geo": null,
+          "modifiers": [],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-087",
+      "name": "Nordic Consensus Decision Making Sales Cycle",
+      "primary_keyword": "nordic consensus decision making sales cycle",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "nordic consensus decision making sales cycle",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "why nordic sales cycles take longer",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-088",
+      "name": "Customer Match And Gdpr Consent",
+      "primary_keyword": "customer match and gdpr consent",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "customer match and gdpr consent",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "hashed email audiences eu compliance",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "retargeting in europe after consent",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-089",
+      "name": "How Much Data Do You Lose To Consent In Europe",
+      "primary_keyword": "how much data do you lose to consent in europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "how much data do you lose to consent in europe",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "cookie consent rates by country europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "measuring campaigns with 40 percent consent",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "conversion modelling in the eu how accurate",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-090",
+      "name": "Digital Marketing Consultant Europe",
+      "primary_keyword": "digital marketing consultant europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "digital marketing consultant europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "marketing to nordic companies from asia",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-091",
+      "name": "Can An Eu Company Use A Marketing Consultant In India",
+      "primary_keyword": "can an eu company use a marketing consultant in india",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "can an eu company use a marketing consultant in india",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "hiring a marketing agency outside the eea",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "gdpr when your contractor is in asia",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "india adequacy decision gdpr status",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "non eea data transfer",
+          "geo": null,
+          "modifiers": [],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-092",
+      "name": "Business Growth Consultant Europe",
+      "primary_keyword": "business growth consultant europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "business growth consultant europe",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "business growth consultant ireland",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "business growth consultant netherlands",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "growth consultant for european scaleups",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-093",
+      "name": "European Growth Consultant Day Rate",
+      "primary_keyword": "european growth consultant day rate",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "european growth consultant day rate",
+          "geo": null,
+          "modifiers": [
+            "urgency"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-094",
+      "name": "Multi Country Hreflang Without Duplicate Content",
+      "primary_keyword": "multi country hreflang without duplicate content",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "multi country hreflang without duplicate content",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "currency switcher and seo",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "hreflang implemented but still wrong country ranking",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-095",
+      "name": "Is A Marketing Agency A Controller Or A Processor",
+      "primary_keyword": "is a marketing agency a controller or a processor",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "is a marketing agency a controller or a processor",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "who is the controller when an agency runs your ads",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "joint controller agreement advertising",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "gdpr liability when the vendor breaches",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-096",
+      "name": "European Currency Conversion In Reporting",
+      "primary_keyword": "european currency conversion in reporting",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european currency conversion in reporting",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-097",
+      "name": "Ideal Payment Method Conversion Impact",
+      "primary_keyword": "ideal payment method conversion impact",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "ideal payment method conversion impact",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "why dutch shoppers abandon a card only checkout",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "ideal versus stripe for a dutch webshop",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "klarna and afterpay in the netherlands",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-098",
+      "name": "Why Do Some European Countries Convert Worse",
+      "primary_keyword": "why do some european countries convert worse",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "why do some european countries convert worse",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "european ecommerce conversion rate lower than expected",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "cart abandonment higher in some european countries",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": [
+        "why do some european countries convert worse"
+      ]
+    },
+    {
+      "id": "c-099",
+      "name": "Copenhagen Startup Marketing",
+      "primary_keyword": "copenhagen startup marketing",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "copenhagen startup marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-100",
+      "name": "European Seo Tool Data Quality For Small Countries",
+      "primary_keyword": "european seo tool data quality for small countries",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european seo tool data quality for small countries",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "keyword volume data unreliable for small languages",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "estimating demand in a market you cannot search in",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-101",
+      "name": "Migrating Country Sites Into One Domain",
+      "primary_keyword": "migrating country sites into one domain",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "migrating country sites into one domain",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "consolidating european domains seo risk",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-102",
+      "name": "Double Opt In Required In Which Countries",
+      "primary_keyword": "double opt in required in which countries",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "double opt in required in which countries",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "unsubscribe requirements eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "soft opt in rules for existing customers",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "double opt in required in which countries"
+      ]
+    },
+    {
+      "id": "c-103",
+      "name": "Selling Into The Eu Single Market From One Country",
+      "primary_keyword": "selling into the eu single market from one country",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "selling into the eu single market from one country",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "micro"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-104",
+      "name": "Privacy Policy For A Multi Country European Site",
+      "primary_keyword": "privacy policy for a multi country european site",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "privacy policy for a multi country european site",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "european legal pages imprint terms privacy",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "terms of service jurisdiction clause europe",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-105",
+      "name": "Ranking In The Wrong European Country",
+      "primary_keyword": "ranking in the wrong european country",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "ranking in the wrong european country",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "our european website gets traffic from the wrong countries",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "micro"
+        },
+        {
+          "term": "google serves my site to the wrong language",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-106",
+      "name": "Ga4 Multi Country Property Or Separate",
+      "primary_keyword": "ga4 multi country property or separate",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "ga4 multi country property or separate",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-107",
+      "name": "Our European Cpcs Doubled",
+      "primary_keyword": "our european cpcs doubled",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "our european cpcs doubled",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "ad costs in europe rising faster than revenue",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-108",
+      "name": "Why Uk Cpcs Are Higher Than Ireland",
+      "primary_keyword": "why uk cpcs are higher than ireland",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "why uk cpcs are higher than ireland",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "uk google ads cpc benchmark by sector",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": [
+        "why uk cpcs are higher than ireland"
+      ]
+    },
+    {
+      "id": "c-109",
+      "name": "Cro Filing And Company Credibility Ireland",
+      "primary_keyword": "cro filing and company credibility ireland",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "cro filing and company credibility ireland",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-110",
+      "name": "Irish Business Network Referral Culture",
+      "primary_keyword": "irish business network referral culture",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "irish business network referral culture",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-111",
+      "name": "Shopping Feeds For Multiple European Currencies",
+      "primary_keyword": "shopping feeds for multiple european currencies",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "shopping feeds for multiple european currencies",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "merchant center country of sale setup",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european product feed vat display rules",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "price display including vat europe",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-112",
+      "name": "Norway Outside The Eu Vat And Customs",
+      "primary_keyword": "norway outside the eu vat and customs",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "norway outside the eu vat and customs",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "selling into norway from the eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-113",
+      "name": "Do I Need A Us Entity To Sell To Us Customers",
+      "primary_keyword": "do i need a us entity to sell to us customers",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "do i need a us entity to sell to us customers",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "us sales tax nexus for a european saas",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-114",
+      "name": "Eu Data Residency For Marketing Tools",
+      "primary_keyword": "eu data residency for marketing tools",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "eu data residency for marketing tools",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "which analytics tools are eu hosted",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "crm hosted outside the eu risk",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "email platform data location eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "what to ask a vendor about where data is stored",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-115",
+      "name": "European Email Marketing Deliverability",
+      "primary_keyword": "european email marketing deliverability",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european email marketing deliverability",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "eu domain reputation cold email",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-116",
+      "name": "Dutch Ecommerce Delivery Expectations Postnl",
+      "primary_keyword": "dutch ecommerce delivery expectations postnl",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "dutch ecommerce delivery expectations postnl",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-117",
+      "name": "Royal Mail Delivery Expectations Uk Ecommerce",
+      "primary_keyword": "royal mail delivery expectations uk ecommerce",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "royal mail delivery expectations uk ecommerce",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-118",
+      "name": "Nordic Ecommerce Delivery Norms Postnord",
+      "primary_keyword": "nordic ecommerce delivery norms postnord",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "nordic ecommerce delivery norms postnord",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-119",
+      "name": "Dublin Saturation And Regional Irish Demand",
+      "primary_keyword": "dublin saturation and regional irish demand",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "dublin saturation and regional irish demand",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "irish local seo outside dublin",
+          "geo": null,
+          "modifiers": [
+            "proximity"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-120",
+      "name": "Stockholm Saturation And Regional Swedish Demand",
+      "primary_keyword": "stockholm saturation and regional swedish demand",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "stockholm saturation and regional swedish demand",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-121",
+      "name": "Digital Marketing For Dutch Companies In English",
+      "primary_keyword": "digital marketing for dutch companies in english",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "digital marketing for dutch companies in english",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-122",
+      "name": "Dutch Vat Rate Digital Services",
+      "primary_keyword": "dutch vat rate digital services",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "dutch vat rate digital services",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-123",
+      "name": "Spain Smes Digital Marketing In English",
+      "primary_keyword": "spain smes digital marketing in english",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "spain smes digital marketing in english",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-124",
+      "name": "Eu Vat Oss For Digital Services",
+      "primary_keyword": "eu vat oss for digital services",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "eu vat oss for digital services",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-125",
+      "name": "Digital Marketing For Irish Smes",
+      "primary_keyword": "digital marketing for irish smes",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "digital marketing for irish smes",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-126",
+      "name": "Omnibus Directive Prior Price Rule",
+      "primary_keyword": "omnibus directive prior price rule",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "omnibus directive prior price rule",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "price indication directive discount rules",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "unfair commercial practices directive dark patterns",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-127",
+      "name": "Influencer Disclosure Rules Europe",
+      "primary_keyword": "influencer disclosure rules europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "influencer disclosure rules europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-128",
+      "name": "Swedish Vat Rate And Price Display",
+      "primary_keyword": "swedish vat rate and price display",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "swedish vat rate and price display",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "denmark vat rate marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-129",
+      "name": "Doing Keyword Research For A Language You Do Not Speak",
+      "primary_keyword": "doing keyword research for a language you do not speak",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "doing keyword research for a language you do not speak",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "translating keywords versus researching them locally",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "machine translation for european landing pages risk",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "european competitor research in another language",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "reading competitor sites in a language you do not speak",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-130",
+      "name": "Does My Company Need A Dpo",
+      "primary_keyword": "does my company need a dpo",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "does my company need a dpo",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european data protection officer needed for a small company",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-131",
+      "name": "Dutch Startup Marketing Budget",
+      "primary_keyword": "dutch startup marketing budget",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "dutch startup marketing budget",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-132",
+      "name": "Fourteen Day Withdrawal Right Ecommerce",
+      "primary_keyword": "fourteen day withdrawal right ecommerce",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "fourteen day withdrawal right ecommerce",
+          "geo": null,
+          "modifiers": [
+            "urgency"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european returns policy legal minimum",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european warranty rules and marketing claims",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-133",
+      "name": "Irish Ecommerce Payment Preferences",
+      "primary_keyword": "irish ecommerce payment preferences",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "irish ecommerce payment preferences",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "revolut and irish consumer payments",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "an post delivery expectations ireland",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "euro pricing for an irish audience",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-134",
+      "name": "Uk Ecommerce Payment Preferences",
+      "primary_keyword": "uk ecommerce payment preferences",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "uk ecommerce payment preferences",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-135",
+      "name": "Lisbon Startup Ecosystem Marketing",
+      "primary_keyword": "lisbon startup ecosystem marketing",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "lisbon startup ecosystem marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-136",
+      "name": "False Self Employment Risk Eu Contractors",
+      "primary_keyword": "false self employment risk eu contractors",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "false self employment risk eu contractors",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "is my freelancer actually an employee eu rules",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "contractor classification across eu countries",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "eu company freelancer compliance checklist",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "paying a non eu freelancer compliance",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-137",
+      "name": "Localisation Cost Versus English Only Expansion",
+      "primary_keyword": "localisation cost versus english only expansion",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "localisation cost versus english only expansion",
+          "geo": null,
+          "modifiers": [
+            "price",
+            "research"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "when to stop expanding and go deeper",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "when to hire a native speaker versus publish in english",
+          "geo": null,
+          "modifiers": [
+            "question",
+            "research"
+          ],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-138",
+      "name": "Which European Market To Enter Second",
+      "primary_keyword": "which european market to enter second",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "which european market to enter second",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european market entry sequencing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "expanding into a second european country too early",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "european market entry",
+          "geo": null,
+          "modifiers": [],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": [
+        "which european market to enter second"
+      ]
+    },
+    {
+      "id": "c-139",
+      "name": "Fake Review Rules In The Eu",
+      "primary_keyword": "fake review rules in the eu",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "fake review rules in the eu",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-140",
+      "name": "Marketing A Saas Product From Ireland To The Eu",
+      "primary_keyword": "marketing a saas product from ireland to the eu",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "marketing a saas product from ireland to the eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-141",
+      "name": "Whatsapp Marketing Legality Eu",
+      "primary_keyword": "whatsapp marketing legality eu",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "whatsapp marketing legality eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "whatsapp business in europe adoption",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "sms marketing europe consent",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-142",
+      "name": "Netherlands Saas Marketing To The Eu",
+      "primary_keyword": "netherlands saas marketing to the eu",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "netherlands saas marketing to the eu",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-143",
+      "name": "Trade Fairs In Europe Still Worth It",
+      "primary_keyword": "trade fairs in europe still worth it",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "trade fairs in europe still worth it",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "hannover messe and sector fairs lead value",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-144",
+      "name": "Selling To India From Europe",
+      "primary_keyword": "selling to india from europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "selling to india from europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-145",
+      "name": "Selling Saas From Europe Into The Us Market",
+      "primary_keyword": "selling saas from europe into the us market",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "selling saas from europe into the us market",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "european company first us customers",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "us buyers expectations versus european buyers",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "pricing in dollars for a european company",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-146",
+      "name": "Nearshore Versus Offshore Marketing Europe",
+      "primary_keyword": "nearshore versus offshore marketing europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "nearshore versus offshore marketing europe",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "hiring in poland or india for marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "poland as a competing supplier market not a buyer market",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "micro"
+        },
+        {
+          "term": "central europe marketing outsourcing competition",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-147",
+      "name": "Trustpilot Worth Paying For In Europe",
+      "primary_keyword": "trustpilot worth paying for in europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "trustpilot worth paying for in europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european review platforms trustpilot kiyoh",
+          "geo": null,
+          "modifiers": [
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "google reviews versus local review platforms europe",
+          "geo": null,
+          "modifiers": [
+            "proximity",
+            "research"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-148",
+      "name": "Youtube Versus Local Video Platforms Europe",
+      "primary_keyword": "youtube versus local video platforms europe",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "youtube versus local video platforms europe",
+          "geo": null,
+          "modifiers": [
+            "proximity",
+            "research"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-149",
+      "name": "European Trust Signals On A Landing Page",
+      "primary_keyword": "european trust signals on a landing page",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european trust signals on a landing page",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "company registration number in the footer",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "guest checkout expectations europe",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european checkout field order best practice",
+          "geo": null,
+          "modifiers": [
+            "quality"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-150",
+      "name": "European Market Sizing Without Paid Research",
+      "primary_keyword": "european market sizing without paid research",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european market sizing without paid research",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "eurostat data for market sizing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "chamber of commerce data for market research",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "european company registry data for prospecting",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-151",
+      "name": "European Podcast And Newsletter Sponsorship",
+      "primary_keyword": "european podcast and newsletter sponsorship",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "european podcast and newsletter sponsorship",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-152",
+      "name": "European Agency Rates Versus Offshore Rates",
+      "primary_keyword": "european agency rates versus offshore rates",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "commercial",
+      "keywords": [
+        {
+          "term": "european agency rates versus offshore rates",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "research"
+          ],
+          "intent": "commercial",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "cost of a marketing agency in western europe",
+          "geo": null,
+          "modifiers": [
+            "commercial",
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "why is an indian consultant so much cheaper",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-153",
+      "name": "Nordic Privacy Expectations Higher Than Gdpr Minimum",
+      "primary_keyword": "nordic privacy expectations higher than gdpr minimum",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "nordic privacy expectations higher than gdpr minimum",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "nordic sustainability claims in marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-154",
+      "name": "Nordic Saas Pricing Expectations",
+      "primary_keyword": "nordic saas pricing expectations",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational_bofu",
+      "keywords": [
+        {
+          "term": "nordic saas pricing expectations",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational_bofu",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-155",
+      "name": "Faster Payments And Uk Invoicing",
+      "primary_keyword": "faster payments and uk invoicing",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "faster payments and uk invoicing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-156",
+      "name": "Portugal Remote First Startup Marketing",
+      "primary_keyword": "portugal remote first startup marketing",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "portugal remote first startup marketing",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-157",
+      "name": "Wbso And Innovation Funding Marketing Implications",
+      "primary_keyword": "wbso and innovation funding marketing implications",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "wbso and innovation funding marketing implications",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-158",
+      "name": "Gdpr And Linkedin Outreach",
+      "primary_keyword": "gdpr and linkedin outreach",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "gdpr and linkedin outreach",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "scraping linkedin for leads gdpr",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-159",
+      "name": "German Impressum Requirement Website",
+      "primary_keyword": "german impressum requirement website",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "german impressum requirement website",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "germany rechnung and invoice formality",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-160",
+      "name": "Targeting Ireland Without Hitting Northern Ireland",
+      "primary_keyword": "targeting ireland without hitting northern ireland",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "targeting ireland without hitting northern ireland",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "ireland and northern ireland separate campaigns",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-161",
+      "name": "Trading Online Voucher Scheme Ireland",
+      "primary_keyword": "trading online voucher scheme ireland",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "trading online voucher scheme ireland",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "enterprise ireland and local enterprise office grants marketing",
+          "geo": null,
+          "modifiers": [
+            "proximity"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-162",
+      "name": "Irish Startup Marketing Budget",
+      "primary_keyword": "irish startup marketing budget",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "irish startup marketing budget",
+          "geo": null,
+          "modifiers": [
+            "price"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-163",
+      "name": "Thuiswinkel Waarborg Trust Mark Worth It",
+      "primary_keyword": "thuiswinkel waarborg trust mark worth it",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "thuiswinkel waarborg trust mark worth it",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "dutch consumer trust marks and conversion",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-164",
+      "name": "Quality Risk Of Offshore Marketing Work",
+      "primary_keyword": "quality risk of offshore marketing work",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "informational",
+      "keywords": [
+        {
+          "term": "quality risk of offshore marketing work",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "how to test an offshore marketing consultant",
+          "geo": null,
+          "modifiers": [
+            "question"
+          ],
+          "intent": "informational",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "offshore marketing consultant time zone overlap",
+          "geo": null,
+          "modifiers": [],
+          "intent": "informational",
+          "demand_tier": "long_tail"
+        },
+        {
+          "term": "european company hiring a marketing consultant abroad",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    },
+    {
+      "id": "c-165",
+      "name": "Uk Vat Registration Threshold Services",
+      "primary_keyword": "uk vat registration threshold services",
+      "geo": null,
+      "geo_tier": null,
+      "geo_level": null,
+      "intent": "transactional",
+      "keywords": [
+        {
+          "term": "uk vat registration threshold services",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "mid"
+        },
+        {
+          "term": "making tax digital effect on small business marketing",
+          "geo": null,
+          "modifiers": [
+            "commercial"
+          ],
+          "intent": "transactional",
+          "demand_tier": "long_tail"
+        }
+      ],
+      "supporting_questions": []
+    }
+  ]
+}

@@ -89,3 +89,25 @@ The realistic expectation: Estonia is a low-volume, high-specificity market.
 It will never produce the traffic India or the US can. It is worth doing because
 the competition for genuinely useful English content is close to absent, and
 because a few good export-focused clients pay in euro.
+
+---
+
+## December 2026 — Estonia is now part of a wider Europe plan
+
+This file and `keyword-plan.json` are unchanged. The 20 clusters stay exactly as
+they were, including the two still unused, and the eleven permanently parked
+counties stay parked.
+
+What changed is around it. `seo/europe/` now holds a Europe plan with 165
+clusters in four further markets — Ireland, the Netherlands, the Nordics and a
+deliberately restricted UK layer — built on the method this plan established:
+a country earns clusters when there is something operationally true about it
+that English-language marketing content gets wrong, not when its name can be
+swapped into a title. The payments cluster here is the model the Dutch iDEAL and
+Nordic Klarna clusters are built from.
+
+Estonia is listed as the fifth tier 1 market in `seo/europe/keyword-plan.json`
+under `country_tiers`, and its clusters are not duplicated there. The two unused
+clusters recorded against this market are both near-duplicates of published
+posts, as `content-ops/README.md` notes, so treat Estonian supply as exhausted
+and draw from the Europe plan once it is wired into the engine.

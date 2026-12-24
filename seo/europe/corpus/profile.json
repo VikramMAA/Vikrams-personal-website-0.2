@@ -1,0 +1,107 @@
+{
+  "_comment": "Per theme winnability and fit for the Europe plan, set from SERPs read in December 2026. serp_gap is what the ranking pages fail to do and is carried into the editorial brief as local_specifics.",
+  "themes": {
+    "eea_transfer": {
+      "winnability": 7, "fit": 9,
+      "serp_gap": "SERP checked: law firms explain Article 28 and compliance vendors sell a template. Neither will tell an EU company what to actually require of a one-person marketing vendor outside the EEA, and the transfer section of every guide is the thinnest part of it. Vikram is that vendor, which means he can write the clause list from the side that has to sign it.",
+      "reason": "Theme level SERP read, anchored on a direct check: law firms and compliance vendors hold the statute, but the non-EEA marketing-processor specifics are unoccupied. The single strongest Europe angle."
+    },
+    "eu_consent_tracking": {
+      "winnability": 7, "fit": 10,
+      "serp_gap": "Consent platform vendors documenting their own product, and analytics vendors defending their own numbers. Nobody states what proportion of conversions actually survives European consent rates, or how to run a campaign on what is left.",
+      "reason": "Theme level SERP read: CMP and analytics vendor documentation. Winnable because the operating consequence, rather than the setting, is unwritten."
+    },
+    "eu_regulation_marketing": {
+      "winnability": 6, "fit": 8,
+      "serp_gap": "Legal and consultancy summaries of each directive, published on the week it passed and never revisited. What a ten-person company has to change is not in any of them.",
+      "reason": "Theme level SERP read: law firm and Big Four summaries hold the top. Winnable only on the implementation layer, which caps it at 6."
+    },
+    "europe_buying_culture": {
+      "winnability": 7, "fit": 9,
+      "serp_gap": "SERP checked for the UK hiring query: British Business Bank, Consultancy.uk, Upwork, Bark and Clutch. Institutional advice about choosing a consultant, and marketplaces selling consultants. Nothing about what a European procurement process does to a vendor who is one person outside the EU.",
+      "reason": "Theme level SERP read, anchored on a direct check: institutional guidance and marketplaces. The vendor-side view is absent, and that is the view Vikram has."
+    },
+    "ireland": {
+      "winnability": 7, "fit": 8,
+      "serp_gap": "Irish SERPs are flooded with UK content that is wrong on the specifics: 23% VAT not 20%, Revenue not HMRC, CRO not Companies House, ASAI not the ASA, euro not sterling. An Irish buyer reading UK advice is being misinformed, and almost nobody writes to that gap.",
+      "reason": "Theme level read: UK content dominates Irish results while getting Irish specifics wrong. A genuine mismatch, and the best winnability of the four tier 1 countries."
+    },
+    "netherlands": {
+      "winnability": 7, "fit": 8,
+      "serp_gap": "The English-language Dutch material is written by Dutch agencies for Dutch readers, so it assumes iDEAL, PostNL and Thuiswinkel knowledge rather than explaining it. The English-language explanation a foreign vendor needs, and that a Dutch owner can forward to one, does not exist.",
+      "reason": "Theme level read: Dutch-language content holds the local terms, English-language content on Dutch market mechanics is thin. Payment rails are the Estonian payments cluster's direct analogue."
+    },
+    "nordics": {
+      "winnability": 7, "fit": 8,
+      "serp_gap": "Three or four payment rails per country, none of them cards, and the English-language content treats the Nordics as one market with one checkout. The consensus-driven sales cycle gets described as slowness rather than as a process to plan for.",
+      "reason": "Theme level read: thin in English, and the existing Estonia plan already treats the Nordics as its export corridor, so this is continuous with real work."
+    },
+    "united_kingdom": {
+      "winnability": 5, "fit": 9,
+      "serp_gap": "The hardest English-language SERP in Europe: every UK agency publishes, and US content ranks alongside them. The only defensible ground is where UK rules have diverged from EU rules and where a US answer is simply wrong.",
+      "reason": "Theme level read: the most crowded market in the plan. Deliberately scored lowest of the tier 1 countries and restricted to the divergence layer. See the brief."
+    },
+    "europe_tier2_signals": {
+      "winnability": 5, "fit": 6,
+      "serp_gap": "Covered in the plan only to mark the boundary. Germany, Portugal, Belgium, Switzerland and Spain need local-language execution for the SMB layer, and English-only reaches their startup and scaleup layer at best.",
+      "reason": "Held deliberately thin. These are boundary markers, not a build order, and fit is capped because the work needs a native speaker."
+    },
+    "export_corridor": {
+      "winnability": 7, "fit": 10,
+      "serp_gap": "Written mostly by US firms selling market entry into the US, or by EU trade bodies at policy altitude. The practical version, written by someone who works across three continents at once, is missing.",
+      "reason": "Theme level read: thin and split between vendors and trade bodies. Highest fit in the plan: Vikram already works across geographies, so this is first-hand."
+    },
+    "europe_hiring_decision": {
+      "winnability": 7, "fit": 9,
+      "serp_gap": "Offshore-versus-local comparisons are written by whichever side is selling. Nobody writes the honest version of why the Indian rate is lower, which is the first question every European buyer has and the one most likely to decide the deal.",
+      "reason": "Theme level SERP read: outsourcing vendors and nearshore agencies. The honest answer to the price-gap question is unoccupied and is the highest-conviction page in this plan."
+    },
+    "europe_growth_consulting": {
+      "winnability": 4, "fit": 7,
+      "serp_gap": "SERP checked on the UK and generic variants: directories and state-funded advisory schemes. In Europe the growth-advisory slot is partly occupied by publicly funded bodies — Enterprise Ireland, the English Growth Hubs, Business Gateway, Business Wales — which a private consultant competes with at a price of zero. That is a structural problem the US market does not have.",
+      "reason": "Theme level SERP read, anchored on a direct check: directories plus publicly funded advisory. Scored lowest in the plan on purpose; see the brief."
+    },
+    "europe_problem_language": {
+      "winnability": 8, "fit": 10,
+      "serp_gap": "Multi-country problems have no home: the SEO blogs answer them for one country and the enterprise content assumes a localisation team. An owner whose site ranks in the wrong country has nowhere to go.",
+      "reason": "Theme level read: thin, scattered across forum threads and single-country posts. The best winnability in the plan, same pattern as the US diagnostic themes."
+    },
+    "europe_channels": {
+      "winnability": 6, "fit": 10,
+      "serp_gap": "Account-structure advice written for one country and one currency. The multi-country version gets answered in forum replies, not in anything structured.",
+      "reason": "Theme level read: platform documentation and single-market agency posts. Winnable on the multi-country operating detail."
+    },
+    "europe_operations": {
+      "winnability": 7, "fit": 9,
+      "serp_gap": "Split between enterprise localisation vendors and legal-template sites. The small-company version — one site, four languages, no translation budget — is missing.",
+      "reason": "Theme level read: enterprise localisation vendors and legal templates. The small-company end is open."
+    },
+    "europe_measurement": {
+      "winnability": 7, "fit": 10,
+      "serp_gap": "Analytics content assumes one market with enough volume to be significant. Nothing addresses deciding anything from forty sessions a month in Finland, which is the actual condition of every small European programme.",
+      "reason": "Theme level read: analytics vendors assuming volume. The low-volume, many-markets problem is unwritten."
+    }
+  },
+  "cluster_overrides": {
+    "can an eu company use a marketing consultant in india": {
+      "value": 9, "fit": 10, "winnability": 7, "effort": 5,
+      "reason": "The question that decides whether Vikram gets the engagement at all, asked by the buyer's legal or ops function rather than by the buyer. He is the non-EEA processor the rules are written about, so he can answer it from the inside with the clause list attached. Highest value cluster in the Europe plan."
+    },
+    "european agency rates versus offshore rates": {
+      "value": 9, "fit": 10, "winnability": 7, "effort": 4,
+      "reason": "The first objection in every European conversation. Answering it honestly, including what the lower rate does not buy, is more persuasive than avoiding it, and nobody ranking is positioned to write it."
+    },
+    "business growth consultant europe": {
+      "value": 6, "fit": 7, "winnability": 3, "effort": 6,
+      "reason": "SERP checked December 2026: directories plus publicly funded advisory bodies. In Europe this term competes with free state-funded growth advice, which is a harder commercial position than the US directory problem. One page, kept for entity consistency, not as a traffic bet."
+    },
+    "eu funded growth advisory schemes": {
+      "value": 8, "fit": 8, "winnability": 7, "effort": 4,
+      "reason": "The inversion of the problem above. If free public advisory occupies the growth-consultant slot, the winnable page is the honest comparison of what those schemes do and do not cover, written by someone who is not competing for their funding."
+    },
+    "united kingdom": {
+      "value": 6, "fit": 9, "winnability": 4, "effort": 7,
+      "reason": "Market level note: the UK is in the plan for buyer volume, not for SERP opportunity."
+    }
+  }
+}
