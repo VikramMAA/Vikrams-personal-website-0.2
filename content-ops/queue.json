@@ -442,32 +442,6 @@
       "_local_specifics": "Corporate relocation destination with a deep B2B services base. Buyers tend to be pragmatic and ROI-first rather than brand-led. Sprawl means multi-location and service-area structures come up constantly."
     },
     {
-      "id": "b-230",
-      "slot": "evening",
-      "market": "US",
-      "primary_keyword": "remote marketing consultant vs local agency san jose",
-      "secondary_keywords": [
-        "hiring a remote marketing consultant",
-        "offshore digital marketing san jose",
-        "local agency vs freelancer san jose"
-      ],
-      "working_title": "Does a Santa Clara County company need a marketing agency at all?",
-      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for San Jose, Santa Clara and Silicon Valley returned ZERO hits across all 215 posts. b2b-demand-generation-vs-capture owns why demand generation does not produce pipeline and the capture-versus-generation distinction, book-a-demo-vs-self-serve owns the demo button and the self-serve funnel, ga4-vs-google-ads-conversions owns modelled conversions and the counting gap, and ga4-conversions-not-tracking owns tracking faults. Those four claim the measurement and funnel mechanics, so this post points at them rather than re-explaining. remote-consultant-vs-local-agency-los-angeles owns the general remote-versus-local case. should-i-replace-my-marketing-hire-with-ai is adjacent on the make-or-buy question. Opinion shape, US market. The Santa Clara facts, from the plan: product-led growth is the default assumption, many companies are structurally sceptical of agencies, and the winnable outside work is measurement, technical SEO and attribution rather than campaign execution. The piece should take the scepticism seriously rather than arguing against it, which is the opposite of what every agency post does and is why this one is worth forwarding. Concede the point: if your growth is product-led, buying campaign execution is buying the wrong thing, and a generalist retainer here fails for a structural reason rather than a quality reason. Then make the narrower claim, that the work which does transfer is the work nobody internal owns, which is almost always attribution and measurement, because engineers will not do it and the growth team inherits whatever was set up in year one. The remote question answers itself at that point, since measurement work has no geography. Concrete middle: the scope test, which is to name the decision the company cannot currently make from its own data. If there is no such decision, do not hire anybody. Close on the opinion that the companies most sceptical of agencies are usually right about agencies and wrong about measurement.",
-      "audience": "A Santa Clara County B2B SaaS founder or growth lead who is sceptical of agencies and probably right",
-      "city": "Santa Clara County",
-      "expertise_link": "/expertise/performance-marketing/",
-      "tags": [
-        "Hiring",
-        "Agency",
-        "SaaS"
-      ],
-      "_cluster_id": "us-c-020",
-      "_score": 78,
-      "_band": "growth",
-      "_county": "Santa Clara County",
-      "_local_specifics": "Product-led growth is the default assumption and many companies are structurally sceptical of agencies. The winnable work is measurement, technical SEO and attribution rather than campaign execution."
-    },
-    {
       "id": "b-231",
       "slot": "morning",
       "market": "US",
@@ -3055,6 +3029,33 @@
         "Measurement",
         "Analytics"
       ]
+    },
+    {
+      "id": "b-230",
+      "slot": "evening",
+      "market": "US",
+      "primary_keyword": "remote marketing consultant vs local agency san jose",
+      "secondary_keywords": [
+        "hiring a remote marketing consultant",
+        "offshore digital marketing san jose",
+        "local agency vs freelancer san jose"
+      ],
+      "working_title": "Does a Santa Clara County company need a marketing agency at all?",
+      "angle": "COVERAGE CHECKED against the section index and post bodies. A grep for San Jose, Santa Clara and Silicon Valley returned ZERO hits across all 215 posts. b2b-demand-generation-vs-capture owns why demand generation does not produce pipeline and the capture-versus-generation distinction, book-a-demo-vs-self-serve owns the demo button and the self-serve funnel, ga4-vs-google-ads-conversions owns modelled conversions and the counting gap, and ga4-conversions-not-tracking owns tracking faults. Those four claim the measurement and funnel mechanics, so this post points at them rather than re-explaining. remote-consultant-vs-local-agency-los-angeles owns the general remote-versus-local case. should-i-replace-my-marketing-hire-with-ai is adjacent on the make-or-buy question. Opinion shape, US market. The Santa Clara facts, from the plan: product-led growth is the default assumption, many companies are structurally sceptical of agencies, and the winnable outside work is measurement, technical SEO and attribution rather than campaign execution. The piece should take the scepticism seriously rather than arguing against it, which is the opposite of what every agency post does and is why this one is worth forwarding. Concede the point: if your growth is product-led, buying campaign execution is buying the wrong thing, and a generalist retainer here fails for a structural reason rather than a quality reason. Then make the narrower claim, that the work which does transfer is the work nobody internal owns, which is almost always attribution and measurement, because engineers will not do it and the growth team inherits whatever was set up in year one. The remote question answers itself at that point, since measurement work has no geography. Concrete middle: the scope test, which is to name the decision the company cannot currently make from its own data. If there is no such decision, do not hire anybody. Close on the opinion that the companies most sceptical of agencies are usually right about agencies and wrong about measurement.",
+      "audience": "A Santa Clara County B2B SaaS founder or growth lead who is sceptical of agencies and probably right",
+      "city": "Santa Clara County",
+      "expertise_link": "/expertise/performance-marketing/",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "SaaS"
+      ],
+      "_cluster_id": "us-c-020",
+      "_score": 78,
+      "_band": "growth",
+      "_county": "Santa Clara County",
+      "_local_specifics": "Product-led growth is the default assumption and many companies are structurally sceptical of agencies. The winnable work is measurement, technical SEO and attribution rather than campaign execution.",
+      "_retired_reason": "Skipped 2026-12-24 evening. marketing-agency-cost-santa-clara-county (published 19 December, after this brief was written) already runs this brief's whole thesis on the same county: the you-are-right-about-agencies concession, measurement as the only transferable work, and the scope test. Writing it would have duplicated a live page. The angle's claim of zero Santa Clara hits was true when generated and is now stale."
     }
   ]
 }

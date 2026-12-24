@@ -4329,6 +4329,24 @@
       "opening_pattern": "states in one line that the tenth location does not need a tenth strategy, lists what it does and does not need, then explains that the per-location number is the only comparable figure so the worse deal wins",
       "word_count": 1117,
       "_note": "Re-ran the Dallas grep because the corpus has grown since the brief was written: it now returns remote-consultant-vs-local-agency-dallas, published 18 December, which owns the case-study survivorship argument and the Texas Comptroller relocation data. That post is linked as the sibling and its argument is not touched, and the relocation framing is deliberately absent here. Research corroborated the brief's thesis from the sell side, which strengthened the piece: base fee plus a per-location fee is already a standard industry structure, per-location rates are set below a comparable standalone retainer because shared production is the economic point, and volume tiers exist as networks grow, including one agency pricing in points with a base allocation plus a few points per location in the twenty-to-fifty band. So the post argues the structure exists and the buyer simply is not quoted in it. Quoted no dollar figure per location, per the brief, and said in the prose why: the published numbers come from agencies selling the service and the most detailed guides are British and in pounds, so a figure assembled from them would look authoritative and mean nothing. Added one transferable caution found in the research, that fees and ad spend get blended in presentation so two quotes may not describe the same thing. Mechanics ceded as the brief required: multi-location-local-seo owns the method and location-pages-service-area-business owns the service-area question, both linked with an explicit line that this post is only about the money, since the playbook records b-174 duplicating the former."
+    },
+    {
+      "brief_id": "b-267",
+      "slug": "cold-email-open-rates-india",
+      "title": "What is a good cold email open rate, and why the number is lying to you",
+      "primary_keyword": "cold email open rates india",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Cold Email",
+        "B2B",
+        "Measurement"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-24",
+      "opening_pattern": "opens with an instruction rather than a claim, telling the reader to go and find the Apple Mail share of last month's opens, then says that figure is the size of the problem and is near half in most accounts",
+      "word_count": 1113,
+      "_note": "Written in place of b-230, which was skipped. b-230 was a Santa Clara County opinion piece whose angle recorded ZERO site hits for Santa Clara, San Jose and Silicon Valley, but marketing-agency-cost-santa-clara-county went live on 19 December and already runs that brief's entire thesis: the same concession opening, the same claim that the transferable work is measurement rather than campaign execution, and the same scope test. Writing b-230 would have been a near-duplicate of a live page on the same county. b-230 is retired with that reason. Verified the mechanism at source rather than through vendor summaries: Apple's privacy documentation and the Mail user guide both state that remote content is downloaded in the background on receipt regardless of engagement, which is the citation used. Benchmark figures are attributed to the vendors who published them (Martal 27.7%, Instantly 3.43% reply rate) and framed as directional, because every one of them traces back to secondary citations. Kept out of the deliverability ground per the brief: cold-email-deliverability-setup and emails-landing-in-promotions-tab are linked as the place that argument lives. Took the brief's instruction to be fair seriously and gave the relative-signal concession its own section, including that a collapse in opens is real information about sending setup. Fourth metric, domains burned per meeting booked, is the concrete middle as specified."
     }
   ]
 }
