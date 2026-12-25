@@ -4347,6 +4347,24 @@
       "opening_pattern": "opens with an instruction rather than a claim, telling the reader to go and find the Apple Mail share of last month's opens, then says that figure is the size of the problem and is near half in most accounts",
       "word_count": 1113,
       "_note": "Written in place of b-230, which was skipped. b-230 was a Santa Clara County opinion piece whose angle recorded ZERO site hits for Santa Clara, San Jose and Silicon Valley, but marketing-agency-cost-santa-clara-county went live on 19 December and already runs that brief's entire thesis: the same concession opening, the same claim that the transferable work is measurement rather than campaign execution, and the same scope test. Writing b-230 would have been a near-duplicate of a live page on the same county. b-230 is retired with that reason. Verified the mechanism at source rather than through vendor summaries: Apple's privacy documentation and the Mail user guide both state that remote content is downloaded in the background on receipt regardless of engagement, which is the citation used. Benchmark figures are attributed to the vendors who published them (Martal 27.7%, Instantly 3.43% reply rate) and framed as directional, because every one of them traces back to secondary citations. Kept out of the deliverability ground per the brief: cold-email-deliverability-setup and emails-landing-in-promotions-tab are linked as the place that argument lives. Took the brief's instruction to be fair seriously and gave the relative-signal concession its own section, including that a collapse in opens is real information about sending setup. Fourth metric, domains burned per meeting booked, is the concrete middle as specified."
+    },
+    {
+      "brief_id": "b-260",
+      "slug": "when-to-increase-google-ads-budget",
+      "title": "How much should I spend on Google Ads once it is already working?",
+      "primary_keyword": "how much should i spend on google ads",
+      "market": "US",
+      "city": null,
+      "tags": [
+        "Google Ads",
+        "Budgeting",
+        "Measurement"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-25",
+      "opening_pattern": "opens on a flat counterintuitive opinion in one line, that doubling a working budget is the fastest way to convince yourself the channel stopped working, then explains the mistake as a comparison error rather than a performance one",
+      "word_count": 1240,
+      "_note": "Boundary with google-ads-minimum-budget was the whole risk, since that post ranks for almost this keyword verbatim. Sent readers below the floor there in the third line and ceded everything it owns: the floor calculation, the 2x daily and 30.4x monthly cap mechanics, and the is-budget-even-your-constraint reading of Search lost IS (budget), which it already contains. This post only takes the question that follows, which is how far to go once the answer is yes. Re-verified the report names at source as the brief required: Search lost IS (budget) is the current column name, defined by Google as the percentage of time the ad did not appear because the budget is too low, and it is campaign-level only with no ad group breakdown, which is a detail the older post does not have. Two further facts found in Google's documentation and both unowned by the corpus: a daily budget change does not trigger a learning status or reset historical data, which contradicts the common agency claim, and a mid-month budget change repaces the rest of the month to the new daily figure times the remaining calendar days, so the month a raise lands in is never a valid test month. Hold period framed as Google's own two conversion cycles or two weeks, whichever is longer. Step size given as 20% to 30% and framed as a range from experience rather than as a sourced figure. Avoided the Before lunch heading because the sibling post closes with it."
     }
   ]
 }
