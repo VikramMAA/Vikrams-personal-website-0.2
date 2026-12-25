@@ -4365,6 +4365,24 @@
       "opening_pattern": "opens on a flat counterintuitive opinion in one line, that doubling a working budget is the fastest way to convince yourself the channel stopped working, then explains the mistake as a comparison error rather than a performance one",
       "word_count": 1240,
       "_note": "Boundary with google-ads-minimum-budget was the whole risk, since that post ranks for almost this keyword verbatim. Sent readers below the floor there in the third line and ceded everything it owns: the floor calculation, the 2x daily and 30.4x monthly cap mechanics, and the is-budget-even-your-constraint reading of Search lost IS (budget), which it already contains. This post only takes the question that follows, which is how far to go once the answer is yes. Re-verified the report names at source as the brief required: Search lost IS (budget) is the current column name, defined by Google as the percentage of time the ad did not appear because the budget is too low, and it is campaign-level only with no ad group breakdown, which is a detail the older post does not have. Two further facts found in Google's documentation and both unowned by the corpus: a daily budget change does not trigger a learning status or reset historical data, which contradicts the common agency claim, and a mid-month budget change repaces the rest of the month to the new daily figure times the remaining calendar days, so the month a raise lands in is never a valid test month. Hold period framed as Google's own two conversion cycles or two weeks, whichever is longer. Step size given as 20% to 30% and framed as a range from experience rather than as a sourced figure. Avoided the Before lunch heading because the sibling post closes with it."
+    },
+    {
+      "brief_id": "b-252",
+      "slug": "remote-consultant-vs-local-agency-miami",
+      "title": "Does a Miami-Dade business need a Miami agency?",
+      "primary_keyword": "remote marketing consultant vs local agency miami",
+      "market": "US",
+      "city": "Miami-Dade County",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "Market Entry"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-25",
+      "opening_pattern": "partitions the reader's company in the first line, saying it is two companies and only one of them cares where the marketing help sits, then gives a different answer for each half",
+      "word_count": 1121,
+      "_note": "Kept this one despite the county shape in the title, because the thesis is not transferable by swapping the place name: the split between corridor revenue and US revenue only exists in a gateway city, and the series already differentiates by city with LA owning language, Chicago saturation and Phoenix seasonality. Verified the capital investment figure and corrected the brief on it: the Beacon Council reported the record $1.2bn in a January 2026 release covering the previous year, from 100-plus companies expanding or relocating in with 3,070 jobs committed, so it is not money secured during 2026 as the brief stated. Attributed in prose rather than linked, because the only URL available was an unstable query-string permalink. Stayed off Spanish entirely as the brief required, since remote-consultant-vs-local-agency-los-angeles owns the language register exception and is linked as the general case. Ceded the ramp arithmetic and tenure data to marketing-agency-cost-miami-dade and linked it instead of redoing it, taking only the consequence for this decision, which is that handover rather than fit is the real risk under short engagements. Closed on the opinion with no hire line, because the previous two posts both carried one and a third consecutive sell reads as a pattern."
     }
   ]
 }
