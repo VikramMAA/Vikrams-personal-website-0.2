@@ -4401,6 +4401,24 @@
       "opening_pattern": "opens on one named stranger mid-search, somebody in Whitefield typing a 2 BHK cost query with a March possession date, then says the studio was not on that page and Livspace was",
       "word_count": 1128,
       "_note": "Verified the cost figures at source as the brief required and found the published numbers contradict each other by roughly a factor of five, which became the spine of the piece rather than a problem to hide: Livspace's magazine puts a 2 BHK at Rs 10.6 to 19.2 lakh while its own Gurugram page advertises packages from about Rs 3.57 lakh, HomeLane's city guides sit at Rs 3.4 to 7 lakh, NoBroker says Rs 8 to 13 lakh for a metro 2 BHK. Every one of those is published by a company that wants the enquiry, so the post explains what each is actually quoting, which is package versus full home and carcass material, and positions the buyer's resulting confusion as the studio's opening. Gave bands rather than point estimates per the brief, Rs 6 to 15 lakh for a 2 BHK and Rs 10 to 25 lakh for a 3 BHK, and told the reader to derive their own from their last ten invoices instead of copying mine. Flagged GST inclusion as a comparison problem without quoting a rate, because no rate was verified this run. Did not re-argue the general pricing-transparency case or whether a site is needed at all: should-i-put-pricing-on-my-website and do-i-need-a-website-if-i-have-instagram are both linked and the vertical-specific case is made instead, that the big players already publish so silence keeps nothing secret. Avoided the Before lunch heading, which two posts already use."
+    },
+    {
+      "brief_id": "b-250",
+      "slug": "remote-consultant-vs-local-agency-houston",
+      "title": "Does a Harris County business need a Houston agency?",
+      "primary_keyword": "remote marketing consultant vs local agency houston",
+      "market": "US",
+      "city": "Harris County",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "B2B"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-26",
+      "opening_pattern": "opens on a delivered failure, a landing page that calls the reader's centrifugal pump a solution, and the sales engineer who then refuses to send the link to anybody",
+      "word_count": 1063,
+      "_note": "Main risk was repeating the Miami post from the previous evening, since both are county-titled entries in the same series built on an inbound relocation fact. Kept them apart deliberately: Miami splits the reader's revenue by direction of sale and concludes two engagements, Houston is about subject-matter fluency being the binding constraint and the local premium being charged for the wrong input, with the concrete middle a test run inside the pitch rather than a sheet of revenue figures. Relocation is secondary here and framed the other way round, that the agency selling local relationships may be newer to the room than the buyer is. Verified the relocation claim at source, Greater Houston Partnership counting 27 Fortune 500 companies in the region on the 2026 list with Expand Energy's move from Oklahoma City to Spring making 28 later this year and six headquarters relocations since the start of the decade, plus CBRE's 31 new headquarters from 2018 to 2024. Said plainly that these are large companies rather than the reader's peers, and made the supply chain the link to the reader's situation. The brief claimed marketing-agency-cost-harris-county owns a no-state-income-tax footnote: it does not, a grep for state income tax returns nothing anywhere in the corpus, so the ground was free and is used here. Hurricane season and the retainer-as-lottery argument left entirely to that post. Conceded the local case plainly as the brief asked, including that genuine sector history inside the majors is worth paying for."
     }
   ]
 }
