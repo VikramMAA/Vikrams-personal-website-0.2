@@ -4437,6 +4437,24 @@
       "opening_pattern": "opens inside the ninety seconds after the red banner appears, names the paragraph the reader is about to type, and tells them not to send it yet",
       "word_count": 1050,
       "_note": "Could not verify Meta's help pages at source: both Business Help Center URLs tried returned 404 and I did not guess further URLs, so nothing is asserted as quoted Meta policy. Handled that honestly in the prose instead, telling the reader to follow the link in the banner rather than menu steps from a blog, and noting that Meta renames these surfaces, Business Manager to business portfolio being the example. The accepted document list is framed as what an Indian company actually holds, GST registration, incorporation papers and PAN, with the in-product prompt named as the authority rather than this post, which is the safer construction and also true. One properly sourced India-specific fact carries the vertical weight: Meta's own developer blog, June 2025, requiring advertisers running securities and investments ads targeting India to verify the party paying for and benefiting from them with SEBI registration, linked directly. Structure deliberately differs from the two sibling suspension posts, which are linked rather than restated: this one leads on the three-object diagnostic, ad account versus business portfolio versus personal profile, because conflating those is why people follow steps that cannot apply to them. Lint caught Merchant Center in link text as a US spelling in an India post, so the link text was reworded to a suspended Google Merchant account rather than misspelling the product name."
+    },
+    {
+      "brief_id": "b-271",
+      "slug": "marketing-agency-vs-freelancer-estonia",
+      "title": "Should an Estonian company hire a local agency or a freelancer?",
+      "primary_keyword": "marketing agency vs freelancer estonia",
+      "market": "Estonia",
+      "city": null,
+      "tags": [
+        "Hiring",
+        "Estonia",
+        "Market Entry"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-27",
+      "opening_pattern": "sets two named candidates side by side as concrete objects, an eleven-person Tallinn agency with a recognisable domestic client list against a freelancer who has only run demand generation into Finland, then says they are not two points on one scale",
+      "word_count": 1006,
+      "_note": "Third hiring-shaped post in four runs after Miami and Houston, so the opening and the move are deliberately different again: Miami partitions revenue by direction, Houston tests subject-matter fluency through a written paragraph, this one attacks the axis itself and opens on two candidates placed side by side rather than on a failure or a split. Verified the export orientation at source and used it as the spine: Statistics Estonia had Finland at 15% of total exports in May 2026, Latvia 13% and Lithuania 10%, and exports of goods and services run at roughly three quarters of GDP, so the structural mismatch between a domestic agency pool and an outward-selling buyer is evidenced rather than asserted. No rate data for this market could be found, so the cost ranges are explicitly labelled as ranges from experience and the prose says published data is thin, per VOICE. The concession is given its own section and made properly, including that Estonian-language execution is something a foreign supplier cannot provide, and tying that to why this site does not attempt Estonian beyond place names. Tax left alone, since estonia-corporate-tax-marketing-budget owns it, and the make-or-buy ground ceded to first-marketing-hire-estonia with a link."
     }
   ]
 }
