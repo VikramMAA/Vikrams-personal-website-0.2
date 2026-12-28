@@ -4473,6 +4473,24 @@
       "opening_pattern": "opens on a deadline three days away rather than on the pricing question, telling the reader to check their billing currency before reading the rest because that one is an outage and the rest is budgeting",
       "word_count": 997,
       "_note": "Fetched Meta's own pricing documentation rather than working from vendor summaries, which paid off twice. First, it surfaced a time-critical India fact nobody else is leading with and which the brief did not know about: eligible customers must migrate every Messaging account in the portfolio to INR by 31 December 2026, and from 1 January 2027 Meta will not deliver messages from non-INR Messaging accounts. Published 28 December, so that became the opening. Second, it confirmed three structural facts that move the arithmetic more than the headline rate does, all from the page itself: per-message since 1 July 2025 and charged only on delivery, 1,000 free service messages per phone number per month resetting monthly and applying to service only since 1 October 2026, and an explicit warning that volume tiers apply to utility and authentication only, plus the rule that rates change only on the 1st of a quarter with a month's notice. India's per-message rates are NOT on that page, they sit in a linked CSV and PDF rate card, so per the brief's fallback the reported figures of about Rs 0.8631 marketing and Rs 0.115 utility, authentication and service are given as widely reported from the rate card, with the prose saying plainly that I have not read them off it today and that the live rate card is the only authoritative copy. The provider markup is the layer the brief wanted and it is framed as structure plus a worked example, using the gap between Meta's reported rate and the roughly Rs 1.09 providers quote to show the markup is real rather than a contradiction. Worked bill keeps the three layers as separate lines. GST ceded to gst-input-credit-on-google-and-meta-ads with one addition, that an invoice in a founder's name is not claimable. Did not re-run the three categories as the cost story, which whatsapp-marketing-india owns."
+    },
+    {
+      "brief_id": "b-253",
+      "slug": "remote-consultant-vs-local-agency-seattle",
+      "title": "Does a King County business need a Seattle agency?",
+      "primary_keyword": "remote marketing consultant vs local agency seattle",
+      "market": "US",
+      "city": "King County",
+      "tags": [
+        "Hiring",
+        "Agency",
+        "Seattle"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-28",
+      "opening_pattern": "opens on the reader's own prospects reading the methodology section and coming back with a question about sample size, then turns it round: the agency being hired will write for those same people",
+      "word_count": 1011,
+      "_note": "Fourth hiring-shaped post in five runs, and two of the brief's own ideas turned out to be owned: how-to-choose-a-digital-marketing-agency has a section titled Ask who does the work, in month four, which is the brief's headline criterion almost verbatim, and it also owns Ask what would make them tell you not to hire them, plus marketing-agency-red-flags owns the senior person who is not in the contract. So the centre of gravity moved to method ownership, owned versus borrowed, with month-four continuity mentioned once and linked rather than argued, and the stop-spending question explicitly distinguished in the prose from the pre-hire disqualifier it resembles. Research also contradicted the brief's premise in a useful direction and the piece was rebuilt on it: King County information-sector employment is down 12.4% since December 2022 against 8.3% statewide, postings for computer and mathematical roles fell 44% from September 2022 to September 2026 per the state Employment Security Department, around three quarters of layoff notices through mid-August were information sector per the Workforce Development Council of Seattle-King County, and county unemployment was 4.8% in October 2026 against 3.9% nationally, while BLS still had computer and mathematical roles at 9.3% of metro employment in May 2025. So the buyer is still technical but now budget-constrained, which makes what would make you tell me to stop spending the central question rather than a clever one. Three questions chosen to avoid Houston's set entirely. Local concession given its own section, that proximity is real on a two-quarter enterprise cycle."
     }
   ]
 }
