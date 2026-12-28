@@ -4455,6 +4455,24 @@
       "opening_pattern": "sets two named candidates side by side as concrete objects, an eleven-person Tallinn agency with a recognisable domestic client list against a freelancer who has only run demand generation into Finland, then says they are not two points on one scale",
       "word_count": 1006,
       "_note": "Third hiring-shaped post in four runs after Miami and Houston, so the opening and the move are deliberately different again: Miami partitions revenue by direction, Houston tests subject-matter fluency through a written paragraph, this one attacks the axis itself and opens on two candidates placed side by side rather than on a failure or a split. Verified the export orientation at source and used it as the spine: Statistics Estonia had Finland at 15% of total exports in May 2026, Latvia 13% and Lithuania 10%, and exports of goods and services run at roughly three quarters of GDP, so the structural mismatch between a domestic agency pool and an outward-selling buyer is evidenced rather than asserted. No rate data for this market could be found, so the cost ranges are explicitly labelled as ranges from experience and the prose says published data is thin, per VOICE. The concession is given its own section and made properly, including that Estonian-language execution is something a foreign supplier cannot provide, and tying that to why this site does not attempt Estonian beyond place names. Tax left alone, since estonia-corporate-tax-marketing-budget owns it, and the make-or-buy ground ceded to first-marketing-hire-estonia with a link."
+    },
+    {
+      "brief_id": "b-262",
+      "slug": "whatsapp-business-api-cost-india",
+      "title": "What does the WhatsApp Business API actually cost in India?",
+      "primary_keyword": "whatsapp business api cost india",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "WhatsApp",
+        "Pricing",
+        "Lead Generation"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-28",
+      "opening_pattern": "opens on a deadline three days away rather than on the pricing question, telling the reader to check their billing currency before reading the rest because that one is an outage and the rest is budgeting",
+      "word_count": 997,
+      "_note": "Fetched Meta's own pricing documentation rather than working from vendor summaries, which paid off twice. First, it surfaced a time-critical India fact nobody else is leading with and which the brief did not know about: eligible customers must migrate every Messaging account in the portfolio to INR by 31 December 2026, and from 1 January 2027 Meta will not deliver messages from non-INR Messaging accounts. Published 28 December, so that became the opening. Second, it confirmed three structural facts that move the arithmetic more than the headline rate does, all from the page itself: per-message since 1 July 2025 and charged only on delivery, 1,000 free service messages per phone number per month resetting monthly and applying to service only since 1 October 2026, and an explicit warning that volume tiers apply to utility and authentication only, plus the rule that rates change only on the 1st of a quarter with a month's notice. India's per-message rates are NOT on that page, they sit in a linked CSV and PDF rate card, so per the brief's fallback the reported figures of about Rs 0.8631 marketing and Rs 0.115 utility, authentication and service are given as widely reported from the rate card, with the prose saying plainly that I have not read them off it today and that the live rate card is the only authoritative copy. The provider markup is the layer the brief wanted and it is framed as structure plus a worked example, using the gap between Meta's reported rate and the roughly Rs 1.09 providers quote to show the markup is real rather than a contradiction. Worked bill keeps the three layers as separate lines. GST ceded to gst-input-credit-on-google-and-meta-ads with one addition, that an invoice in a founder's name is not claimable. Did not re-run the three categories as the cost story, which whatsapp-marketing-india owns."
     }
   ]
 }
