@@ -4509,6 +4509,24 @@
       "opening_pattern": "opens with a prohibition rather than an instruction, telling the reader not to open Google Analytics yet, then says the install is the easy part and is why so many businesses have six months of data and no answer",
       "word_count": 1075,
       "_note": "Verified the current interface terms at source as the brief required, from Google's own help pages: conversions are now key events and were auto-renamed, an existing event is marked under Admin then Data display then Events with the Mark as key event toggle, a new one is created under Key events with New key event and no special characters in the name, standard properties cap at 30 key events, marked events can take up to 24 hours to reach standard reports while Realtime updates sooner, and a key event is not a Google Ads conversion, though creating a Google Ads conversion from an unmarked event marks it automatically. The 30-event cap was useful beyond accuracy because it justifies the brief's insistence on five rather than twenty. Deliberately did not rewrite Google's click-path guide: the mechanical steps are pointed at their documentation and the thinking is spent on the event plan, which is the inversion the brief asked for. All three sibling GA4 posts assume the thing is installed, so this is positioned as the prequel and ga4-conversions-not-tracking is named as the sequel and linked. WhatsApp click is given first-class treatment with the deeper tracking ceded to track-whatsapp-leads-from-website. The rupee-value section argues the point practically rather than analytically, that counts get ignored in budget meetings and values get argued with."
+    },
+    {
+      "brief_id": "b-256",
+      "slug": "marketing-agency-cost-new-york-county",
+      "title": "What does marketing help cost in New York County when you already have a team?",
+      "primary_keyword": "how much does a digital marketing agency cost in new york county",
+      "market": "US",
+      "city": "New York County",
+      "tags": [
+        "Pricing",
+        "Agency",
+        "In-House"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-29",
+      "opening_pattern": "opens on the quote as an object, eighteen thousand a month for something the reader did not need, then on the non-purchase that follows and the migration still sitting in March",
+      "word_count": 1145,
+      "_note": "The brief's headline figure does not stand up and was dropped per its own fallback instruction. It claims roughly 130,000 marketing and advertising employees in the county; federal data put advertising, public relations and related services employment in New York City at about 67,500 in early 2025 with the metro series near 71,000 in mid-2026, which is roughly half. Used the verifiable sector figures instead, said in the prose what they count, and added the warning that the much larger numbers circulating for marketing jobs in New York are counting something broader than agency services. Could not reuse the BLS occupational figures, 54,730 marketing managers and the rest, because remote-consultant-vs-local-agency-manhattan owns them, so the concentration is carried by a different cut of the data. Stayed off the sourcing argument entirely as the revised brief required and linked Manhattan as the other half. Fee models ceded to the national cost post and the percentage-of-spend conflict to Phoenix, both linked rather than re-derived. The structural point about which gaps a generalist cannot cover is framed as pattern exposure rather than talent, which keeps it fair to the in-house reader. Agency pricing is given as pricing units rather than rates, so no invented figures: the only dollar number in the piece is the illustrative quote in the opening, which is labelled as the thing that arrived rather than a benchmark. Both exceptions named plainly in their own section as the brief asked."
     }
   ]
 }
