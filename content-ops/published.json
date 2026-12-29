@@ -4491,6 +4491,24 @@
       "opening_pattern": "opens on the reader's own prospects reading the methodology section and coming back with a question about sample size, then turns it round: the agency being hired will write for those same people",
       "word_count": 1011,
       "_note": "Fourth hiring-shaped post in five runs, and two of the brief's own ideas turned out to be owned: how-to-choose-a-digital-marketing-agency has a section titled Ask who does the work, in month four, which is the brief's headline criterion almost verbatim, and it also owns Ask what would make them tell you not to hire them, plus marketing-agency-red-flags owns the senior person who is not in the contract. So the centre of gravity moved to method ownership, owned versus borrowed, with month-four continuity mentioned once and linked rather than argued, and the stop-spending question explicitly distinguished in the prose from the pre-hire disqualifier it resembles. Research also contradicted the brief's premise in a useful direction and the piece was rebuilt on it: King County information-sector employment is down 12.4% since December 2022 against 8.3% statewide, postings for computer and mathematical roles fell 44% from September 2022 to September 2026 per the state Employment Security Department, around three quarters of layoff notices through mid-August were information sector per the Workforce Development Council of Seattle-King County, and county unemployment was 4.8% in October 2026 against 3.9% nationally, while BLS still had computer and mathematical roles at 9.3% of metro employment in May 2025. So the buyer is still technical but now budget-constrained, which makes what would make you tell me to stop spending the central question rather than a clever one. Three questions chosen to avoid Houston's set entirely. Local concession given its own section, that proximity is real on a two-quarter enterprise cycle."
+    },
+    {
+      "brief_id": "b-263",
+      "slug": "ga4-setup-for-small-business-india",
+      "title": "How do I set up GA4 for a small business from scratch?",
+      "primary_keyword": "ga4 setup for small business",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Analytics",
+        "Measurement",
+        "Small Business"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-29",
+      "opening_pattern": "opens with a prohibition rather than an instruction, telling the reader not to open Google Analytics yet, then says the install is the easy part and is why so many businesses have six months of data and no answer",
+      "word_count": 1075,
+      "_note": "Verified the current interface terms at source as the brief required, from Google's own help pages: conversions are now key events and were auto-renamed, an existing event is marked under Admin then Data display then Events with the Mark as key event toggle, a new one is created under Key events with New key event and no special characters in the name, standard properties cap at 30 key events, marked events can take up to 24 hours to reach standard reports while Realtime updates sooner, and a key event is not a Google Ads conversion, though creating a Google Ads conversion from an unmarked event marks it automatically. The 30-event cap was useful beyond accuracy because it justifies the brief's insistence on five rather than twenty. Deliberately did not rewrite Google's click-path guide: the mechanical steps are pointed at their documentation and the thinking is spent on the event plan, which is the inversion the brief asked for. All three sibling GA4 posts assume the thing is installed, so this is positioned as the prequel and ga4-conversions-not-tracking is named as the sequel and linked. WhatsApp click is given first-class treatment with the deeper tracking ceded to track-whatsapp-leads-from-website. The rupee-value section argues the point practically rather than analytically, that counts get ignored in budget meetings and values get argued with."
     }
   ]
 }
