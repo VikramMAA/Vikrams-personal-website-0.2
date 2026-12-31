@@ -4581,6 +4581,24 @@
       "opening_pattern": "opens on four numbers in sequence, a cost per conversion of 40 then 180 then 62 then nine days of nothing, then refuses the conclusion the reader has already drawn from them",
       "word_count": 1110,
       "_note": "Verified the learning requirements at source as the brief demanded, and the result contradicts the advice in circulation, which became the spine of the piece. Google does not publish one universal threshold: Target CPA can be enabled with no conversion history at all, Target ROAS typically wants at least 15 conversions in 30 days on Search with only values above zero counting and different figures by campaign type, and the 30 and 50 figures are for evaluating results rather than for eligibility. So the familiar thirty-conversions-a-month rule is not current guidance. The distinction the post is built on, that eligibility is not the same as having enough data to be good at it, is therefore defensible from Google's own pages rather than asserted. Also caught a naming change worth having: since June 2026 Maximise conversions with a Target CPA is simply Target CPA and Maximise conversion value with a Target ROAS is Target ROAS, which matters because older guides use the long names and readers cannot find the setting. Micro-conversion section gives the selection rule as correlation with revenue and names candidates that are decisions rather than engagement, per the brief. Geography-before-keywords makes the Estonian export argument without re-quoting the Finland export share used in the 27 December Estonia post, to avoid repeating a statistic in consecutive posts for the same market. Whether to run the channel at all is left to is-google-ads-worth-it-estonia and named honestly in the close."
+    },
+    {
+      "brief_id": "b-275",
+      "slug": "local-seo-for-lawyers-india",
+      "title": "Can Indian lawyers market themselves at all?",
+      "primary_keyword": "local seo for lawyers india",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Local SEO",
+        "Legal",
+        "Compliance"
+      ],
+      "slot": "evening",
+      "published_at": "2026-12-31",
+      "opening_pattern": "opens on the proposal arriving, lists what is in it, then says a substantial part of it would breach the rules and that the sender does not know because nothing in their playbook has ever had a conduct rule attached",
+      "word_count": 1111,
+      "_note": "COULD NOT VERIFY THE RULE TEXT AT SOURCE and the post says so, high up, in its own section rather than buried. The Bar Council of India's rules pages return no usable body to a fetcher and the PIB press release returns 403, so the brief's fallback was taken in full: the piece gives what is settled, what is contested, and a test, and deliberately does NOT reproduce the list of permitted website particulars, saying in the prose that a marketing blog is the wrong place to take that list from and to read the current rule and schedule or ask the State Bar Council. That refusal is the most important editorial decision in the post, because the brief is right that the downside here is the reader's licence rather than their budget. What is stated as settled is kept to the durable core: Rule 36 prohibits advertising and soliciting work directly or indirectly, breach is misconduct with proceedings under section 35 of the Advocates Act, and a narrow prescribed carve-out exists for an advocate's own website following Supreme Court directions, with the word indirectly flagged as the part that catches agency tactics. The platform position is given as contested and attributed as reported: a July 2024 Madras High Court ruling on advocates appearing on online service platforms, followed by Bar Council directions to State Bar Councils and reported cease and desist notices to platforms. Aggregators are framed as live risk with the exposure sitting on the advocate. The four-question test is the concrete middle and is built to outlast any circular. Review solicitation ceded to local-seo-for-clinics-india as the parallel regulated-profession case and chartered accountants linked as the nearest analogue. law-firm-marketing is linked explicitly as the US contrast, since the gap between prohibition and constraint is the whole point. Lint flagged judgment as a US spelling, which is wrong for Indian legal usage, so the sentence was rephrased to case rather than misspelling it as judgement in a post about legal compliance."
     }
   ]
 }
