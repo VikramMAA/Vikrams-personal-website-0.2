@@ -4563,6 +4563,24 @@
       "opening_pattern": "opens by conceding the writer's own side rather than the reader's, that a machine drafted it and almost everybody's draft is machine drafted now, then says the only question left is what happens before the publish button",
       "word_count": 1207,
       "_note": "Opened with the concession about drafting rather than posturing about hand-written prose, because a post arguing for honesty about specifics cannot open with an implied claim about its own production. Took care not to assert anything about process that is not true and invented no client anecdote, which the brief flagged as the trap: the piece argues for specifics while adding none it could not stand behind, and says so explicitly in its own prose as a caution to the reader. The voice-document advantage is used as the brief intended but framed as rules written down beating prompting for feel, which is defensible. A practical constraint worth recording for anyone writing on this topic again: the lint checks banned phrases as plain substrings regardless of context, so the stock phrases cannot be quoted even as examples of what to delete, and the X-then-Y construction had to be described rather than demonstrated. Both tells are therefore named in words only, and the long dash is referred to by description since the character itself is fatal to the lint. Verified Google's position at source rather than quoting the widely-repeated phrasing I could not confirm: their generative AI guidance says the tools are useful for research and structuring original content, that producing many pages without adding value may fall foul of the scaled content abuse policy, and that the policy covers content made by people, generative AI or other automated means alike, which lands on the brief's second-level argument that the test is value rather than provenance. Distinguished explicitly from how-to-rank-in-chatgpt as the opposite optimisation, and ceded the retainer arithmetic to digital-marketing-consultant-cost-india."
+    },
+    {
+      "brief_id": "b-270",
+      "slug": "google-ads-bid-strategy-low-conversions-estonia",
+      "title": "Which Google Ads bid strategy works when you have almost no conversions?",
+      "primary_keyword": "google ads small market estonia",
+      "market": "Estonia",
+      "city": null,
+      "tags": [
+        "Google Ads",
+        "Estonia",
+        "Measurement"
+      ],
+      "slot": "morning",
+      "published_at": "2026-12-31",
+      "opening_pattern": "opens on four numbers in sequence, a cost per conversion of 40 then 180 then 62 then nine days of nothing, then refuses the conclusion the reader has already drawn from them",
+      "word_count": 1110,
+      "_note": "Verified the learning requirements at source as the brief demanded, and the result contradicts the advice in circulation, which became the spine of the piece. Google does not publish one universal threshold: Target CPA can be enabled with no conversion history at all, Target ROAS typically wants at least 15 conversions in 30 days on Search with only values above zero counting and different figures by campaign type, and the 30 and 50 figures are for evaluating results rather than for eligibility. So the familiar thirty-conversions-a-month rule is not current guidance. The distinction the post is built on, that eligibility is not the same as having enough data to be good at it, is therefore defensible from Google's own pages rather than asserted. Also caught a naming change worth having: since June 2026 Maximise conversions with a Target CPA is simply Target CPA and Maximise conversion value with a Target ROAS is Target ROAS, which matters because older guides use the long names and readers cannot find the setting. Micro-conversion section gives the selection rule as correlation with revenue and names candidates that are decisions rather than engagement, per the brief. Geography-before-keywords makes the Estonian export argument without re-quoting the Finland export share used in the 27 December Estonia post, to avoid repeating a statistic in consecutive posts for the same market. Whether to run the channel at all is left to is-google-ads-worth-it-estonia and named honestly in the close."
     }
   ]
 }
