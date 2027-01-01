@@ -3,13 +3,14 @@ title: "What does the WhatsApp Business API actually cost in India?"
 seoTitle: "WhatsApp Business API Cost In India"
 description: "Three layers, not one: Meta's per-message rate, your provider's markup, and GST. A worked monthly bill, plus the INR migration deadline on 31 December."
 publishedAt: 2026-12-28
+updatedAt: 2027-01-01
 published: true
 tags: ["WhatsApp", "Pricing", "Lead Generation"]
 ---
 
-Start with the thing that has a deadline on it, because you have three days.
+Start with the thing that had a deadline on it, because it has now passed.
 
-If your Messaging accounts are still billed in a currency other than rupees, Meta's own pricing documentation says eligible customers must migrate every Messaging account in the business portfolio to INR **by 31 December 2026**, and that from 1 January 2027 Meta will no longer deliver messages from non-INR Messaging accounts.
+Meta's own pricing documentation required eligible customers to migrate every Messaging account in the business portfolio to INR **by 31 December 2026**, and says that from 1 January 2027 Meta will no longer deliver messages from non-INR Messaging accounts. That date is behind us.
 
 Not throttle. Not warn. Not deliver.
 
@@ -69,4 +70,4 @@ Open last month's invoice and find whether you are being billed per message or p
 
 Meta moved to per-message in July 2025 and a surprising number of provider pricing pages and invoice templates still describe conversations. If yours does, you are either reading a stale document or being billed on a model that no longer matches what the platform charges, and both are worth a query to your account manager this morning.
 
-While you are in there, confirm the billing currency. Three days is not very long.
+While you are in there, confirm the billing currency. If it is still not rupees, that is the first call you make this morning, because messages are no longer being delivered on non-INR accounts.
