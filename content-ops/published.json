@@ -4617,6 +4617,24 @@
       "opening_pattern": "opens on the reader's own checkout ordering, courier first with lockers underneath if you scroll, and says that ordering is backwards here and costs orders from people who did not think they were abandoning anything",
       "word_count": 976,
       "_note": "Deliberately printed no centimetre figures, and said in the prose why, which turned a verification failure into the most useful paragraph in the post: checking this morning, DPD's own pages disagree with each other on how many lockers they have in Estonia, one saying 300 and another 358, so a dimension quoted in any blog including this one is worthless and the reader is sent to the carrier's current maximum dimensions table. What could be stood up is stated: Omniva runs small, medium and large compartments and takes parcels up to 30 kg, DPD Estonia runs XS, S and M tiers with their own table, and DPD's Estonian lockers are outdoor units. Could NOT confirm the current branding or ownership of the third network, so SmartPost is not asserted as a current brand anywhere in the piece and the networks named are only the two that verified; a later run should establish that before adding it. Led the middle with the size mismatch as the brief asked, since it is the silent failure that produces an order, a payment and a refund with no error ever shown. Payment half ceded to estonian-ecommerce-payment-methods and the cross-border half to selling-to-latvia-and-lithuania, both linked rather than restated. Returns framed as the repeat-purchase decision rather than a policy detail. Also fixed the 28 December WhatsApp pricing post in this run: its opening said the reader had three days before the INR migration deadline, which passed yesterday, so the framing is now past-tense and the close tells a reader still on a non-INR account that messages are no longer being delivered. updatedAt set to 2027-01-01."
+    },
+    {
+      "brief_id": "b-273",
+      "slug": "b2b-lead-generation-nordics-finite-market",
+      "title": "How do you generate B2B leads in the Nordics when the market is this small?",
+      "primary_keyword": "b2b lead generation nordics",
+      "market": "Estonia",
+      "city": null,
+      "tags": [
+        "B2B",
+        "Lead Generation",
+        "Nordics"
+      ],
+      "slot": "evening",
+      "published_at": "2027-01-01",
+      "opening_pattern": "opens with a one-word instruction to count, then defines precisely what to count, the actual companies that could buy this specific thing at this size from a budget line, and lands on a number in the hundreds",
+      "word_count": 1084,
+      "_note": "This brief CONTRADICTS a live post and the contradiction is handled in the open rather than written around, which is what makes the piece worth reading. how-to-sell-to-nordic-customers-from-estonia states that Nordic cold outreach response rates run at roughly a quarter of other markets and concludes that volume must therefore be about four times higher. This brief's thesis is that a finite list cannot absorb more volume at all. Both are true and the resolution is the second section: four times the volume assumes headroom, so on a list of forty thousand it means working further down, and on a list of three hundred it means four times the frequency against the same names, which is a different act. Named the earlier post, linked it, conceded its arithmetic is correct per contact, and showed where it stops applying. A quiet contradiction between two posts on the same corridor would have been worse than either post alone. Core opinion is that a burned contact on a finite list is a retired asset rather than a lost opportunity, and that campaign reporting hides this because the damaged denominator is invisible, so the metric is coverage of the named list against contacts made. List-building sources are given in ascending usefulness with the competitors' existing customers as the forgotten best one, since those companies have already run a procurement process for the category. Territory size of roughly 150 to 250 named accounts and a cadence of a few touches a year are both labelled as experience rather than benchmarks, per VOICE. Fairness section names developer tools and ecommerce as genuine broad-market exceptions. Selling technique left to the Nordic post and legality to b2b-cold-email-gdpr-eu."
     }
   ]
 }
