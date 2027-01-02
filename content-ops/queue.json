@@ -1890,31 +1890,6 @@
       "_local_specifics": "Written almost entirely by agencies, who will not describe the clauses that protect the client against them. Nobody ranking has sat on both sides of an offboarding."
     },
     {
-      "id": "b-298",
-      "slot": "morning",
-      "market": "US",
-      "primary_keyword": "organic traffic dropped but rankings are the same",
-      "secondary_keywords": [
-        "click through rate falling on the same position",
-        "impressions up clicks down"
-      ],
-      "working_title": "My organic traffic dropped but my rankings did not. What happened?",
-      "angle": "ANGLE WRITTEN AT REFILL, 1 January 2027, COVERAGE NOT YET CHECKED against the live corpus: re-grep before drafting, because several December briefs asserted gaps that had closed. Likely adjacent and must be read first: seo-for-ai-search, how-to-rank-in-chatgpt, is-my-website-traffic-real-or-bots, find-pages-nobody-visits and ga4-conversions-not-tracking. The draft must establish which of those owns the AI Overviews argument before making it here. Practical shape, US market. The reason to write it: position and traffic have decoupled, and a rank tracker cannot see why. The same position now sits under a different amount of page, so a query that answered itself above the fold sends nobody, and the owner reads a flat rank report next to a falling sessions line and concludes the tracker is broken. The diagnostic is the split everyone skips: separate queries whose intent is a fact from queries whose intent is a decision, because the first group is the one being absorbed and the second is mostly intact. Search Console comparison of impressions against clicks by query over two periods is the concrete middle, since a query holding impressions while losing clicks is the signature, and it is visible in an afternoon. Then the honest part, which is that some of this traffic is not coming back and the work is to move the page towards the queries that still resolve to a visit.",
-      "audience": "A US site owner watching sessions fall while their rank tracker shows nothing wrong",
-      "city": null,
-      "expertise_link": "/expertise/seo/",
-      "tags": [
-        "SEO",
-        "Analytics",
-        "AI Search"
-      ],
-      "_cluster_id": "us-c-048",
-      "_score": 84,
-      "_band": "core",
-      "_county": null,
-      "_local_specifics": "Ranking pages describe the symptom back to the reader and then recommend an audit. No decision tree, no way to separate an update from a migration from a tracking change."
-    },
-    {
       "id": "b-300",
       "slot": "morning",
       "market": "US",
@@ -3803,6 +3778,32 @@
       "_county": null,
       "_local_specifics": null,
       "_retired_reason": "Spelling-variant duplicate of b-294 (bengaluru)."
+    },
+    {
+      "id": "b-298",
+      "slot": "morning",
+      "market": "US",
+      "primary_keyword": "organic traffic dropped but rankings are the same",
+      "secondary_keywords": [
+        "click through rate falling on the same position",
+        "impressions up clicks down"
+      ],
+      "working_title": "My organic traffic dropped but my rankings did not. What happened?",
+      "angle": "ANGLE WRITTEN AT REFILL, 1 January 2027, COVERAGE NOT YET CHECKED against the live corpus: re-grep before drafting, because several December briefs asserted gaps that had closed. Likely adjacent and must be read first: seo-for-ai-search, how-to-rank-in-chatgpt, is-my-website-traffic-real-or-bots, find-pages-nobody-visits and ga4-conversions-not-tracking. The draft must establish which of those owns the AI Overviews argument before making it here. Practical shape, US market. The reason to write it: position and traffic have decoupled, and a rank tracker cannot see why. The same position now sits under a different amount of page, so a query that answered itself above the fold sends nobody, and the owner reads a flat rank report next to a falling sessions line and concludes the tracker is broken. The diagnostic is the split everyone skips: separate queries whose intent is a fact from queries whose intent is a decision, because the first group is the one being absorbed and the second is mostly intact. Search Console comparison of impressions against clicks by query over two periods is the concrete middle, since a query holding impressions while losing clicks is the signature, and it is visible in an afternoon. Then the honest part, which is that some of this traffic is not coming back and the work is to move the page towards the queries that still resolve to a visit.",
+      "audience": "A US site owner watching sessions fall while their rank tracker shows nothing wrong",
+      "city": null,
+      "expertise_link": "/expertise/seo/",
+      "tags": [
+        "SEO",
+        "Analytics",
+        "AI Search"
+      ],
+      "_cluster_id": "us-c-048",
+      "_score": 84,
+      "_band": "core",
+      "_county": null,
+      "_local_specifics": "Ranking pages describe the symptom back to the reader and then recommend an audit. No decision tree, no way to separate an update from a migration from a tracking change.",
+      "_retired_reason": "Duplicate of a live post. ai-overviews-traffic-drop is published under the title 'Why is my traffic down when my rankings haven't changed?', which is this brief's working title almost word for word and the same query, and it already owns the numbers, the reporting change and the uncomfortable version. google-algorithm-update-recovery separately owns a section called 'The decoupling, and why it looks exactly like a penalty' plus the four causes in diagnostic order. Writing this would have cannibalised the site's own page on the identical query. The angle was written at refill on 1 January 2027 and carried an explicit COVERAGE NOT YET CHECKED warning; the check caught it on 2 January."
     }
   ]
 }

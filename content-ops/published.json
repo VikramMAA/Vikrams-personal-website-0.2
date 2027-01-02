@@ -4635,6 +4635,24 @@
       "opening_pattern": "opens with a one-word instruction to count, then defines precisely what to count, the actual companies that could buy this specific thing at this size from a budget line, and lands on a number in the hundreds",
       "word_count": 1084,
       "_note": "This brief CONTRADICTS a live post and the contradiction is handled in the open rather than written around, which is what makes the piece worth reading. how-to-sell-to-nordic-customers-from-estonia states that Nordic cold outreach response rates run at roughly a quarter of other markets and concludes that volume must therefore be about four times higher. This brief's thesis is that a finite list cannot absorb more volume at all. Both are true and the resolution is the second section: four times the volume assumes headroom, so on a list of forty thousand it means working further down, and on a list of three hundred it means four times the frequency against the same names, which is a different act. Named the earlier post, linked it, conceded its arithmetic is correct per contact, and showed where it stops applying. A quiet contradiction between two posts on the same corridor would have been worse than either post alone. Core opinion is that a burned contact on a finite list is a retired asset rather than a lost opportunity, and that campaign reporting hides this because the damaged denominator is invisible, so the metric is coverage of the named list against contacts made. List-building sources are given in ascending usefulness with the competitors' existing customers as the forgotten best one, since those companies have already run a procurement process for the category. Territory size of roughly 150 to 250 named accounts and a cadence of a few touches a year are both labelled as experience rather than benchmarks, per VOICE. Fairness section names developer tools and ecommerce as genuine broad-market exceptions. Selling technique left to the Nordic post and legality to b2b-cold-email-gdpr-eu."
+    },
+    {
+      "brief_id": "b-274",
+      "slug": "local-seo-for-salons-india",
+      "title": "How do salons in India get found and rebooked?",
+      "primary_keyword": "local seo for salons",
+      "market": "India",
+      "city": null,
+      "tags": [
+        "Local SEO",
+        "Salons",
+        "Retention"
+      ],
+      "slot": "morning",
+      "published_at": "2027-01-02",
+      "opening_pattern": "opens on what a caller actually asks, not whether the salon is open but whether Priya is in on Thursday, and builds the whole argument out of that one sentence",
+      "word_count": 1059,
+      "_note": "Written in place of b-298, which was skipped and retired. Coverage claim on this one was verified rather than trusted: salon returns a single incidental hit, in how-to-respond-to-negative-google-reviews, so the vertical really is open. Held hard to the anti-template rule against local-seo-for-gyms-india, which owns catchment, the four-places-and-an-app competitor set, the profile timing question, locality page counts, the trial as the event and the two annual spikes. None of those appear here. The spine is instead what makes a salon structurally different, that demand attaches to a stylist rather than to premises, which splits getting found from filling a Wednesday and makes a departing stylist a retention risk rather than a marketing one. Concrete middle is the median gap between visits computed from the reader's own book, compared to the interval the service needs, with the median specified over the average because one vanished client wrecks the mean. Research turned up no Indian rebooking data at all, so the Zenoti figures used, roughly 10% of clients rebooked within 24 hours against 30% at top-earning salons, are labelled in the prose as North American with no Indian equivalent published, and the reader is told to treat them as direction rather than a target. The genuinely useful finding from the same source is the fragility of the first rebook, around 72% of first rebooks cancelled at high-rebooking salons against about 4% for clients rebooked twice or more, which changes the advice from book them in the chair to expect to lose most first rebooks and watch the third consecutive booked-ahead visit instead. Review solicitation is allowed for a salon and the post says so explicitly against the clinic case, linking both."
     }
   ]
 }
